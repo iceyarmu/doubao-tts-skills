@@ -2,6 +2,8 @@
 
 用一行命令把中文或多语种文本合成为语音，也可以让 Agent 选音色、标注情绪并生成配音。默认使用豆包 Seed TTS 3.0，兼容 2.0 和 1.0。脚本通过 HTTP 单向流式接口接收音频，支持 MP3、Ogg Opus 和裸 PCM。
 
+**音色列表与试听**　[3.0（默认）](references/voices-3.0.md) · [2.0](references/voices-2.0.md) · [1.0](references/voices-1.0.md)
+
 ## 快速开始
 
 准备 Python 3.9 或更高版本，以及已开通语音合成服务的豆包语音账号。脚本只用 Python 标准库，无需安装依赖。以下命令均从仓库根目录运行。
