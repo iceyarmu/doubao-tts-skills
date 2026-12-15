@@ -1,120 +1,124 @@
 # 豆包 TTS 1.0 音色
 
-按名称、场景、性别、语种或 ID 搜索。把音色 ID 原样传给 `--voice`，使用 `--model 1.0`。「性别」按音色 ID 中的 `female`（女）和 `male`（男）标注。
+按名称、场景、性别、语种、声音特点、角色或 ID 搜索。把音色 ID 原样传给 `--voice`，使用 `--model 1.0`。「性别」按音色 ID 中的 `female`（女）和 `male`（男）标注。
 
 整理自[官方音色表](https://docs.volcengine.com/docs/zh/doubao-voice/tone-list-3.md)，2026-12-15。共 108 条记录，103 个不同 ID。保留不同场景下的同一音色。
+
+试听链接来自火山引擎 [ListSpeakers](https://docs.volcengine.com/docs/zh/doubao-voice/list-speakers-large-model-sound-list-new-interface.md)。同一音色有多种语言的样音时，按语种区分。部分日语和西语样音使用官方短试听（`ShortTrialURL`）。
+
+「备注」是对试听片段的主观听感和选角建议。语气和节奏会随台词变化。部分音色共用同一段样音。支持多种语言的音色不一定每种语言都有样音。有两段样音时，按语种分别描述。
 
 对应的 2.0 名称仅供检索，切换版本时请查阅 [2.0 目录](voices-2.0.md) 获取对应 ID。情感列描述音色能力，旧版不使用 3.0 标签。
 
 ## 预置音色
 
-| 场景 | 名称 | 音色 ID | 性别 | 语种 / 方言 | 情感 | 标签 | 对应 2.0 音色 | MIX |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 多情感 | 冷酷哥哥（多情感） | `zh_male_lengkugege_emo_v2_mars_bigtts` | 男 | 中文 | 生气、冷漠、恐惧、开心、厌恶、中性、悲伤、沮丧 |  | 冷酷哥哥 2.0 | 否 |
-| 多情感 | 甜心小美（多情感） | `zh_female_tianxinxiaomei_emo_v2_mars_bigtts` | 女 | 中文 | 悲伤、恐惧、厌恶、中性 | 剪映同款 |  | 否 |
-| 多情感 | 广州德哥（多情感） | `zh_male_guangzhoudege_emo_mars_bigtts` | 男 | 中文 | 生气、恐惧、中性 | 剪映同款 |  | 是 |
-| 多情感 | 京腔侃爷（多情感） | `zh_male_jingqiangkanye_emo_mars_bigtts` | 男 | 中文 | 开心、生气、惊讶、厌恶、中性 | 剪映同款 |  | 是 |
-| 多情感 | 邻居阿姨（多情感） | `zh_female_linjuayi_emo_v2_mars_bigtts` | 女 | 中文 | 中性、愤怒、冷漠、沮丧、惊讶 | 剪映同款 | 邻居阿姨 2.0 | 否 |
-| 多情感 | 优柔公子（多情感） | `zh_male_yourougongzi_emo_v2_mars_bigtts` | 男 | 中文 | 开心、生气、恐惧、厌恶、激动、中性、沮丧 | 剪映同款 | 优柔公子 2.0 | 否 |
-| 多情感 | 儒雅男友（多情感） | `zh_male_ruyayichen_emo_v2_mars_bigtts` | 男 | 中文 | 开心、悲伤、生气、恐惧、激动、冷漠、中性 | 剪映同款 | 儒雅逸辰 2.0 | 否 |
-| 多情感 | 俊朗男友（多情感） | `zh_male_junlangnanyou_emo_v2_mars_bigtts` | 男 | 中文 | 开心、悲伤、生气、惊讶、恐惧、中性 | 剪映同款 |  | 否 |
-| 多情感 | 北京小爷（多情感） | `zh_male_beijingxiaoye_emo_v2_mars_bigtts` | 男 | 中文 | 生气，惊讶，恐惧，激动，冷漠，中性 |  |  | 否 |
-| 多情感 | 柔美女友（多情感） | `zh_female_roumeinvyou_emo_v2_mars_bigtts` | 女 | 中文 | 开心，悲伤，生气，惊讶，恐惧，厌恶，激动，冷漠，中性 |  | 柔美女友 2.0 | 否 |
-| 多情感 | 阳光青年（多情感） | `zh_male_yangguangqingnian_emo_v2_mars_bigtts` | 男 | 中文 | 开心，悲伤，生气，恐惧，激动，冷漠，中性 |  | 阳光青年 2.0 | 否 |
-| 多情感 | 魅力女友（多情感） | `zh_female_meilinvyou_emo_v2_mars_bigtts` | 女 | 中文 | 悲伤，恐惧，中性 |  | 魅力女友 2.0 | 否 |
-| 多情感 | 爽快思思（多情感） | `zh_female_shuangkuaisisi_emo_v2_mars_bigtts` | 女 | 中文,英式英语 | 开心，悲伤，生气，惊讶，激动，冷漠，中性 |  | 爽快思思 2.0 | 否 |
-| 多情感 | 深夜播客（多情感） | `zh_male_shenyeboke_emo_v2_mars_bigtts` | 男 | 中文 | 惊讶、悲伤、中性、厌恶、开心、恐惧、激动、沮丧、冷漠、生气 | 猫箱同款 | 深夜播客 2.0 | 否 |
-| 多情感 | Candice | `en_female_candice_emo_v2_mars_bigtts` | 女 | 美式英语 | 深情、愤怒、ASMR、对话/闲聊、兴奋、愉悦、中性、温暖 |  |  | 否 |
-| 教育场景 | Tina老师 | `zh_female_yingyujiaoyu_mars_bigtts` | 女 | 中文,英式英语 |  |  | Tina老师 2.0 | 是 |
-| 通用场景 | 亲切女声 | `zh_female_qinqienvsheng_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 亲切女声 2.0 | 是 |
-| 通用场景 | 阳光阿辰 | `zh_male_qingyiyuxuan_mars_bigtts` | 男 | 中文 |  |  |  | 是 |
-| 通用场景 | 快乐小东 | `zh_male_xudong_conversation_wvae_bigtts` | 男 | 中文 |  | 豆包同款 | 快乐小东 2.0 | 是 |
-| 通用场景 | 开朗学长 | `en_male_jason_conversation_wvae_bigtts` | 男 | 中文 |  | 豆包同款 | 开朗学长 2.0 | 是 |
-| 通用场景 | 甜美桃子 | `zh_female_tianmeitaozi_mars_bigtts` | 女 | 中文 |  |  | 甜美桃子 2.0 | 是 |
-| 通用场景 | 清新女声 | `zh_female_qingxinnvsheng_mars_bigtts` | 女 | 中文 |  |  | 清新女声 2.0 | 是 |
-| 通用场景 | 知性女声 | `zh_female_zhixingnvsheng_mars_bigtts` | 女 | 中文 |  |  | 知性女声 2.0 | 是 |
-| 通用场景 | 清爽男大 | `zh_male_qingshuangnanda_mars_bigtts` | 男 | 中文 |  | 豆包同款 | 清爽男大 2.0 | 是 |
-| 通用场景 | 邻家女孩 | `zh_female_linjianvhai_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 邻家女孩 2.0 | 是 |
-| 通用场景 | 渊博小叔 | `zh_male_yuanboxiaoshu_moon_bigtts` | 男 | 中文 |  | 豆包同款、剪映同款 | 渊博小叔 2.0 | 是 |
-| 通用场景 | 阳光青年 | `zh_male_yangguangqingnian_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 阳光青年 2.0 | 是 |
-| 通用场景 | 甜美小源 | `zh_female_tianmeixiaoyuan_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 甜美小源 2.0 | 是 |
-| 通用场景 | 清澈梓梓 | `zh_female_qingchezizi_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 清澈梓梓 2.0 | 是 |
-| 通用场景 | 解说小明 | `zh_male_jieshuoxiaoming_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 解说小明 2.0 | 是 |
-| 通用场景 | 开朗姐姐 | `zh_female_kailangjiejie_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 开朗姐姐 2.0 | 是 |
-| 通用场景 | 邻家男孩 | `zh_male_linjiananhai_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 邻家男孩 2.0 | 是 |
-| 通用场景 | 甜美悦悦 | `zh_female_tianmeiyueyue_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 甜美悦悦 2.0 | 是 |
-| 通用场景 | 心灵鸡汤 | `zh_female_xinlingjitang_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 心灵鸡汤 2.0 | 是 |
-| 通用场景 | 温柔小哥 | `zh_male_wenrouxiaoge_mars_bigtts` | 男 | 中文 |  |  | 温柔小哥 2.0 | 是 |
-| 通用场景 | 灿灿/Shiny | `zh_female_cancan_mars_bigtts` | 女 | 中文,美式英语 |  |  | 知性灿灿 2.0 | 是 |
-| 通用场景 | 爽快思思/Skye | `zh_female_shuangkuaisisi_moon_bigtts` | 女 | 中文,美式英语 |  | 豆包同款 | 爽快思思 2.0 | 是 |
-| 通用场景 | 温暖阿虎/Alvin | `zh_male_wennuanahu_moon_bigtts` | 男 | 中文,美式英语 |  | 豆包同款 | 温暖阿虎/Alvin 2.0 | 是 |
-| 通用场景 | 少年梓辛/Brayan | `zh_male_shaonianzixin_moon_bigtts` | 男 | 中文,美式英语 |  | 豆包同款、剪映同款 | 少年梓辛/Brayan 2.0 | 是 |
-| 趣味口音 | 粤语小溏 | `zh_female_yueyunv_mars_bigtts` | 女 | 中文 |  |  |  | 是 |
-| 趣味口音 | 豫州子轩 | `zh_male_yuzhouzixuan_moon_bigtts` | 男 | 中文-河南口音 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 呆萌川妹 | `zh_female_daimengchuanmei_moon_bigtts` | 女 | 中文-四川口音 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 广西远舟 | `zh_male_guangxiyuanzhou_moon_bigtts` | 男 | 中文-广西口音 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 双节棍小哥 | `zh_male_zhoujielun_emo_v2_mars_bigtts` | 男 | 中文-台湾口音 |  | 抖音同款、剪映同款、豆包同款 |  | 否 |
-| 趣味口音 | 湾湾小何 | `zh_female_wanwanxiaohe_moon_bigtts` | 女 | 中文-台湾口音 |  | 豆包同款 | 小何 2.0 | 是 |
-| 趣味口音 | 湾区大叔 | `zh_female_wanqudashu_moon_bigtts` | 女 | 中文-广东口音 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 广州德哥 | `zh_male_guozhoudege_moon_bigtts` | 男 | 中文-广东口音 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 浩宇小哥 | `zh_male_haoyuxiaoge_moon_bigtts` | 男 | 中文-青岛口音 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 北京小爷 | `zh_male_beijingxiaoye_moon_bigtts` | 男 | 中文-北京口音 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 京腔侃爷/Harmony | `zh_male_jingqiangkanye_moon_bigtts` | 男 | 中文-北京口音,美式英语 |  | 豆包同款 |  | 是 |
-| 趣味口音 | 妹坨洁儿 | `zh_female_meituojieer_moon_bigtts` | 女 | 中文-长沙口音 |  | 豆包同款、剪映同款 |  | 是 |
-| 角色扮演 | 奶气萌娃 | `zh_male_naiqimengwa_mars_bigtts` | 男 | 中文 |  | 剪映同款、豆包同款 | 奶气萌娃 2.0 | 是 |
-| 角色扮演 | 婆婆 | `zh_female_popo_mars_bigtts` | 女 | 中文 |  | 剪映同款、抖音同款、豆包同款 | 婆婆 2.0 | 是 |
-| 角色扮演 | 高冷御姐 | `zh_female_gaolengyujie_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 高冷御姐 2.0 | 是 |
-| 角色扮演 | 傲娇霸总 | `zh_male_aojiaobazong_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 傲娇霸总 2.0 | 是 |
-| 角色扮演 | 魅力女友 | `zh_female_meilinvyou_moon_bigtts` | 女 | 中文 |  | 豆包同款、剪映同款 | 魅力女友 2.0 | 是 |
-| 角色扮演 | 深夜播客 | `zh_male_shenyeboke_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 深夜播客 2.0 | 是 |
-| 角色扮演 | 柔美女友 | `zh_female_sajiaonvyou_moon_bigtts` | 女 | 中文 |  | 豆包同款、剪映同款 | 柔美女友 2.0 | 是 |
-| 角色扮演 | 撒娇学妹 | `zh_female_yuanqinvyou_moon_bigtts` | 女 | 中文 |  | 豆包同款、剪映同款 | 撒娇学妹 2.0 | 是 |
-| 角色扮演 | 东方浩然 | `zh_male_dongfanghaoran_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 东方浩然 2.0 | 是 |
-| 外语音色 | Lucas | `zh_male_M100_conversation_wvae_bigtts` | 男 | 美式英语 |  | 豆包同款 |  | 是 |
-| 外语音色 | Adam | `en_male_adam_mars_bigtts` | 男 | 美式英语 |  |  |  | 是 |
-| 外语音色 | Amanda | `en_female_amanda_mars_bigtts` | 女 | 美式英语 |  |  |  | 是 |
-| 外语音色 | Jackson | `en_male_jackson_mars_bigtts` | 男 | 美式英语 |  |  |  | 是 |
-| 外语音色 | Daniel | `zh_male_xudong_conversation_wvae_bigtts` | 男 | 美式英语 |  | 豆包同款 |  | 是 |
-| 外语音色 | Smith | `en_male_smith_mars_bigtts` | 男 | 英式英语 |  |  |  | 是 |
-| 外语音色 | Anna | `en_female_anna_mars_bigtts` | 女 | 英式英语 |  |  |  | 是 |
-| 外语音色 | Sarah | `en_female_sarah_mars_bigtts` | 女 | 澳洲英语 |  |  |  | 是 |
-| 外语音色 | Dryw | `en_male_dryw_mars_bigtts` | 男 | 澳洲英语 |  |  |  | 是 |
-| 外语音色 | Diana | `multi_female_maomao_conversation_wvae_bigtts` | 女 | 西语 |  |  |  | 否 |
-| 外语音色 | Lucía | `multi_male_M100_conversation_wvae_bigtts` | 男 | 西语 |  |  |  | 否 |
-| 外语音色 | Sofía | `multi_female_sophie_conversation_wvae_bigtts` | 女 | 西语 |  |  |  | 否 |
-| 外语音色 | Daníel | `multi_male_xudong_conversation_wvae_bigtts` | 男 | 西语 |  |  |  | 否 |
-| 外语音色 | ひかる（光） | `multi_zh_male_youyoujunzi_moon_bigtts` | 男 | 日语 |  |  |  | 否 |
-| 外语音色 | さとみ（智美） | `multi_female_sophie_conversation_wvae_bigtts` | 女 | 日语 |  |  |  | 否 |
-| 外语音色 | まさお（正男） | `multi_male_xudong_conversation_wvae_bigtts` | 男 | 日语 |  |  |  | 否 |
-| 外语音色 | つき（月） | `multi_female_maomao_conversation_wvae_bigtts` | 女 | 日语 |  |  |  | 否 |
-| 外语音色 | あけみ（朱美） | `multi_female_gaolengyujie_moon_bigtts` | 女 | 日语 |  |  |  | 否 |
-| 外语音色 | かずね（和音）/JavierorÁlvaro | `multi_male_jingqiangkanye_moon_bigtts` | 男 | 日语,西语 |  |  |  | 否 |
-| 外语音色 | はるこ（晴子）/Esmeralda | `multi_female_shuangkuaisisi_moon_bigtts` | 女 | 日语,西语 |  |  |  | 否 |
-| 外语音色 | ひろし（広志）/Roberto | `multi_male_wanqudashu_moon_bigtts` | 男 | 日语,西语 |  |  |  | 否 |
-| 视频配音 | 悠悠君子 | `zh_male_M100_conversation_wvae_bigtts` | 男 | 中文 |  | 豆包同款 | 悠悠君子 2.0 | 是 |
-| 视频配音 | 文静毛毛 | `zh_female_maomao_conversation_wvae_bigtts` | 女 | 中文 |  | 豆包同款 | 文静毛毛 2.0 | 是 |
-| 视频配音 | 温柔小雅 | `zh_female_wenrouxiaoya_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 温柔小雅 2.0 | 是 |
-| 视频配音 | 天才童声 | `zh_male_tiancaitongsheng_mars_bigtts` | 男 | 中文 |  |  | 天才童声 2.0 | 是 |
-| 视频配音 | 猴哥 | `zh_male_sunwukong_mars_bigtts` | 男 | 中文 |  |  | 猴哥 2.0 | 是 |
-| 视频配音 | 熊二 | `zh_male_xionger_mars_bigtts` | 男 | 中文 |  | 抖音同款、剪映同款、豆包同款 | 熊二 2.0 | 是 |
-| 视频配音 | 佩奇猪 | `zh_female_peiqi_mars_bigtts` | 女 | 中文 |  | 抖音同款、剪映同款、豆包同款 | 佩奇猪 2.0 | 是 |
-| 视频配音 | 武则天 | `zh_female_wuzetian_mars_bigtts` | 女 | 中文 |  | 剪映同款 | 武则天 2.0 | 是 |
-| 视频配音 | 顾姐 | `zh_female_gujie_mars_bigtts` | 女 | 中文 |  | 抖音同款、剪映同款 | 顾姐 2.0 | 是 |
-| 视频配音 | 樱桃丸子 | `zh_female_yingtaowanzi_mars_bigtts` | 女 | 中文 |  | 剪映同款、抖音同款、豆包同款 | 樱桃丸子 2.0 | 是 |
-| 视频配音 | 广告解说 | `zh_male_chunhui_mars_bigtts` | 男 | 中文 |  | 剪映同款 | 广告解说 2.0 | 是 |
-| 视频配音 | 少儿故事 | `zh_female_shaoergushi_mars_bigtts` | 女 | 中文 |  |  | 少儿故事 2.0 | 是 |
-| 视频配音 | 四郎 | `zh_male_silang_mars_bigtts` | 男 | 中文 |  | 抖音同款、剪映同款、豆包同款 | 四郎 2.0 | 是 |
-| 视频配音 | 俏皮女声 | `zh_female_qiaopinvsheng_mars_bigtts` | 女 | 中文 |  |  | 俏皮女声 2.0 | 是 |
-| 视频配音 | 懒音绵宝 | `zh_male_lanxiaoyang_mars_bigtts` | 男 | 中文 |  |  | 懒音绵宝 2.0 | 是 |
-| 视频配音 | 亮嗓萌仔 | `zh_male_dongmanhaimian_mars_bigtts` | 男 | 中文 |  |  | 亮嗓萌仔 2.0 | 是 |
-| 视频配音 | 鸡汤妹妹/Hope | `zh_female_jitangmeimei_mars_bigtts` | 女 | 中文,美式英语 |  | 抖音同款、豆包同款 | 鸡汤妹妹/Hope 2.0 | 是 |
-| 视频配音 | 贴心女声/Candy | `zh_female_tiexinnvsheng_mars_bigtts` | 女 | 中文,美式英语 |  |  | 贴心女声/Candy 2.0 | 是 |
-| 视频配音 | 萌丫头/Cutey | `zh_female_mengyatou_mars_bigtts` | 女 | 中文,美式英语 |  |  | 萌丫头/Cutey 2.0 | 是 |
-| 有声阅读 | 悬疑解说 | `zh_male_changtianyi_mars_bigtts` | 男 | 中文 |  | 剪映同款、抖音同款、豆包同款 | 悬疑解说 2.0 | 是 |
-| 有声阅读 | 儒雅青年 | `zh_male_ruyaqingnian_mars_bigtts` | 男 | 中文 |  | 番茄小说同款、豆包同款、剪映同款 | 儒雅青年 2.0 | 是 |
-| 有声阅读 | 霸气青叔 | `zh_male_baqiqingshu_mars_bigtts` | 男 | 中文 |  | 番茄小说同款、豆包同款、剪映同款 | 霸气青叔 2.0 | 是 |
-| 有声阅读 | 擎苍 | `zh_male_qingcang_mars_bigtts` | 男 | 中文 |  | 番茄小说同款、剪映同款、豆包同款、抖音同款 | 擎苍 2.0 | 是 |
-| 有声阅读 | 活力小哥 | `zh_male_yangguangqingnian_mars_bigtts` | 男 | 中文 |  |  | 活力小哥 2.0 | 是 |
-| 有声阅读 | 古风少御 | `zh_female_gufengshaoyu_mars_bigtts` | 女 | 中文 |  |  | 古风少御 2.0 | 是 |
-| 有声阅读 | 温柔淑女 | `zh_female_wenroushunv_mars_bigtts` | 女 | 中文 |  | 番茄小说同款、豆包同款、剪映同款 | 温柔淑女 2.0 | 是 |
-| 有声阅读 | 反卷青年 | `zh_male_fanjuanqingnian_mars_bigtts` | 男 | 中文 |  |  | 反卷青年 2.0 | 是 |
+| 场景 | 名称 | 音色 ID | 性别 | 语种 / 方言 | 情感 | 标签 | 对应 2.0 音色 | MIX | 试听 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 多情感 | 冷酷哥哥（多情感） | `zh_male_lengkugege_emo_v2_mars_bigtts` | 男 | 中文 | 生气、冷漠、恐惧、开心、厌恶、中性、悲伤、沮丧 |  | 冷酷哥哥 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_lengkugege_emo_v2_mars_bigtts.mp3) | 男声低稳，短句叮嘱里透着关切，适合嘴硬心软的哥哥。 |
+| 多情感 | 甜心小美（多情感） | `zh_female_tianxinxiaomei_emo_v2_mars_bigtts` | 女 | 中文 | 悲伤、恐惧、厌恶、中性 | 剪映同款 |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E7%94%9C%E5%BF%83%E5%B0%8F%E7%BE%8E.mp3) | 软糯少女声，问句上挑，叠词甜甜拖长，适合爱撒娇的小妹妹。 |
+| 多情感 | 广州德哥（多情感） | `zh_male_guangzhoudege_emo_mars_bigtts` | 男 | 中文 | 生气、恐惧、中性 | 剪映同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%B9%BF%E5%B7%9E%E5%BE%B7%E5%93%A5.mp3) | 男声浑圆，开头轻叹，问句尾音含笑，适合约老友喝茶的大叔。 |
+| 多情感 | 京腔侃爷（多情感） | `zh_male_jingqiangkanye_emo_mars_bigtts` | 男 | 中文 | 开心、生气、惊讶、厌恶、中性 | 剪映同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E4%BA%AC%E8%85%94%E4%BE%83%E7%88%B7.mp3) | 青年男声儿化明显，感叹拖长再抖包袱，适合京味喜剧里的贫嘴邻居。 |
+| 多情感 | 邻居阿姨（多情感） | `zh_female_linjuayi_emo_v2_mars_bigtts` | 女 | 中文 | 中性、愤怒、冷漠、沮丧、惊讶 | 剪映同款 | 邻居阿姨 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%82%BB%E5%B1%85%E9%98%BF%E5%A7%A8.mp3) | 成熟女声亲切，连着发问又放慢叮咛，适合热心照应人的邻居大姐。 |
+| 多情感 | 优柔公子（多情感） | `zh_male_yourougongzi_emo_v2_mars_bigtts` | 男 | 中文 | 开心、生气、恐惧、厌恶、激动、中性、沮丧 | 剪映同款 | 优柔公子 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E4%BC%98%E6%9F%94%E5%85%AC%E5%AD%90.mp3) | 男声低柔带气，停顿悠长，字尾渐淡，适合清冷琴师或古风独白。 |
+| 多情感 | 儒雅男友（多情感） | `zh_male_ruyayichen_emo_v2_mars_bigtts` | 男 | 中文 | 开心、悲伤、生气、恐惧、激动、冷漠、中性 | 剪映同款 | 儒雅逸辰 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%84%92%E9%9B%85%E7%94%B7%E5%8F%8B.mp3) | 男声清朗，前句吟咏后句加快，语带赞赏，适合风雅健谈的书生。 |
+| 多情感 | 俊朗男友（多情感） | `zh_male_junlangnanyou_emo_v2_mars_bigtts` | 男 | 中文 | 开心、悲伤、生气、惊讶、恐惧、中性 | 剪映同款 |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E4%BF%8A%E6%9C%97%E7%94%B7%E5%8F%8B.mp3) | 青年男声清润，短句间停得久，语气坚定温柔，适合安慰恋人的男主。 |
+| 多情感 | 北京小爷（多情感） | `zh_male_beijingxiaoye_emo_v2_mars_bigtts` | 男 | 中文 | 生气，惊讶，恐惧，激动，冷漠，中性 |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/zh_male_beijingxiaoye_emo_v2_mars_bigtts.mp3) | 男声轻快带京腔，儿化顺溜，重音透着得意，适合胡同美食向导。 |
+| 多情感 | 柔美女友（多情感） | `zh_female_roumeinvyou_emo_v2_mars_bigtts` | 女 | 中文 | 开心，悲伤，生气，惊讶，恐惧，厌恶，激动，冷漠，中性 |  | 柔美女友 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%9F%94%E7%BE%8E%E5%A5%B3%E5%8F%8B.mp3) | 少女声细软带喘，慢慢问候又轻声哄人，适合深夜陪聊的恋人。 |
+| 多情感 | 阳光青年（多情感） | `zh_male_yangguangqingnian_emo_v2_mars_bigtts` | 男 | 中文 | 开心，悲伤，生气，恐惧，激动，冷漠，中性 |  | 阳光青年 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%98%B3%E5%85%89%E9%9D%92%E5%B9%B4.mp3) | 少年感男声高亮，感叹句跳得高，后段越说越快，适合乐天社团团长。 |
+| 多情感 | 魅力女友（多情感） | `zh_female_meilinvyou_emo_v2_mars_bigtts` | 女 | 中文 | 悲伤，恐惧，中性 |  | 魅力女友 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%AD%85%E5%8A%9B%E5%A5%B3%E5%8F%8B.mp3) | 女声低柔多气，拖腔里带轻哼，适合半撒娇半命令的黏人恋人。 |
+| 多情感 | 爽快思思（多情感） | `zh_female_shuangkuaisisi_emo_v2_mars_bigtts` | 女 | 中文,英式英语 | 开心，悲伤，生气，惊讶，激动，冷漠，中性 |  | 爽快思思 2.0 | 否 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E7%88%BD%E5%BF%AB%E6%80%9D%E6%80%9D.mp3) | 年轻女声清爽，列举时节奏轻快，收尾直接发问，适合邀约出游的闺蜜。 |
+| 多情感 | 深夜播客（多情感） | `zh_male_shenyeboke_emo_v2_mars_bigtts` | 男 | 中文 | 惊讶、悲伤、中性、厌恶、开心、恐惧、激动、沮丧、冷漠、生气 | 猫箱同款 | 深夜播客 2.0 | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/tts-zh_male_shenyeboke_emo_v2_mars_bigtts.mp3) | 男声低醇，问句后刻意留白，再轻轻接话，适合怀旧情感电台主播。 |
+| 多情感 | Candice | `en_female_candice_emo_v2_mars_bigtts` | 女 | 美式英语 | 深情、愤怒、ASMR、对话/闲聊、兴奋、愉悦、中性、温暖 |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/en_female_candice_emo_v2_mars_bigtts.mp3) | 女声偏低圆润，连读流利，末句赞叹轻巧，适合谈书的知性好友。 |
+| 教育场景 | Tina老师 | `zh_female_yingyujiaoyu_mars_bigtts` | 女 | 中文,英式英语 |  |  | Tina老师 2.0 | 是 | [中文试听（含英语口令）](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_yingyujiaoyu_mars_bigtts.mp3) | 女声清亮饱满，关键词放慢加重，口令短促，适合带游戏的英语老师。 |
+| 通用场景 | 亲切女声 | `zh_female_qinqienvsheng_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 亲切女声 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E4%BA%B2%E5%88%87%E5%A5%B3%E5%A3%B0.mp3) | 女声轻甜，叠字跳跃，末句放柔，适合每天问候的治愈系助手。 |
+| 通用场景 | 阳光阿辰 | `zh_male_qingyiyuxuan_mars_bigtts` | 男 | 中文 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%98%B3%E5%85%89%E9%98%BF%E8%BE%B0.mp3) | 青年男声温暖，起句短，随后一口气打趣，适合会哄人的校园学长。 |
+| 通用场景 | 快乐小东 | `zh_male_xudong_conversation_wvae_bigtts` | 男 | 中文 |  | 豆包同款 | 快乐小东 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%BF%AB%E4%B9%90%E5%B0%8F%E4%B8%9C.mp3) | 低沉男声略粗，叙述慢，喊话忽然扬起，适合追忆青春的成年旁白。 |
+| 通用场景 | 开朗学长 | `en_male_jason_conversation_wvae_bigtts` | 男 | 中文 |  | 豆包同款 | 开朗学长 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Gavin.mp3) | 男声清亮，开头一声招呼很响，后句平实，适合爽快热心的同班男生。 |
+| 通用场景 | 甜美桃子 | `zh_female_tianmeitaozi_mars_bigtts` | 女 | 中文 |  |  | 甜美桃子 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E7%94%9C%E7%BE%8E%E6%A1%83%E5%AD%90.mp3) | 女声清透，停顿像在思考，举例时语速加快，适合旅行访谈嘉宾。 |
+| 通用场景 | 清新女声 | `zh_female_qingxinnvsheng_mars_bigtts` | 女 | 中文 |  |  | 清新女声 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_qingxinnvsheng_mars_bigtts.mp3) | 女声柔亮，朗读节拍匀净，换气轻柔，适合晨间散文或风光片旁白。 |
+| 通用场景 | 知性女声 | `zh_female_zhixingnvsheng_mars_bigtts` | 女 | 中文 |  |  | 知性女声 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_zhixingnvsheng_mars_bigtts.mp3) | 女声清亮，排比句一顿一扬，朗诵感强，适合文学赏析课老师。 |
+| 通用场景 | 清爽男大 | `zh_male_qingshuangnanda_mars_bigtts` | 男 | 中文 |  | 豆包同款 | 清爽男大 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_qingshuangnanda_mars_bigtts.mp3) | 中性少年音，咬字清脆，短句一层层加重，适合青春宣言领读者。 |
+| 通用场景 | 邻家女孩 | `zh_female_linjianvhai_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 邻家女孩 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%82%BB%E5%AE%B6%E5%A5%B3%E5%AD%A9.mp3) | 少女声软甜，语尾拖长又上挑，兴奋中带点腼腆，适合邻家玩伴。 |
+| 通用场景 | 渊博小叔 | `zh_male_yuanboxiaoshu_moon_bigtts` | 男 | 中文 |  | 豆包同款、剪映同款 | 渊博小叔 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B8%8A%E5%8D%9A%E5%B0%8F%E5%8F%94.mp3) | 男声低厚，讲道理时放慢，列举时有条不紊，适合博学的导师。 |
+| 通用场景 | 阳光青年 | `zh_male_yangguangqingnian_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 阳光青年 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%98%B3%E5%85%89%E9%9D%92%E5%B9%B4.mp3) | 少年感男声高亮，感叹句跳得高，后段越说越快，适合乐天社团团长。 |
+| 通用场景 | 甜美小源 | `zh_female_tianmeixiaoyuan_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 甜美小源 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E7%94%9C%E7%BE%8E%E5%B0%8F%E6%BA%90.mp3) | 少女声高甜，问候响亮，句尾轻轻翘起，适合主动搭话的虚拟助手。 |
+| 通用场景 | 清澈梓梓 | `zh_female_qingchezizi_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 清澈梓梓 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B8%85%E6%BE%88%E6%A2%93%E6%A2%93.mp3) | 女声饱满，换气明显，开场热情随后放缓，适合分享体验的瑜伽教练。 |
+| 通用场景 | 解说小明 | `zh_male_jieshuoxiaoming_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 解说小明 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E8%A7%A3%E8%AF%B4%E5%B0%8F%E6%98%8E.mp3) | 男声低暖，招呼短促，后面几次欲言又止，适合紧张告白的男生。 |
+| 通用场景 | 开朗姐姐 | `zh_female_kailangjiejie_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 开朗姐姐 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%BC%80%E6%9C%97%E5%A7%90%E5%A7%90.mp3) | 女声成熟柔亮，先轻快问候再舒展叙述，适合旅行电台主持人。 |
+| 通用场景 | 邻家男孩 | `zh_male_linjiananhai_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 邻家男孩 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%82%BB%E5%AE%B6%E7%94%B7%E5%AD%A9.mp3) | 青年男声明亮，语调一路上扬，换气急，适合初遇时激动的追求者。 |
+| 通用场景 | 甜美悦悦 | `zh_female_tianmeiyueyue_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 甜美悦悦 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E7%94%9C%E7%BE%8E%E6%82%A6%E6%82%A6.mp3) | 女声甜润，列举时轻重错落，问句柔和，适合与听众互动的影评主播。 |
+| 通用场景 | 心灵鸡汤 | `zh_female_xinlingjitang_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 心灵鸡汤 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%BF%83%E7%81%B5%E9%B8%A1%E6%B1%A4.mp3) | 女声柔和，呼吸声近，短句之间停得久，适合夜读或内心独白。 |
+| 通用场景 | 温柔小哥 | `zh_male_wenrouxiaoge_mars_bigtts` | 男 | 中文 |  |  | 温柔小哥 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_wenrouxiaoge_mars_bigtts.mp3) | 男声偏高干净，逐句交代又突然结巴，适合关心人却有点慌的男友。 |
+| 通用场景 | 灿灿/Shiny | `zh_female_cancan_mars_bigtts` | 女 | 中文,美式英语 |  |  | 知性灿灿 2.0 | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_cancan_mars_bigtts.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/shiny.mp3) | 中文清甜带笑，像主动搭话的朋友。英语停顿分明，适合温和打气的陪练。 |
+| 通用场景 | 爽快思思/Skye | `zh_female_shuangkuaisisi_moon_bigtts` | 女 | 中文,美式英语 |  | 豆包同款 | 爽快思思 2.0 | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E7%88%BD%E5%BF%AB%E6%80%9D%E6%80%9D.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Skye.mp3) | 中文爽朗，邀约时尾音上扬，适合出游搭子。英语略低，重音舒展，适合生活播客。 |
+| 通用场景 | 温暖阿虎/Alvin | `zh_male_wennuanahu_moon_bigtts` | 男 | 中文,美式英语 |  | 豆包同款 | 温暖阿虎/Alvin 2.0 | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B8%A9%E6%9A%96%E9%98%BF%E8%99%8E.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Alvin.mp3) | 中文温厚，句尾轻收，适合体贴的伴侣。英语问句短而有力，适合健谈的访谈主持。 |
+| 通用场景 | 少年梓辛/Brayan | `zh_male_shaonianzixin_moon_bigtts` | 男 | 中文,美式英语 |  | 豆包同款、剪映同款 | 少年梓辛/Brayan 2.0 | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%B0%91%E5%B9%B4%E6%A2%93%E8%BE%9B.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Brayan.mp3) | 中文明亮带轻笑，像热情的学长。英语连读轻快，适合分享校园趣事的少年。 |
+| 趣味口音 | 粤语小溏 | `zh_female_yueyunv_mars_bigtts` | 女 | 中文 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_yueyunv_mars_bigtts.mp3) | 粤语女声清甜，先扬声劝慰再轻快保证，适合讲义气的闺蜜。 |
+| 趣味口音 | 豫州子轩 | `zh_male_yuzhouzixuan_moon_bigtts` | 男 | 中文-河南口音 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E8%B1%AB%E5%B7%9E%E5%AD%90%E8%BD%A9.mp3) | 男声厚实带河南腔，顿挫间透着自豪，适合推荐家乡小吃的老乡。 |
+| 趣味口音 | 呆萌川妹 | `zh_female_daimengchuanmei_moon_bigtts` | 女 | 中文-四川口音 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%91%86%E8%90%8C%E5%B7%9D%E5%A6%B9.mp3) | 川味少女声软糯，句句拖着语气词，适合撒娇央求出门的妹妹。 |
+| 趣味口音 | 广西远舟 | `zh_male_guangxiyuanzhou_moon_bigtts` | 男 | 中文-广西口音 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%B9%BF%E8%A5%BF%E8%BF%9C%E8%88%9F.mp3) | 男声清亮带广西口音，尾音扬得欢，适合热情介绍山水的本地导游。 |
+| 趣味口音 | 双节棍小哥 | `zh_male_zhoujielun_emo_v2_mars_bigtts` | 男 | 中文-台湾口音 |  | 抖音同款、剪映同款、豆包同款 |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%8F%8C%E8%8A%82%E6%A3%8D%E5%B0%8F%E5%93%A5.mp3) | 男声低而略哑，押韵短句紧接着念，适合街头少年或节奏独白。 |
+| 趣味口音 | 湾湾小何 | `zh_female_wanwanxiaohe_moon_bigtts` | 女 | 中文-台湾口音 |  | 豆包同款 | 小何 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B9%BE%E6%B9%BE%E5%B0%8F%E4%BD%95.mp3) | 女声甜软带台湾腔，从雀跃转到委屈，适合替朋友打抱不平的女孩。 |
+| 趣味口音 | 湾区大叔 | `zh_female_wanqudashu_moon_bigtts` | 女 | 中文-广东口音 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B9%BE%E5%8C%BA%E5%A4%A7%E5%8F%94.mp3) | 样音听感偏男声，与 ID 标注有出入。广东口音，拖腔亲切，适合开导晚辈的叔伯。 |
+| 趣味口音 | 广州德哥 | `zh_male_guozhoudege_moon_bigtts` | 男 | 中文-广东口音 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%B9%BF%E5%B7%9E%E5%BE%B7%E5%93%A5.mp3) | 男声浑圆，开头轻叹，问句尾音含笑，适合约老友喝茶的大叔。 |
+| 趣味口音 | 浩宇小哥 | `zh_male_haoyuxiaoge_moon_bigtts` | 男 | 中文-青岛口音 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B5%A9%E5%AE%87%E5%B0%8F%E5%93%A5.mp3) | 男声鼻音略重，儿化和叠词连着来，适合边走边拿不定主意的旅伴。 |
+| 趣味口音 | 北京小爷 | `zh_male_beijingxiaoye_moon_bigtts` | 男 | 中文-北京口音 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%8C%97%E4%BA%AC%E5%B0%8F%E7%88%B7.mp3) | 男声低醇带京腔，先卖关子再细说，适合讲胡同掌故的文化向导。 |
+| 趣味口音 | 京腔侃爷/Harmony | `zh_male_jingqiangkanye_moon_bigtts` | 男 | 中文-北京口音,美式英语 |  | 豆包同款 |  | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E4%BA%AC%E8%85%94%E4%BE%83%E7%88%B7.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Harmony.mp3) | 中文儿化明显，拖长感叹再抖包袱，适合京味喜剧。英语重音有力，适合运动节目主持。 |
+| 趣味口音 | 妹坨洁儿 | `zh_female_meituojieer_moon_bigtts` | 女 | 中文-长沙口音 |  | 豆包同款、剪映同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%A6%B9%E5%9D%A8%E6%B4%81%E5%84%BF.mp3) | 女声甜亮带长沙口音，尾音拉长带笑，适合热络的街头探店博主。 |
+| 角色扮演 | 奶气萌娃 | `zh_male_naiqimengwa_mars_bigtts` | 男 | 中文 |  | 剪映同款、豆包同款 | 奶气萌娃 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_naiqimengwa_mars_bigtts.mp3) | 奶声奶气，几字一换气，尾音央求着上扬，适合不肯睡的小朋友。 |
+| 角色扮演 | 婆婆 | `zh_female_popo_mars_bigtts` | 女 | 中文 |  | 剪映同款、抖音同款、豆包同款 | 婆婆 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_popo_mars_bigtts.mp3) | 年长感女声略哑，逐字拖慢，语重心长，适合训诫小辈的奶奶。 |
+| 角色扮演 | 高冷御姐 | `zh_female_gaolengyujie_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 高冷御姐 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%AB%98%E5%86%B7%E5%BE%A1%E5%A7%90.mp3) | 女声冷清，开口轻叹，停顿后断然收句，适合下定决心分手的女主。 |
+| 角色扮演 | 傲娇霸总 | `zh_male_aojiaobazong_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 傲娇霸总 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%82%B2%E5%A8%87%E9%9C%B8%E6%80%BB.mp3) | 男声低沉贴耳，短句压低，字字带命令感，适合占有欲强的男主。 |
+| 角色扮演 | 魅力女友 | `zh_female_meilinvyou_moon_bigtts` | 女 | 中文 |  | 豆包同款、剪映同款 | 魅力女友 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E9%AD%85%E5%8A%9B%E5%A5%B3%E5%8F%8B.mp3) | 女声低柔多气，拖腔里带轻哼，适合半撒娇半命令的黏人恋人。 |
+| 角色扮演 | 深夜播客 | `zh_male_shenyeboke_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 深夜播客 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B7%B1%E5%A4%9C%E6%92%AD%E5%AE%A2.mp3) | 男声低柔微沙，气息绵长，句间留白多，适合深夜陪伴电台主播。 |
+| 角色扮演 | 柔美女友 | `zh_female_sajiaonvyou_moon_bigtts` | 女 | 中文 |  | 豆包同款、剪映同款 | 柔美女友 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%9F%94%E7%BE%8E%E5%A5%B3%E5%8F%8B.mp3) | 少女声细软带喘，慢慢问候又轻声哄人，适合深夜陪聊的恋人。 |
+| 角色扮演 | 撒娇学妹 | `zh_female_yuanqinvyou_moon_bigtts` | 女 | 中文 |  | 豆包同款、剪映同款 | 撒娇学妹 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%92%92%E5%A8%87%E5%AD%A6%E5%A6%B9.mp3) | 少女声娇甜，叠词一再加重，越说越急，适合满怀期待的吃货女友。 |
+| 角色扮演 | 东方浩然 | `zh_male_dongfanghaoran_moon_bigtts` | 男 | 中文 |  | 豆包同款 | 东方浩然 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E4%B8%9C%E6%96%B9%E6%B5%A9%E7%84%B6.mp3) | 男声厚实端正，排比句抑扬有度，适合天文地理科普片主讲人。 |
+| 外语音色 | Lucas | `zh_male_M100_conversation_wvae_bigtts` | 男 | 美式英语 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Lucas.mp3) | 男声温润，元音舒展，停顿后压低语调，适合朗读异地情书的青年。 |
+| 外语音色 | Adam | `en_male_adam_mars_bigtts` | 男 | 美式英语 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/en_male_adam_mars_bigtts.mp3) | 男声响亮，重音打得实，句末坚决，适合宣誓出征的竞技选手。 |
+| 外语音色 | Amanda | `en_female_amanda_mars_bigtts` | 女 | 美式英语 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/en_female_amanda_mars_bigtts.mp3) | 女声清冷平直，逐词读得清楚，适合分析悬疑小说伏笔的讲师。 |
+| 外语音色 | Jackson | `en_male_jackson_mars_bigtts` | 男 | 美式英语 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/en_male_jackson_mars_bigtts.mp3) | 青年男声爽朗，开头短促招呼，口令节拍鲜明，适合音乐节主持。 |
+| 外语音色 | Daniel | `zh_male_xudong_conversation_wvae_bigtts` | 男 | 美式英语 |  | 豆包同款 |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Daniel.mp3) | 男声低厚略沙，连读松缓，语气豁达，适合分享人生经验的前辈。 |
+| 外语音色 | Smith | `en_male_smith_mars_bigtts` | 男 | 英式英语 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/en_male_smith_mars_bigtts.mp3) | 男声低稳，呼吸可闻，逐句郑重表态，适合坚持原则的绅士角色。 |
+| 外语音色 | Anna | `en_female_anna_mars_bigtts` | 女 | 英式英语 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/en_female_anna_mars_bigtts.mp3) | 女声清亮，元音拉长，词组之间停顿明显，适合英语朗诵示范老师。 |
+| 外语音色 | Sarah | `en_female_sarah_mars_bigtts` | 女 | 澳洲英语 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/en_female_sarah_mars_bigtts.mp3) | 女声圆润，分句有轻巧起伏，语气坦率，适合分享旅途见闻的背包客。 |
+| 外语音色 | Dryw | `en_male_dryw_mars_bigtts` | 男 | 澳洲英语 |  |  |  | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/en_male_dryw_mars_bigtts.mp3) | 男声清晰稳健，短句停得准，长句逐渐加力，适合讲究细节的设计师。 |
+| 外语音色 | Diana | `multi_female_maomao_conversation_wvae_bigtts` | 女 | 西语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Diana.mp3) | 女声清润带气，语速从容，句末轻轻放低，适合生活随笔旁白。 |
+| 外语音色 | Lucía | `multi_male_M100_conversation_wvae_bigtts` | 男 | 西语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Luci%CC%81a.mp3) | 男声低而清晰，前后句重音呼应，语气坚定，适合鼓励队员的教练。 |
+| 外语音色 | Sofía | `multi_female_sophie_conversation_wvae_bigtts` | 女 | 西语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Sofi%CC%81a.mp3) | 女声温和略低，句间留白长，落音柔和，适合耐心劝导的老师。 |
+| 外语音色 | Daníel | `multi_male_xudong_conversation_wvae_bigtts` | 男 | 西语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/Dani%CC%81el.mp3) | 中低男声圆厚，列举时有节奏地换气，适合生活方式节目主持人。 |
+| 外语音色 | ひかる（光） | `multi_zh_male_youyoujunzi_moon_bigtts` | 男 | 日语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E3%81%B2%E3%81%8B%E3%82%8B.mp3) | 青年男声清朗，分句简洁，收尾郑重，适合沉着进言的年轻谋士。 |
+| 外语音色 | さとみ（智美） | `multi_female_sophie_conversation_wvae_bigtts` | 女 | 日语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E3%81%95%E3%81%A8%E3%81%BF.mp3) | 女声清透，连读舒展，换气后转为轻快，适合四季风景片旁白。 |
+| 外语音色 | まさお（正男） | `multi_male_xudong_conversation_wvae_bigtts` | 男 | 日语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E3%81%BE%E3%81%95%E3%81%8A.mp3) | 男声偏低平实，前段连贯，最后放慢道谢，适合不善表白的老友。 |
+| 外语音色 | つき（月） | `multi_female_maomao_conversation_wvae_bigtts` | 女 | 日语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E3%81%A4%E3%81%8D.mp3) | 女声清甜，列举时语尾微扬，感慨时放轻，适合日常生活短片旁白。 |
+| 外语音色 | あけみ（朱美） | `multi_female_gaolengyujie_moon_bigtts` | 女 | 日语 |  |  |  | 否 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%9C%B1%E7%BE%8E.mp3) | 女声温润，问候后稍停，问句缓缓抬起，适合重逢寒暄的熟人。 |
+| 外语音色 | かずね（和音）/JavierorÁlvaro | `multi_male_jingqiangkanye_moon_bigtts` | 男 | 日语,西语 |  |  |  | 否 | [日语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/short_trial_url/%E5%92%8C%E9%9F%B3.mp3) · [西语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/short_trial_url/Javier.mp3) | 日语中音清晰，分句一板一眼，适合车站播报。西语低而圆润，适合产品介绍。 |
+| 外语音色 | はるこ（晴子）/Esmeralda | `multi_female_shuangkuaisisi_moon_bigtts` | 女 | 日语,西语 |  |  |  | 否 | [日语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/short_trial_url/%E6%99%B4%E5%AD%90.mp3) · [西语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/short_trial_url/Esmeralda.mp3) | 日语清脆明亮，停顿规整，适合展馆向导。西语连读利落，适合语音客服。 |
+| 外语音色 | ひろし（広志）/Roberto | `multi_male_wanqudashu_moon_bigtts` | 男 | 日语,西语 |  |  |  | 否 | [日语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E5%BA%83%E5%BF%97.mp3) · [西语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/short_trial_url/Roberto.mp3) | 日语浑厚柔和，问句尾音上扬，适合耐心的老师。西语咬字饱满，适合培训讲师。 |
+| 视频配音 | 悠悠君子 | `zh_male_M100_conversation_wvae_bigtts` | 男 | 中文 |  | 豆包同款 | 悠悠君子 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%82%A0%E6%82%A0%E5%90%9B%E5%AD%90.mp3) | 青年男声温润，吸气后突然加重，结尾放轻，适合回忆亲情的独白。 |
+| 视频配音 | 文静毛毛 | `zh_female_maomao_conversation_wvae_bigtts` | 女 | 中文 |  | 豆包同款 | 文静毛毛 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%96%87%E9%9D%99%E6%AF%9B%E6%AF%9B.mp3) | 女声柔软带气，慢慢铺陈，叠词轻落，适合冬日恋爱散文朗读。 |
+| 视频配音 | 温柔小雅 | `zh_female_wenrouxiaoya_moon_bigtts` | 女 | 中文 |  | 豆包同款 | 温柔小雅 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/%E6%B8%A9%E6%9F%94%E5%B0%8F%E9%9B%85.mp3) | 女声轻细婉转，话到半途屡次停顿，适合含蓄试探心意的古风女子。 |
+| 视频配音 | 天才童声 | `zh_male_tiancaitongsheng_mars_bigtts` | 男 | 中文 |  |  | 天才童声 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_tiancaitongsheng_mars_bigtts.mp3) | 高亮童声，夸张拉长重音，越说越响，适合自信爱表现的小歌手。 |
+| 视频配音 | 猴哥 | `zh_male_sunwukong_mars_bigtts` | 男 | 中文 |  |  | 猴哥 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_sunwukong_mars_bigtts.mp3) | 男声尖亮带沙，高低跳转有戏曲念白味，适合神气十足的神话猴王。 |
+| 视频配音 | 熊二 | `zh_male_xionger_mars_bigtts` | 男 | 中文 |  | 抖音同款、剪映同款、豆包同款 | 熊二 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_xionger_mars_bigtts.mp3) | 男声厚亮带鼻音，句句用力，透着憨直劲，适合守护森林的动画伙伴。 |
+| 视频配音 | 佩奇猪 | `zh_female_peiqi_mars_bigtts` | 女 | 中文 |  | 抖音同款、剪映同款、豆包同款 | 佩奇猪 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_peiqi_mars_bigtts.mp3) | 女童声清脆，语速轻快，兴奋时吸气明显，适合领着伙伴玩耍的小女孩。 |
+| 视频配音 | 武则天 | `zh_female_wuzetian_mars_bigtts` | 女 | 中文 |  | 剪映同款 | 武则天 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_wuzetian_mars_bigtts.mp3) | 成熟女声低稳，字字顿挫，末句扬声立威，适合发号施令的女帝。 |
+| 视频配音 | 顾姐 | `zh_female_gujie_mars_bigtts` | 女 | 中文 |  | 抖音同款、剪映同款 | 顾姐 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_gujie_mars_bigtts.mp3) | 女声清冷，语速不快，句尾带轻蔑，适合挑剔严厉的时尚主编。 |
+| 视频配音 | 樱桃丸子 | `zh_female_yingtaowanzi_mars_bigtts` | 女 | 中文 |  | 剪映同款、抖音同款、豆包同款 | 樱桃丸子 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_yingtaowanzi_mars_bigtts.mp3) | 童声高亮略扁，抱怨时咬字很重，适合盼着长大的淘气孩子。 |
+| 视频配音 | 广告解说 | `zh_male_chunhui_mars_bigtts` | 男 | 中文 |  | 剪映同款 | 广告解说 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_chunhui_mars_bigtts.mp3) | 男声厚亮有共鸣，分句整齐，卖点逐个加重，适合科技新品广告。 |
+| 视频配音 | 少儿故事 | `zh_female_shaoergushi_mars_bigtts` | 女 | 中文 |  |  | 少儿故事 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_shaoergushi_mars_bigtts.mp3) | 少女声柔甜，叙述轻巧，结尾含笑扬起，适合给孩子讲动物童话。 |
+| 视频配音 | 四郎 | `zh_male_silang_mars_bigtts` | 男 | 中文 |  | 抖音同款、剪映同款、豆包同款 | 四郎 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_silang_mars_bigtts.mp3) | 男声低厚，四字一顿，末段由威严转柔，适合感叹身世的古装帝王。 |
+| 视频配音 | 俏皮女声 | `zh_female_qiaopinvsheng_mars_bigtts` | 女 | 中文 |  |  | 俏皮女声 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_qiaopinvsheng_mars_bigtts.mp3) | 女声明快俏皮，先笑着数落再轻声提醒，适合照顾迷糊弟弟的姐姐。 |
+| 视频配音 | 懒音绵宝 | `zh_male_lanxiaoyang_mars_bigtts` | 男 | 中文 |  |  | 懒音绵宝 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_lanxiaoyang_mars_bigtts.mp3) | 童声细尖带儿化，先拖长抱怨再匆匆收尾，适合贪睡的小精灵。 |
+| 视频配音 | 亮嗓萌仔 | `zh_male_dongmanhaimian_mars_bigtts` | 男 | 中文 |  |  | 亮嗓萌仔 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_dongmanhaimian_mars_bigtts.mp3) | 中性偏高，鼻腔共鸣明显，分句夸张上扬，适合搞笑动画报幕员。 |
+| 视频配音 | 鸡汤妹妹/Hope | `zh_female_jitangmeimei_mars_bigtts` | 女 | 中文,美式英语 |  | 抖音同款、豆包同款 | 鸡汤妹妹/Hope 2.0 | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_jitangmeimei_mars_bigtts.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/Hope.mp3) | 中文轻柔带气，停顿悠长，适合夜读。英语低缓，短句重音坚定，适合鼓励人的姐姐。 |
+| 视频配音 | 贴心女声/Candy | `zh_female_tiexinnvsheng_mars_bigtts` | 女 | 中文,美式英语 |  |  | 贴心女声/Candy 2.0 | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_tiexinnvsheng_mars_bigtts.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/Candy.mp3) | 中文高亮，抑扬鲜明，适合文艺节目主持。英语甜润轻快，适合体贴的朋友。 |
+| 视频配音 | 萌丫头/Cutey | `zh_female_mengyatou_mars_bigtts` | 女 | 中文,美式英语 |  |  | 萌丫头/Cutey 2.0 | 是 | [中文试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_mengyatou_mars_bigtts.mp3) · [英语试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/Cutey.mp3) | 中文童声高亮，兴奋时拉长尾音，适合好奇的小学生。英语稍低，语调活泼，适合邻家女孩。 |
+| 有声阅读 | 悬疑解说 | `zh_male_changtianyi_mars_bigtts` | 男 | 中文 |  | 剪映同款、抖音同款、豆包同款 | 悬疑解说 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_changtianyi_mars_bigtts.mp3) | 男声清晰带悬念，先压低再加快，重点突然咬紧，适合古堡谜案旁白。 |
+| 有声阅读 | 儒雅青年 | `zh_male_ruyaqingnian_mars_bigtts` | 男 | 中文 |  | 番茄小说同款、豆包同款、剪映同款 | 儒雅青年 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_ruyaqingnian_mars_bigtts.mp3) | 男声清润，短语间留白，尾音圆转有吟诵感，适合讲礼仪的儒雅先生。 |
+| 有声阅读 | 霸气青叔 | `zh_male_baqiqingshu_mars_bigtts` | 男 | 中文 |  | 番茄小说同款、豆包同款、剪映同款 | 霸气青叔 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_baqiqingshu_mars_bigtts.mp3) | 男声清亮有锋芒，语速快，断句时突然拔高，适合傲气的年轻君王。 |
+| 有声阅读 | 擎苍 | `zh_male_qingcang_mars_bigtts` | 男 | 中文 |  | 番茄小说同款、剪映同款、豆包同款、抖音同款 | 擎苍 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_qingcang_mars_bigtts.mp3) | 男声低厚，起句稳慢，后半段逐字加力，适合立誓复仇的玄幻强者。 |
+| 有声阅读 | 活力小哥 | `zh_male_yangguangqingnian_mars_bigtts` | 男 | 中文 |  |  | 活力小哥 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_yangguangqingnian_mars_bigtts.mp3) | 青年男声清爽，笑着开场，反问轻快有力，适合乐观的冒险队友。 |
+| 有声阅读 | 古风少御 | `zh_female_gufengshaoyu_mars_bigtts` | 女 | 中文 |  |  | 古风少御 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_gufengshaoyu_mars_bigtts.mp3) | 女声清脆，吟诵时高低错落，尾字收得有力，适合江湖女诗人。 |
+| 有声阅读 | 温柔淑女 | `zh_female_wenroushunv_mars_bigtts` | 女 | 中文 |  | 番茄小说同款、豆包同款、剪映同款 | 温柔淑女 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_female_wenroushunv_mars_bigtts.mp3) | 女声轻柔带气，停顿细密，句尾如叹息，适合温婉古风女子的独白。 |
+| 有声阅读 | 反卷青年 | `zh_male_fanjuanqingnian_mars_bigtts` | 男 | 中文 |  |  | 反卷青年 2.0 | 是 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/console/bigtts/zh_male_fanjuanqingnian_mars_bigtts.mp3) | 男声随意略带鼻音，短句利落，调侃中透着痛快，适合准点下班的同事。 |

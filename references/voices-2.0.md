@@ -1,490 +1,494 @@
 # 豆包 TTS 2.0 音色
 
-按名称、场景、性别、语种或 ID 搜索。把音色 ID 原样传给 `--voice`，使用 `--model 2.0`。「性别」按音色 ID 中的 `female`（女）和 `male`（男）标注。
+按名称、场景、性别、语种、声音特点、角色或 ID 搜索。把音色 ID 原样传给 `--voice`，使用 `--model 2.0`。「性别」按音色 ID 中的 `female`（女）和 `male`（男）标注。
 
 整理自[官方音色表](https://docs.volcengine.com/docs/zh/doubao-voice/tone-list-3.md)，2026-12-15。共 473 条记录，473 个不同 ID。保留不同场景下的同一音色。
 
-团子 2.0 仅供国内地域使用。外语音色的模式和限制见第二张表。仅列 TTS 音色，已排除实时对话专用表。
+试听链接来自火山引擎 [ListSpeakers](https://docs.volcengine.com/docs/zh/doubao-voice/list-speakers-large-model-sound-list-new-interface.md)，按音色 ID 匹配 `TrialURL`。
+
+「备注」是对试听片段的主观听感和选角建议。语气和节奏会随台词变化。每个音色只列一段样音，可能仅覆盖部分支持的语种或方言。
+
+团子 2.0 仅供国内地域使用。两张表都包含外语音色，第二张表另列推荐推理模式和使用限制。仅列 TTS 音色，已排除实时对话专用表。
 
 ## 通用及场景音色
 
-| 场景 | 名称 | 音色 ID | 性别 | 语种 / 方言 | 能力 | 标签 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 通用场景 | 团子 2.0 | `zh_female_tuanzi_uranus_bigtts` | 女 | 中文 | 指令遵循 |  |
-| 通用场景 | Vivi 2.0 | `zh_female_vv_uranus_bigtts` | 女 | 语种 中文、日文、印尼、墨西哥西班牙语、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  |
-| 通用场景 | 小何 2.0 | `zh_female_xiaohe_uranus_bigtts` | 女 | 语种 中文、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  |
-| 通用场景 | 云舟 2.0 | `zh_male_m191_uranus_bigtts` | 男 | 语种 中文、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  |
-| 通用场景 | 小天 2.0 | `zh_male_taocheng_uranus_bigtts` | 男 | 语种 中文、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  |
-| 通用场景 | 刘飞 2.0 | `zh_male_liufei_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 魅力苏菲 2.0 | `zh_female_sophie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 清新女声 2.0 | `zh_female_qingxinnvsheng_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 角色扮演 | 知性灿灿 2.0 | `zh_female_cancan_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 角色扮演 | 撒娇学妹 2.0 | `zh_female_sajiaoxuemei_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 甜美小源 2.0 | `zh_female_tianmeixiaoyuan_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 甜美桃子 2.0 | `zh_female_tianmeitaozi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 爽快思思 2.0 | `zh_female_shuangkuaisisi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 视频配音 | 佩奇猪 2.0 | `zh_female_peiqi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 通用场景 | 邻家女孩 2.0 | `zh_female_linjianvhai_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 少年梓辛 2.0 | `zh_male_shaonianzixin_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 视频配音 | 猴哥 2.0 | `zh_male_sunwukong_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 教育场景 | Tina老师 2.0 | `zh_female_yingyujiaoxue_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 客服场景 | 暖阳女声 2.0 | `zh_female_kefunvsheng_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 有声阅读 | 儿童绘本 2.0 | `zh_female_xiaoxue_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 视频配音 | 大壹 2.0 | `zh_male_dayi_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 视频配音 | 黑猫侦探社咪仔 2.0 | `zh_female_mizai_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 视频配音 | 鸡汤女 2.0 | `zh_female_jitangnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 魅力女友 2.0 | `zh_female_meilinvyou_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 视频配音 | 流畅女声 2.0 | `zh_female_liuchangnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 视频配音 | 儒雅逸辰 2.0 | `zh_male_ruyayichen_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 外语音色 | Tim | `en_male_tim_uranus_bigtts` | 男 | 美式英语 | 指令遵循 |  |
-| 外语音色 | Dacey | `en_female_dacey_uranus_bigtts` | 女 | 美式英语 | 指令遵循 |  |
-| 外语音色 | Stokie | `en_female_stokie_uranus_bigtts` | 女 | 美式英语 | 指令遵循 |  |
-| 通用场景 | 温柔妈妈 2.0 | `zh_female_wenroumama_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 解说小明 2.0 | `zh_male_jieshuoxiaoming_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | TVB女声 2.0 | `zh_female_tvbnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 译制片男 2.0 | `zh_male_yizhipiannan_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 俏皮女声 2.0 | `zh_female_qiaopinv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 角色扮演 | 直率英子 2.0 | `zh_female_zhishuaiyingzi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 通用场景 | 邻家男孩 2.0 | `zh_male_linjiananhai_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 角色扮演 | 四郎 2.0 | `zh_male_silang_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 通用场景 | 儒雅青年 2.0 | `zh_male_ruyaqingnian_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,剪映同款 |
-| 角色扮演 | 擎苍 2.0 | `zh_male_qingcang_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,抖音同款,剪映同款 |
-| 角色扮演 | 熊二 2.0 | `zh_male_xionger_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 角色扮演 | 樱桃丸子 2.0 | `zh_female_yingtaowanzi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 通用场景 | 温暖阿虎 2.0 | `zh_male_wennuanahu_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 奶气萌娃 2.0 | `zh_male_naiqimengwa_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款,豆包同款 |
-| 通用场景 | 婆婆 2.0 | `zh_female_popo_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 通用场景 | 高冷御姐 2.0 | `zh_female_gaolengyujie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 傲娇霸总 2.0 | `zh_male_aojiaobazong_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 角色扮演 | 懒音绵宝 2.0 | `zh_male_lanyinmianbao_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 反卷青年 2.0 | `zh_male_fanjuanqingnian_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 温柔淑女 2.0 | `zh_female_wenroushunv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,剪映同款 |
-| 角色扮演 | 古风少御 2.0 | `zh_female_gufengshaoyu_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 活力小哥 2.0 | `zh_male_huolixiaoge_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 有声阅读 | 霸气青叔 2.0 | `zh_male_baqiqingshu_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,剪映同款 |
-| 有声阅读 | 悬疑解说 2.0 | `zh_male_xuanyijieshuo_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 通用场景 | 萌丫头 2.0 | `zh_female_mengyatou_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 贴心女声 2.0 | `zh_female_tiexinnvsheng_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 鸡汤妹妹 2.0 | `zh_female_jitangmei_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款 |
-| 通用场景 | 磁性解说男声 2.0 | `zh_male_cixingjieshuonan_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 |
-| 通用场景 | 亮嗓萌仔 2.0 | `zh_male_liangsangmengzai_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 开朗姐姐 2.0 | `zh_female_kailangjiejie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 高冷沉稳 2.0 | `zh_male_gaolengchenwen_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 猫箱同款 |
-| 通用场景 | 深夜播客 2.0 | `zh_male_shenyeboke_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 角色扮演 | 鲁班七号 2.0 | `zh_male_lubanqihao_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 通用场景 | 娇喘女声 2.0 | `zh_female_jiaochuannv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 |
-| 角色扮演 | 林潇 2.0 | `zh_female_linxiao_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 角色扮演 | 玲玲姐姐 2.0 | `zh_female_lingling_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 角色扮演 | 春日部姐姐 2.0 | `zh_female_chunribu_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 |
-| 角色扮演 | 唐僧 2.0 | `zh_male_tangseng_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款 |
-| 角色扮演 | 庄周 2.0 | `zh_male_zhuangzhou_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 |
-| 通用场景 | 开朗弟弟 2.0 | `zh_male_kailangdidi_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 |
-| 角色扮演 | 猪八戒 2.0 | `zh_male_zhubajie_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款,剪映同款 |
-| 角色扮演 | 感冒电音姐姐 2.0 | `zh_female_ganmaodianyin_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 |
-| 通用场景 | 谄媚女声 2.0 | `zh_female_chanmeinv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 |
-| 角色扮演 | 女雷神 2.0 | `zh_female_nvleishen_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款,豆包同款 |
-| 通用场景 | 亲切女声 2.0 | `zh_female_qinqienv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 |
-| 通用场景 | 快乐小东 2.0 | `zh_male_kuailexiaodong_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 |
-| 通用场景 | 开朗学长 2.0 | `zh_male_kailangxuezhang_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 |
-| 通用场景 | 悠悠君子 2.0 | `zh_male_youyoujunzi_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 |
-| 通用场景 | 文静毛毛 2.0 | `zh_female_wenjingmaomao_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 |
-| 通用场景 | 知性女声 2.0 | `zh_female_zhixingnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 清爽男大 2.0 | `zh_male_qingshuangnanda_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 |
-| 通用场景 | 渊博小叔 2.0 | `zh_male_yuanboxiaoshu_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 阳光青年 2.0 | `zh_male_yangguangqingnian_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 清澈梓梓 2.0 | `zh_female_qingchezizi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 甜美悦悦 2.0 | `zh_female_tianmeiyueyue_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 心灵鸡汤 2.0 | `zh_female_xinlingjitang_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 温柔小哥 2.0 | `zh_male_wenrouxiaoge_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 柔美女友 2.0 | `zh_female_roumeinvyou_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 东方浩然 2.0 | `zh_male_dongfanghaoran_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 温柔小雅 2.0 | `zh_female_wenrouxiaoya_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 通用场景 | 天才童声 2.0 | `zh_male_tiancaitongsheng_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 角色扮演 | 武则天 2.0 | `zh_female_wuzetian_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款 |
-| 角色扮演 | 顾姐 2.0 | `zh_female_gujie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 |
-| 通用场景 | 广告解说 2.0 | `zh_male_guanggaojieshuo_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款 |
-| 有声阅读 | 少儿故事 2.0 | `zh_female_shaoergushi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  |
-| 外语音色 | Charlie 2.0 | `ICL_uranus_en_female_charlie_tob` | 女 | 美式英语 |  |  |
-| 外语音色 | Ethan 2.0 | `ICL_uranus_en_male_ethan_tob` | 男 | 澳洲英语 |  |  |
-| 外语音色 | Alastor 2.0 | `ICL_uranus_en_male_alastor_tob` | 男 | 英式英语 |  |  |
-| 外语音色 | Chucky 2.0 | `ICL_uranus_en_male_chucky_tob` | 男 | 美式英语 |  |  |
-| 外语音色 | Noah 2.0 | `ICL_uranus_en_male_noah_tob` | 男 | 美式英语 |  |  |
-| 外语音色 | Jigsaw 2.0 | `ICL_uranus_en_male_jigsaw_tob` | 男 | 美式英语 |  |  |
-| 外语音色 | Clown Man 2.0 | `ICL_uranus_en_male_clown_man_tob` | 男 | 美式英语 |  |  |
-| 外语音色 | Cartoon Chef 2.0 | `ICL_uranus_en_male_cartoon_chef_tob` | 男 | 美式英语 |  |  |
-| 外语音色 | Frosty Man 2.0 | `ICL_uranus_en_male_frosty_man_tob` | 男 | 美式英语 |  | 豆包同款 |
-| 外语音色 | The Grinch 2.0 | `ICL_uranus_en_male_the_grinch_tob` | 男 | 美式英语 |  | 豆包同款 |
-| 外语音色 | Kevin McCallister 2.0 | `ICL_uranus_en_male_kevin_mccallister_tob` | 男 | 美式英语 |  | 豆包同款 |
-| 外语音色 | Michael 2.0 | `ICL_uranus_en_male_michael_tob` | 男 | 美式英语 |  | 豆包同款 |
-| 外语音色 | Big Boogie 2.0 | `ICL_uranus_en_male_big_boogie_tob` | 男 | 美式英语 |  | 豆包同款 |
-| 外语音色 | Xavier 2.0 | `ICL_uranus_en_male_xavier_tob` | 男 | 美式英语 |  |  |
-| 外语音色 | Zayne 2.0 | `ICL_uranus_en_male_zayne_tob` | 男 | 美式英语 |  |  |
-| 客服场景 | 客服婉君 2.0 | `ICL_uranus_zh_female_kefuwanjun_tob` | 女 | 中文 |  |  |
-| 客服场景 | 营销小楠 2.0 | `ICL_uranus_zh_female_yingxiaokefu_v2_tob` | 女 | 中文 |  |  |
-| 客服场景 | 客服阿诚 2.0 | `ICL_uranus_zh_male_zhuanyefuwu_xiaodai_tob` | 男 | 中文 |  |  |
-| 客服场景 | 沉稳悠悠 2.0 | `ICL_uranus_zh_female_cuishouxieshang_tob` | 女 | 中文 |  |  |
-| 客服场景 | 外呼阿明 2.0 | `ICL_uranus_zh_male_cuishoutixing_dongbei_tob` | 男 | 中文 |  |  |
-| 客服场景 | 活力小满 2.0 | `ICL_uranus_zh_female_kefuhuoliyingxiao_v1_tob` | 女 | 中文 |  |  |
-| 客服场景 | 凌厉霜霜 2.0 | `ICL_uranus_zh_female_kefuyanlicuishou_v1_tob` | 女 | 中文 |  |  |
-| 客服场景 | 客服书涵 2.0 | `ICL_uranus_zh_female_guwenzhuanhua_4vo_v1_tob` | 女 | 中文 |  |  |
-| 角色扮演,S2S-SC | 傲娇女友 2.0 | `ICL_uranus_zh_female_aojiaonvyou_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 傲慢娇声 2.0 | `ICL_uranus_zh_female_aomanjiaosheng_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 邪魅女王 2.0 | `ICL_uranus_zh_female_xiemeinvwang_tob` | 女 | 中文 |  |  |
-| 角色扮演,S2S-SC | 病娇姐姐 2.0 | `ICL_uranus_zh_female_bingjiaojiejie_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 病娇萌妹 2.0 | `ICL_uranus_zh_female_bingjiaomengmei_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 病弱少女 2.0 | `ICL_uranus_zh_female_bingruoshaonv_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 成熟温柔 2.0 | `ICL_uranus_zh_female_chengshuwenrou_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演,S2S-SC | 成熟姐姐 2.0 | `ICL_uranus_zh_female_chengshujiejie_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 纯真少女 2.0 | `ICL_uranus_zh_female_chunzhenshaonv_tob` | 女 | 中文 |  | 豆包同款 |
-| 通用场景 | 纯澈女生 2.0 | `ICL_uranus_zh_female_chunchenvsheng_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 妩媚可人 2.0 | `ICL_uranus_zh_female_wumeikeren_tob` | 女 | 中文 |  |  |
-| 客服场景 | 乖巧可儿 2.0 | `ICL_uranus_zh_female_guaiqiaokeer_tob` | 女 | 中文 |  |  |
-| 视频配音 | 和蔼奶奶 2.0 | `ICL_uranus_zh_female_heainainai_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 活泼刁蛮 2.0 | `ICL_uranus_zh_female_huopodiaoman_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 活泼女孩 2.0 | `ICL_uranus_zh_female_huoponvhai_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 娇憨女王 2.0 | `ICL_uranus_zh_female_jiaohannvwang_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 娇弱萝莉 2.0 | `ICL_uranus_zh_female_jiaoruoluoli_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 假小子 2.0 | `ICL_uranus_zh_female_jiaxiaozi_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 精灵向导 2.0 | `ICL_uranus_zh_female_jinglingxiangdao_tob` | 女 | 中文 |  | 豆包同款 |
-| 客服场景 | 开朗婷婷 2.0 | `ICL_uranus_zh_female_kailangtingting_tob` | 女 | 中文 |  |  |
-| 客服场景 | 外呼凌凌 2.0 | `ICL_uranus_zh_female_kefunvshengwenhecuishou_tob` | 女 | 中文 |  |  |
-| 客服场景 | 开心小鸿 2.0 | `ICL_uranus_zh_female_kaixinxiaohong_tob` | 女 | 中文 |  |  |
-| 角色扮演,S2S-SC | 可爱女生 2.0 | `ICL_uranus_zh_female_keainvsheng_tob` | 女 | 中文 |  | 猫箱同款 |
-| 客服场景 | 灵动欣欣 2.0 | `ICL_uranus_zh_female_lingdongxinxin_tob` | 女 | 中文 |  |  |
-| 视频配音 | 邻居阿姨 2.0 | `ICL_uranus_zh_female_linjuayi_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 甜美娇俏 2.0 | `ICL_uranus_zh_female_tianmeijiaoqiao_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 清冷高雅 2.0 | `ICL_uranus_zh_female_qinglenggaoya_tob` | 女 | 中文 |  | 猫箱同款 |
-| 客服场景 | 理性圆子 2.0 | `ICL_uranus_zh_female_lixingyuanzi_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 性感魅惑 2.0 | `ICL_uranus_zh_female_xingganmeihuo_tob` | 女 | 中文 |  |  |
-| 客服场景 | 暖心茜茜 2.0 | `ICL_uranus_zh_female_nuanxinqianqian_tob` | 女 | 中文 |  |  |
-| 角色扮演,S2S-SC | 暖心学姐 2.0 | `ICL_uranus_zh_female_nuanxinxuejie_tob` | 女 | 中文 |  | 猫箱同款 |
-| 客服场景 | 清甜莓莓 2.0 | `ICL_uranus_zh_female_qingtianmeimei_tob` | 女 | 中文 |  |  |
-| 客服场景 | 清甜桃桃 2.0 | `ICL_uranus_zh_female_qingtiantaotao_tob` | 女 | 中文 |  |  |
-| 客服场景 | 清晰小雪 2.0 | `ICL_uranus_zh_female_qingxixiaoxue_tob` | 女 | 中文 |  |  |
-| 视频配音 | 倾心少女 2.0 | `ICL_uranus_zh_female_qingxinshaonv_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 柔骨魂师 2.0 | `ICL_uranus_zh_female_rouguhunshi_tob` | 女 | 中文 |  | 猫箱同款 |
-| 客服场景 | 软萌糖糖 2.0 | `ICL_uranus_zh_female_ruanmengtangtang_tob` | 女 | 中文 |  |  |
-| 客服场景 | 软萌团子 2.0 | `ICL_uranus_zh_female_ruanmengtuanzi_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 甜美活泼 2.0 | `ICL_uranus_zh_female_tianmeihuopo_tob` | 女 | 中文 |  | 猫箱同款 |
-| 客服场景 | 甜美小橘 2.0 | `ICL_uranus_zh_female_tianmeixiaoju_tob` | 女 | 中文 |  |  |
-| 客服场景 | 甜美小雨 2.0 | `ICL_uranus_zh_female_tianmeixiaoyu_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 调皮公主 2.0 | `ICL_uranus_zh_female_tiaopigongzhu_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演,S2S-SC | 贴心女友 2.0 | `ICL_uranus_zh_female_tiexinnvyou_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 |
-| 通用场景 | 温柔女神 2.0 | `ICL_uranus_zh_female_wenrounvshen_tob` | 女 | 中文 |  | 豆包同款 |
-| 通用场景,S2S-SC | 温柔文雅 2.0 | `ICL_uranus_zh_female_wenrouwenya_tob` | 女 | 中文 |  | 猫箱同款 |
-| 通用场景 | 知心姐姐 2.0 | `ICL_uranus_zh_female_zhixinjiejie_tob` | 女 | 中文 |  |  |
-| 角色扮演,S2S-SC | 妩媚御姐 2.0 | `ICL_uranus_zh_female_wumeiyujie_tob` | 女 | 中文 |  | 豆包同款 |
-| 通用场景 | 元气甜妹 2.0 | `ICL_uranus_zh_female_yuanqitianmei_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 邪魅御姐 2.0 | `ICL_uranus_zh_female_xiemeiyujie_tob` | 女 | 中文 |  |  |
-| 角色扮演,S2S-SC | 性感御姐 2.0 | `ICL_uranus_zh_female_xingganyujie_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 |
-| 客服场景 | 秀丽倩倩 2.0 | `ICL_uranus_zh_female_xiuliqianqian_tob` | 女 | 中文 |  |  |
-| 通用场景 | 贴心闺蜜 2.0 | `ICL_uranus_zh_female_tiexinguimi_tob` | 女 | 中文 |  |  |
-| 通用场景 | 贴心妹妹 2.0 | `ICL_uranus_zh_female_tiexinmeimei_tob` | 女 | 中文 |  |  |
-| 通用场景 | 温柔白月光 2.0 | `ICL_uranus_zh_female_wenroubaiyueguang_tob` | 女 | 中文 |  |  |
-| 通用场景 | 初恋女友 2.0 | `ICL_uranus_zh_female_chuliannvyou_tob` | 女 | 中文 |  |  |
-| 通用场景 | 知性温婉 2.0 | `ICL_uranus_zh_female_zhixingwenwan_tob` | 女 | 中文 |  | 猫箱同款 |
-| 角色扮演,S2S-SC | 傲气凌人 2.0 | `ICL_uranus_zh_male_aoqilingren_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 黯刃秦主 2.0 | `ICL_uranus_zh_male_anrenqinzhu_tob` | 男 | 中文 |  | 豆包同款 |
-| 角色扮演,S2S-SC | 傲娇公子 2.0 | `ICL_uranus_zh_male_aojiaogongzi_tob` | 男 | 中文 |  |  |
-| 角色扮演,S2S-SC | 傲娇精英 2.0 | `ICL_uranus_zh_male_aojiaojingying_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 傲慢青年 2.0 | `ICL_uranus_zh_male_aomanqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演,S2S-SC | 傲慢少爷 2.0 | `ICL_uranus_zh_male_aomanshaoye_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 枕边低语 2.0 | `ICL_uranus_zh_male_zhenbiandiyu_tob` | 男 | 中文 |  | 抖音同款 |
-| 角色扮演,S2S-SC | 霸道少爷 2.0 | `ICL_uranus_zh_male_badaoshaoye_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 霸道总裁 2.0 | `ICL_uranus_zh_male_badaozongcai_tob` | 男 | 中文 |  |  |
-| 角色扮演,S2S-SC | 病娇白莲 2.0 | `ICL_uranus_zh_male_bingjiaobailian_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演,S2S-SC | 病娇弟弟 2.0 | `ICL_uranus_zh_male_bingjiaodidi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 病娇哥哥 2.0 | `ICL_uranus_zh_male_bingjiaogege_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 病娇男友 2.0 | `ICL_uranus_zh_male_bingjiaonanyou_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 病娇少年 2.0 | `ICL_uranus_zh_male_bingjiaoshaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 病弱公子 2.0 | `ICL_uranus_zh_male_bingruogongzi_tob` | 男 | 中文 |  | 豆包同款 |
-| 角色扮演 | 病弱少年 2.0 | `ICL_uranus_zh_male_bingruoshaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 不羁青年 2.0 | `ICL_uranus_zh_male_bujiqingnian_tob` | 男 | 中文 |  |  |
-| 视频配音 | 醇厚低音 2.0 | `ICL_uranus_zh_male_chunhoudiyin_tob` | 男 | 中文 |  |  |
-| 视频配音 | 咆哮小哥 2.0 | `ICL_uranus_zh_male_paoxiaoxiaoge_tob` | 男 | 中文 |  |  |
-| 通用场景 | 炀炀 2.0 | `ICL_uranus_zh_male_yangyang_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 孱弱少爷 2.0 | `ICL_uranus_zh_male_chanruoshaoye_tob` | 男 | 中文 |  |  |
-| 角色扮演,S2S-SC | 成熟总裁 2.0 | `ICL_uranus_zh_male_chengshuzongcai_tob` | 男 | 中文 |  |  |
-| 客服场景 | 沉稳明仔 2.0 | `ICL_uranus_zh_male_chenwenmingzai_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 清逸苏感 2.0 | `ICL_uranus_zh_male_qingyisugan_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 纯真学弟 2.0 | `ICL_uranus_zh_male_chunzhenxuedi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演,S2S-SC | 磁性男嗓 2.0 | `ICL_uranus_zh_male_cixingnansang_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 醋精男生 2.0 | `ICL_uranus_zh_male_cujingnansheng_tob` | 男 | 中文 |  |  |
-| 角色扮演,S2S-SC | 醋精男友 2.0 | `ICL_uranus_zh_male_cujingnanyou_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 低音沉郁 2.0 | `ICL_uranus_zh_male_diyinchenyu_tob` | 男 | 中文 |  |  |
-| 角色扮演,S2S-SC | 风发少年 2.0 | `ICL_uranus_zh_male_fengfashaonian_tob` | 男 | 中文 |  |  |
-| 有声阅读 | 儒雅公子 2.0 | `ICL_uranus_zh_male_ruyagongzi_tob` | 男 | 中文 |  |  |
-| 角色扮演,S2S-SC | 腹黑公子 2.0 | `ICL_uranus_zh_male_fuheigongzi_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 干净少年 2.0 | `ICL_uranus_zh_male_ganjingshaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 高冷总裁 2.0 | `ICL_uranus_zh_male_gaolengzongcai_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 孤傲公子 2.0 | `ICL_uranus_zh_male_guaogongzi_tob` | 男 | 中文 |  | 豆包同款 |
-| 角色扮演 | 孤高公子 2.0 | `ICL_uranus_zh_male_gugaogongzi_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 诡异神秘 2.0 | `ICL_uranus_zh_male_guiyishenmi_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 固执病娇 2.0 | `ICL_uranus_zh_male_guzhibingjiao_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 憨厚敦实 2.0 | `ICL_uranus_zh_male_hanhoudunshi_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 活力青年 2.0 | `ICL_uranus_zh_male_huoliqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 活泼男友 2.0 | `ICL_uranus_zh_male_huoponanyou_tob` | 男 | 中文 |  |  |
-| 通用场景 | 活泼爽朗 2.0 | `ICL_uranus_zh_male_huoposhuanglang_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 胡子叔叔 2.0 | `ICL_uranus_zh_male_huzishushu_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 机甲智能 2.0 | `ICL_uranus_zh_male_jijiazhineng_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 精英青年 2.0 | `ICL_uranus_zh_male_jingyingqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 俊逸公子 2.0 | `ICL_uranus_zh_male_junyigongzi_tob` | 男 | 中文 |  |  |
-| 通用场景 | 开朗轻快 2.0 | `ICL_uranus_zh_male_kailangqingkuai_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 开朗青年 2.0 | `ICL_uranus_zh_male_kailangqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 蓝银草魂师 2.0 | `ICL_uranus_zh_male_lanyincaohunshi_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 冷傲总裁 2.0 | `ICL_uranus_zh_male_lengaozongcai_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 冷淡疏离 2.0 | `ICL_uranus_zh_male_lengdanshuli_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 冷峻高智 2.0 | `ICL_uranus_zh_male_lengjungaozhi_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 冷峻上司 2.0 | `ICL_uranus_zh_male_lengjunshangsi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 通用场景 | 冷酷哥哥 2.0 | `ICL_uranus_zh_male_lengkugege_tob` | 男 | 中文 |  | 豆包同款 |
-| 角色扮演 | 冷脸兄长 2.0 | `ICL_uranus_zh_male_lenglianxiongzhang_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 冷脸学霸 2.0 | `ICL_uranus_zh_male_lenglianxueba_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 冷漠男友 2.0 | `ICL_uranus_zh_male_lengmonanyou_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 冷漠兄长 2.0 | `ICL_uranus_zh_male_lengmoxiongzhang_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 凌云青年 2.0 | `ICL_uranus_zh_male_lingyunqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 清冷矜贵 2.0 | `ICL_uranus_zh_male_qinglengjingui_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 绿茶小哥 2.0 | `ICL_uranus_zh_male_lvchaxiaoge_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 懵懂青年 2.0 | `ICL_uranus_zh_male_mengdongqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 闷油瓶小哥 2.0 | `ICL_uranus_zh_male_menyoupingxiaoge_tob` | 男 | 中文 |  | 豆包同款 |
-| 角色扮演 | 嚣张小哥 2.0 | `ICL_uranus_zh_male_xiaozhangxiaoge_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 粘人男友 2.0 | `ICL_uranus_zh_male_nianrennanyou_tob` | 男 | 中文 |  |  |
-| 有声阅读 | 内敛才俊 2.0 | `ICL_uranus_zh_male_neiliancaijun_tob` | 男 | 中文 |  |  |
-| 通用场景 | 暖心体贴 2.0 | `ICL_uranus_zh_male_nuanxintitie_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 翩翩公子 2.0 | `ICL_uranus_zh_male_pianpiangongzi_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 沉稳优雅 2.0 | `ICL_uranus_zh_male_chenwenyouya_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 青涩小生 2.0 | `ICL_uranus_zh_male_qingsexiaosheng_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 青涩青年 2.0 | `ICL_uranus_zh_male_qingseqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 清爽少年 2.0 | `ICL_uranus_zh_male_qingshuangshaonian_tob` | 男 | 中文 |  |  |
-| 客服场景 | 清新波波 2.0 | `ICL_uranus_zh_male_qingxinbobo_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 亲切青年 2.0 | `ICL_uranus_zh_male_qinqieqingnian_tob` | 男 | 中文 |  |  |
-| 客服场景 | 亲切小卓 2.0 | `ICL_uranus_zh_male_qinqiexiaozhuo_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 清朗温润 2.0 | `ICL_uranus_zh_male_qinglangwenrun_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 热血少年 2.0 | `ICL_uranus_zh_male_rexueshaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 儒雅才俊 2.0 | `ICL_uranus_zh_male_ruyacaijun_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 儒雅君子 2.0 | `ICL_uranus_zh_male_ruyajunzi_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 儒雅总裁 2.0 | `ICL_uranus_zh_male_ruyazongcai_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 撒娇男生 2.0 | `ICL_uranus_zh_male_sajiaonansheng_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 撒娇男友 2.0 | `ICL_uranus_zh_male_sajiaonanyou_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 撒娇粘人 2.0 | `ICL_uranus_zh_male_sajiaonianren_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 洒脱青年 2.0 | `ICL_uranus_zh_male_satuoqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 少年将军 2.0 | `ICL_uranus_zh_male_shaonianjiangjun_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 深沉总裁 2.0 | `ICL_uranus_zh_male_shenchenzongcai_tob` | 男 | 中文 |  |  |
-| 通用场景 | 机灵小伙 2.0 | `ICL_uranus_zh_male_jilingxiaohuo_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 神秘法师 2.0 | `ICL_uranus_zh_male_shenmifashi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 通用场景 | 率真小伙 2.0 | `ICL_uranus_zh_male_shuaizhenxiaohuo_tob` | 男 | 中文 |  | 猫箱同款 |
-| 客服场景 | 爽朗小阳 2.0 | `ICL_uranus_zh_male_shuanglangxiaoyang_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 低沉缱绻 2.0 | `ICL_uranus_zh_male_dichenqianquan_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 斯文青年 2.0 | `ICL_uranus_zh_male_siwenqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 甜系男友 2.0 | `ICL_uranus_zh_male_tianxinanyou_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 贴心男友 2.0 | `ICL_uranus_zh_male_tiexinnanyou_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 温柔男同桌 2.0 | `ICL_uranus_zh_male_wenrounantongzhuo_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 温柔男友 2.0 | `ICL_uranus_zh_male_wenrounanyou_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 温柔学长 2.0 | `ICL_uranus_zh_male_wenrouxuezhang_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 温润学者 2.0 | `ICL_uranus_zh_male_wenrunxuezhe_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 温顺少年 2.0 | `ICL_uranus_zh_male_wenshunshaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 寡言小哥 2.0 | `ICL_uranus_zh_male_guayanxiaoge_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 小侯爷 2.0 | `ICL_uranus_zh_male_xiaohouye_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 奶气小生 2.0 | `ICL_uranus_zh_male_naiqixiaosheng_tob` | 男 | 中文 |  | 豆包同款 |
-| 角色扮演 | 潇洒随性 2.0 | `ICL_uranus_zh_male_xiaosasuixing_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 温柔内敛 2.0 | `ICL_uranus_zh_male_wenrouneilian_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 学霸男同桌 2.0 | `ICL_uranus_zh_male_xuebanantongzhuo_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 学霸同桌 2.0 | `ICL_uranus_zh_male_xuebatongzhuo_tob` | 男 | 中文 |  |  |
-| 客服场景 | 阳光洋洋 2.0 | `ICL_uranus_zh_male_yangguangyangyang_tob` | 男 | 中文 |  |  |
-| 有声阅读 | 温暖少年 2.0 | `ICL_uranus_zh_male_wennuanshaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 意气少年 2.0 | `ICL_uranus_zh_male_yiqishaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 油腻大叔 2.0 | `ICL_uranus_zh_male_younidashu_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 幽默大爷 2.0 | `ICL_uranus_zh_male_youmodaye_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 幽默叔叔 2.0 | `ICL_uranus_zh_male_youmoshushu_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 优柔帮主 2.0 | `ICL_uranus_zh_male_youroubangzhu_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 优柔公子 2.0 | `ICL_uranus_zh_male_yourougongzi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 |
-| 角色扮演 | 元气少年 2.0 | `ICL_uranus_zh_male_yuanqishaonian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 仗剑君子 2.0 | `ICL_uranus_zh_male_zhangjianjunzi_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 仗剑侠客 2.0 | `ICL_uranus_zh_male_zhangjianxiake_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 正直青年 2.0 | `ICL_uranus_zh_male_zhengzhiqingnian_tob` | 男 | 中文 |  | 猫箱同款 |
-| 角色扮演 | 直率青年 2.0 | `ICL_uranus_zh_male_zhishuaiqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 中二青年 2.0 | `ICL_uranus_zh_male_zhongerqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 自负青年 2.0 | `ICL_uranus_zh_male_zifuqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 自信青年 2.0 | `ICL_uranus_zh_male_zixinqingnian_tob` | 男 | 中文 |  |  |
-| 角色扮演 | 天才同桌 2.0 | `ICL_uranus_zh_male_tiancaitongzhuo_tob` | 男 | 中文 |  |  |
-| 客服场景 | 清新沐沐 2.0 | `ICL_uranus_zh_male_qingxinmumu_tob` | 男 | 中文 |  |  |
-| 客服场景 | 温婉珊珊 2.0 | `ICL_uranus_zh_female_wenwanshanshan_tob` | 女 | 中文 |  |  |
-| 客服场景 | 热情艾娜 2.0 | `ICL_uranus_zh_female_reqingaina_tob` | 女 | 中文 |  |  |
-| 角色扮演 | 爽朗少年 2.0 | `ICL_uranus_zh_male_shuanglangshaonian_tob` | 男 | 中文 |  |  |
-| 客服场景 | 轻盈朵朵 2.0 | `ICL_uranus_zh_female_qingyingduoduo_tob` | 女 | 中文 |  |  |
+| 场景 | 名称 | 音色 ID | 性别 | 语种 / 方言 | 能力 | 标签 | 试听 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 通用场景 | 团子 2.0 | `zh_female_tuanzi_uranus_bigtts` | 女 | 中文 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_tuanzi_uranus_bigtts.mp3) | 清亮带气声，句尾轻轻扬起，适合邀你散步的邻家姐姐。 |
+| 通用场景 | Vivi 2.0 | `zh_female_vv_uranus_bigtts` | 女 | 语种 中文、日文、印尼、墨西哥西班牙语、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  | [普通话试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_vv_uranus_bigtts.wav) | 甜润略带鼻音，换气明显，收尾轻笑，适合兴奋的旅行搭子。 |
+| 通用场景 | 小何 2.0 | `zh_female_xiaohe_uranus_bigtts` | 女 | 语种 中文、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  | [普通话试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_xiaohe_uranus_bigtts.mp3) | 柔亮舒缓，咬字连贯，邀请时尾音上挑，适合亲和的活动领队。 |
+| 通用场景 | 云舟 2.0 | `zh_male_m191_uranus_bigtts` | 男 | 语种 中文、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  | [普通话试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_m191_uranus_bigtts.mp3) | 低醇饱满，停连舒展有朗读感，适合风光散文男旁白。 |
+| 通用场景 | 小天 2.0 | `zh_male_taocheng_uranus_bigtts` | 男 | 语种 中文、支持30+语种识别<br>方言 粤语、上海、河南、北京、天津、四川、陕西、东北 | 指令遵循 |  | [普通话试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_taocheng_uranus_bigtts.mp3) | 声音温厚靠近耳边，起句急后放缓，适合哄孩子的年轻爸爸。 |
+| 通用场景 | 刘飞 2.0 | `zh_male_liufei_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_liufei_uranus_bigtts.mp3) | 中低音扎实，排比重读分明，适合评论播客主持人。 |
+| 通用场景 | 魅力苏菲 2.0 | `zh_female_sophie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_sophie_uranus_bigtts.mp3) | 轻柔含蓄，停顿间能听见换气，适合敞开心扉的内向女生。 |
+| 通用场景 | 清新女声 2.0 | `zh_female_qingxinnvsheng_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_qingxinnvsheng_uranus_bigtts.mp3) | 亮丽端正，重音清楚有自信，适合时尚节目女主持。 |
+| 角色扮演 | 知性灿灿 2.0 | `zh_female_cancan_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_cancan_uranus_bigtts.mp3) | 声音柔和圆润，分句慢而稳，适合耐心开导人的知心姐姐。 |
+| 角色扮演 | 撒娇学妹 2.0 | `zh_female_sajiaoxuemei_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_sajiaoxuemei_uranus_bigtts.mp3) | 高甜软糯，短句跳跃带笑，适合活泼黏人的陪伴精灵。 |
+| 通用场景 | 甜美小源 2.0 | `zh_female_tianmeixiaoyuan_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_tianmeixiaoyuan_uranus_bigtts.mp3) | 清脆有礼，吐字匀称，问候热情，适合前台接待或客服。 |
+| 通用场景 | 甜美桃子 2.0 | `zh_female_tianmeitaozi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_tianmeitaozi_uranus_bigtts.mp3) | 俏皮略娇，叠字咬得格外轻快，适合爱撒娇的小师妹。 |
+| 通用场景 | 爽快思思 2.0 | `zh_female_shuangkuaisisi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_shuangkuaisisi_uranus_bigtts.mp3) | 中音清爽，语速紧凑，落字干脆，适合直来直往的女同事。 |
+| 视频配音 | 佩奇猪 2.0 | `zh_female_peiqi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_peiqi_uranus_bigtts.mp3) | 童声尖亮，重音夸张有弹性，适合儿童动画里的淘气女孩。 |
+| 通用场景 | 邻家女孩 2.0 | `zh_female_linjianvhai_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_linjianvhai_uranus_bigtts.mp3) | 轻细温润，留白多，尾音徐徐落下，适合夜读电台主播。 |
+| 通用场景 | 少年梓辛 2.0 | `zh_male_shaonianzixin_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_shaonianzixin_uranus_bigtts.mp3) | 青年男声清朗，逐句蓄力，明快有朝气，适合校园学长。 |
+| 视频配音 | 猴哥 2.0 | `zh_male_sunwukong_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_sunwukong_uranus_bigtts.mp3) | 尖亮沙脆，拖腔顿挫像戏曲念白，适合神气十足的猴王。 |
+| 教育场景 | Tina老师 2.0 | `zh_female_yingyujiaoxue_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_yingyujiaoxue_uranus_bigtts.mp3) | 女声亮而有力，重点放慢再强调，适合循循善诱的课堂老师。 |
+| 客服场景 | 暖阳女声 2.0 | `zh_female_kefunvsheng_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_kefunvsheng_uranus_bigtts.mp3) | 柔甜清晰，重音温和，语句流畅，适合有耐心的服务顾问。 |
+| 有声阅读 | 儿童绘本 2.0 | `zh_female_xiaoxue_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_xiaoxue_uranus_bigtts.mp3) | 轻声慢语，尾字透气又带童趣，适合讲睡前童话的妈妈。 |
+| 视频配音 | 大壹 2.0 | `zh_male_dayi_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_dayi_uranus_bigtts.mp3) | 男声清晰平和，起头快，结尾逐字落稳，适合谈心的导师。 |
+| 视频配音 | 黑猫侦探社咪仔 2.0 | `zh_female_mizai_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_mizai_uranus_bigtts.mp3) | 女中音干练，语气紧迫，关键词分得开，适合推理探案解说。 |
+| 视频配音 | 鸡汤女 2.0 | `zh_female_jitangnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_jitangnv_uranus_bigtts.mp3) | 柔沉带气声，句间留白很足，适合深夜安抚情绪的姐姐。 |
+| 通用场景 | 魅力女友 2.0 | `zh_female_meilinvyou_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_meilinvyou_uranus_bigtts.mp3) | 成熟微哑，吐气明显，慢条斯理，适合从容优雅的女老板。 |
+| 视频配音 | 流畅女声 2.0 | `zh_female_liuchangnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_liuchangnv_uranus_bigtts.mp3) | 清亮带笑，短句起落轻巧，适合热心鼓劲的闺蜜。 |
+| 视频配音 | 儒雅逸辰 2.0 | `zh_male_ruyayichen_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_ruyayichen_uranus_bigtts.mp3) | 低沉贴耳，轻收尾字，停顿悠长，适合沉默可靠的伴侣。 |
+| 外语音色 | Tim | `en_male_tim_uranus_bigtts` | 男 | 美式英语 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/en_male_tim_uranus_bigtts.mp3) | 英语男声清亮，升调接轻快落句，适合早安提醒助手。 |
+| 外语音色 | Dacey | `en_female_dacey_uranus_bigtts` | 女 | 美式英语 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/en_female_dacey_uranus_bigtts.mp3) | 英语女声清晰有力，分句突出重音，适合励志短片旁白。 |
+| 外语音色 | Stokie | `en_female_stokie_uranus_bigtts` | 女 | 美式英语 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/en_female_stokie_uranus_bigtts.mp3) | 英语女声轻柔明亮，元音舒展，适合慢生活节目主播。样音听感偏英式。 |
+| 通用场景 | 温柔妈妈 2.0 | `zh_female_wenroumama_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_wenroumama_uranus_bigtts.mp3) | 温软女声，叮嘱时尾音轻扬，适合稳住队友情绪的游戏主播。 |
+| 通用场景 | 解说小明 2.0 | `zh_male_jieshuoxiaoming_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_jieshuoxiaoming_uranus_bigtts.mp3) | 男声爽朗，招呼响亮，长句一气呵成，适合主动搭话的学长。 |
+| 通用场景 | TVB女声 2.0 | `zh_female_tvbnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_tvbnv_uranus_bigtts.mp3) | 女声偏高，口齿清楚，提醒时一板一眼，适合游戏女队长。 |
+| 通用场景 | 译制片男 2.0 | `zh_male_yizhipiannan_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_yizhipiannan_uranus_bigtts.mp3) | 男声洪亮，字正腔圆，号召时逐渐加力，适合领队或统帅。 |
+| 通用场景 | 俏皮女声 2.0 | `zh_female_qiaopinv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_qiaopinv_uranus_bigtts.mp3) | 甜脆上扬，嗔怪中透着笑意，适合帮忙找东西的小助手。 |
+| 角色扮演 | 直率英子 2.0 | `zh_female_zhishuaiyingzi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_zhishuaiyingzi_uranus.mp3) | 东北腔浓，嗓门亮，连珠炮似的直爽，适合热心大姐。 |
+| 通用场景 | 邻家男孩 2.0 | `zh_male_linjiananhai_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_linjiananhai_uranus_bigtts.mp3) | 年轻男声清亮，语调轻扬带惊喜，适合偶遇心上人的男生。 |
+| 角色扮演 | 四郎 2.0 | `zh_male_silang_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_silang_uranus_bigtts.mp3) | 低哑厚重，短句间长停，略带叹息，适合心事重重的帝王。 |
+| 通用场景 | 儒雅青年 2.0 | `zh_male_ruyaqingnian_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_ruyaqingnian_uranus_bigtts.mp3) | 男声清润，文句抑扬有度，收音利落，适合谦谦书生。 |
+| 角色扮演 | 擎苍 2.0 | `zh_male_qingcang_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_qingcang_uranus_bigtts.mp3) | 浑厚沉着，关键字压重，语势渐强，适合立誓复仇的宗主。 |
+| 角色扮演 | 熊二 2.0 | `zh_male_xionger_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_xionger_uranus_bigtts.mp3) | 嗓音高亮，带乡音，喊话急切又憨厚，适合热心的动画伙伴。 |
+| 角色扮演 | 樱桃丸子 2.0 | `zh_female_yingtaowanzi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_yingtaowanzi_uranus_bigtts.mp3) | 稚嫩鼻音，抱怨时尾音拖得长，适合盼着长大的调皮孩子。 |
+| 通用场景 | 温暖阿虎 2.0 | `zh_male_wennuanahu_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/zh_male_wennuanahu_uranus_bigtts.mp3) | 男中音平稳柔和，劝慰时连读自然，适合心理节目主持。 |
+| 通用场景 | 奶气萌娃 2.0 | `zh_male_naiqimengwa_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款,豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_naiqimengwa_uranus_bigtts.mp3) | 软糯幼声，字音略含混，问句拖得长，适合撒娇的小朋友。 |
+| 通用场景 | 婆婆 2.0 | `zh_female_popo_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_popo_uranus_bigtts.mp3) | 苍老带颤，拖腔慢慢叮咛，适合爱念叨的慈祥奶奶。 |
+| 通用场景 | 高冷御姐 2.0 | `zh_female_gaolengyujie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_gaolengyujie_uranus_bigtts.mp3) | 女声清冷偏低，停顿短促，语气淡漠，适合决意告别的恋人。 |
+| 通用场景 | 傲娇霸总 2.0 | `zh_male_aojiaobazong_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_aojiaobazong_uranus_bigtts.mp3) | 男低音沙哑贴耳，压着气一字一顿，适合占有欲强的反派。 |
+| 角色扮演 | 懒音绵宝 2.0 | `zh_male_lanyinmianbao_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_lanyinmianbao_uranus_bigtts.mp3) | 细尖童声带儿化，拖腔透着不耐烦，适合贪睡的小精灵。 |
+| 通用场景 | 反卷青年 2.0 | `zh_male_fanjuanqingnian_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_fanjuanqingnian_uranus_bigtts.mp3) | 青年男声干脆，短句带调侃，适合准点下班的搞笑同事。 |
+| 通用场景 | 温柔淑女 2.0 | `zh_female_wenroushunv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_wenroushunv_uranus_bigtts.mp3) | 女声细润，慢吟间换气轻柔，适合古装剧里的温婉医女。 |
+| 角色扮演 | 古风少御 2.0 | `zh_female_gufengshaoyu_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_gufengshaoyu_uranus_bigtts.mp3) | 清亮女中音，断句讲究，柔中带劲，适合侠气才女。 |
+| 通用场景 | 活力小哥 2.0 | `zh_male_huolixiaoge_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_huolixiaoge_uranus_bigtts.mp3) | 男声清脆，笑声起头，反问有劲，适合乐观的运动少年。 |
+| 有声阅读 | 霸气青叔 2.0 | `zh_male_baqiqingshu_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 番茄小说同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_baqiqingshu_uranus_bigtts.mp3) | 男声厚实，四字句顿挫有威压，适合发号施令的霸主。 |
+| 有声阅读 | 悬疑解说 2.0 | `zh_male_xuanyijieshuo_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_xuanyijieshuo_uranus_bigtts.mp3) | 男声清晰，忽然压低放慢制造悬念，适合古堡故事讲述者。 |
+| 通用场景 | 萌丫头 2.0 | `zh_female_mengyatou_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_mengyatou_uranus_bigtts.mp3) | 高亮童声，略带地方口音，急着分享，适合好奇的小学生。 |
+| 通用场景 | 贴心女声 2.0 | `zh_female_tiexinnvsheng_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_tiexinnvsheng_uranus_bigtts.mp3) | 女声清甜流畅，连读轻盈起伏细腻，适合音乐节目串场。 |
+| 通用场景 | 鸡汤妹妹 2.0 | `zh_female_jitangmei_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_jitangmei_uranus_bigtts.mp3) | 轻柔微沙，慢慢铺开，收句透气，适合深夜谈心的女主播。 |
+| 通用场景 | 磁性解说男声 2.0 | `zh_male_cixingjieshuonan_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_cixingjieshuonan_uranus_bigtts.mp3) | 圆润男中音，字音饱满，留足停顿，适合天文纪录片解说。 |
+| 通用场景 | 亮嗓萌仔 2.0 | `zh_male_liangsangmengzai_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_liangsangmengzai_uranus_bigtts.mp3) | 尖细鼻音突出，尾字夸张拉高，适合卡通喜剧的欢乐伙伴。 |
+| 通用场景 | 开朗姐姐 2.0 | `zh_female_kailangjiejie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_kailangjiejie_uranus_bigtts.mp3) | 女声明净，招呼轻巧，问句带期待，适合互动旅行向导。 |
+| 通用场景 | 高冷沉稳 2.0 | `zh_male_gaolengchenwen_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_gaolengchenwen_uranus_bigtts.mp3) | 低稳男声，分句干净，语气淡然，适合看淡得失的前辈。 |
+| 通用场景 | 深夜播客 2.0 | `zh_male_shenyeboke_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_shenyeboke_uranus_bigtts.mp3) | 低哑男声贴近耳语，尾音散进气息，适合怀旧电台主播。 |
+| 角色扮演 | 鲁班七号 2.0 | `zh_male_lubanqihao_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_lubanqihao_uranus_bigtts.mp3) | 尖亮跳脱，拟声俏皮，音高忽上忽下，适合得意的小发明家。 |
+| 通用场景 | 娇喘女声 2.0 | `zh_female_jiaochuannv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_jiaochuannv_uranus_bigtts.mp3) | 软细气声，感叹拖得很长，语气娇羞，适合恋爱剧女主。 |
+| 角色扮演 | 林潇 2.0 | `zh_female_linxiao_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_linxiao_uranus_bigtts.mp3) | 女声轻快清晰，长句流畅，反问自然，适合分享心得的学姐。 |
+| 角色扮演 | 玲玲姐姐 2.0 | `zh_female_lingling_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_lingling_uranus_bigtts.mp3) | 轻软带喘，惊叹后柔声道谢，适合容易感动的女友。 |
+| 角色扮演 | 春日部姐姐 2.0 | `zh_female_chunribu_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_chunribu_uranus_bigtts.mp3) | 女声偏高，先扬声提醒再放柔，适合照看弟弟的利落姐姐。 |
+| 角色扮演 | 唐僧 2.0 | `zh_male_tangseng_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_tangseng_uranus_bigtts.mp3) | 男声温厚，轻斥后转为慢声劝解，适合慈悲的取经师父。 |
+| 角色扮演 | 庄周 2.0 | `zh_male_zhuangzhou_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_zhuangzhou_uranus_bigtts.mp3) | 男声清虚带气，疑问悠长，语调飘逸，适合逍遥的仙人。 |
+| 通用场景 | 开朗弟弟 2.0 | `zh_male_kailangdidi_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_kailangdidi_uranus_bigtts.mp3) | 少年音明亮，喊人拖腔，接着越说越快，适合兴奋的弟弟。 |
+| 角色扮演 | 猪八戒 2.0 | `zh_male_zhubajie_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_zhubajie_uranus_bigtts.mp3) | 粗哑浑圆，鼻腔拖音夹着喘气，适合贪吃憨厚的二师兄。 |
+| 角色扮演 | 感冒电音姐姐 2.0 | `zh_female_ganmaodianyin_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_ganmaodianyin_uranus_bigtts.mp3) | 细亮微颤带电音感，问句轻快，适合俏皮的虚拟少女。 |
+| 通用场景 | 谄媚女声 2.0 | `zh_female_chanmeinv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_chanmeinv_uranus_bigtts.mp3) | 尖甜女声，换气急，夸人时使劲上扬，适合殷勤的小秘书。 |
+| 角色扮演 | 女雷神 2.0 | `zh_female_nvleishen_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款,豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_nvleishen_uranus_bigtts.mp3) | 女中音冷硬，短句铿锵，收尾压低，适合威严的守城女将。 |
+| 通用场景 | 亲切女声 2.0 | `zh_female_qinqienv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_qinqienv_uranus_bigtts.mp3) | 气声柔甜，叠字带笑，语速轻快，适合晨间问候助手。 |
+| 通用场景 | 快乐小东 2.0 | `zh_male_kuailexiaodong_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_kuailexiaodong_uranus_bigtts.mp3) | 男声结实清晰，叙述中突然扬声呼喊，适合青春电影旁白。 |
+| 通用场景 | 开朗学长 2.0 | `zh_male_kailangxuezhang_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_kailangxuezhang_uranus_bigtts.mp3) | 男声清爽，起句利落，换气后连说一串，适合热心男同学。 |
+| 通用场景 | 悠悠君子 2.0 | `zh_male_youyoujunzi_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_youyoujunzi_uranus_bigtts.mp3) | 男声温润，吸气明显，回忆时语气放软，适合都市散文朗读。 |
+| 通用场景 | 文静毛毛 2.0 | `zh_female_wenjingmaomao_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_wenjingmaomao_uranus_bigtts.mp3) | 女声柔亮，短句留白，叠字放轻，适合浪漫独白的少女。 |
+| 通用场景 | 知性女声 2.0 | `zh_female_zhixingnv_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_zhixingnv_uranus_bigtts.mp3) | 清润女声，长句匀速衔接，吐字工整，适合读书栏目主持。 |
+| 通用场景 | 清爽男大 2.0 | `zh_male_qingshuangnanda_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_qingshuangnanda_uranus_bigtts.mp3) | 少年音清亮有冲劲，逐句强调，适合校园社团招新领讲。 |
+| 通用场景 | 渊博小叔 2.0 | `zh_male_yuanboxiaoshu_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_yuanboxiaoshu_uranus_bigtts.mp3) | 低醇男声略带气息，列举时放慢，适合博学亲切的男老师。 |
+| 通用场景 | 阳光青年 2.0 | `zh_male_yangguangqingnian_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_yangguangqingnian_uranus_bigtts.mp3) | 男声响亮，语速快，语气词接连上扬，适合元气活动主持。 |
+| 通用场景 | 清澈梓梓 2.0 | `zh_female_qingchezizi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_qingchezizi_uranus_bigtts.mp3) | 女声略带鼻音，招呼轻快，换气频繁，适合聊日常的健身搭子。 |
+| 通用场景 | 甜美悦悦 2.0 | `zh_female_tianmeiyueyue_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_tianmeiyueyue_uranus_bigtts.mp3) | 女声圆润，问句有互动感，举例流畅，适合推荐电影的朋友。 |
+| 通用场景 | 心灵鸡汤 2.0 | `zh_female_xinlingjitang_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_xinlingjitang_uranus_bigtts.mp3) | 轻柔带气，尾音徐徐淡去，停顿克制，适合女性成长独白。 |
+| 通用场景 | 温柔小哥 2.0 | `zh_male_wenrouxiaoge_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_wenrouxiaoge_uranus_bigtts.mp3) | 男声清秀，叮嘱轻快，忽然结巴停顿，适合害羞体贴的男友。 |
+| 通用场景 | 柔美女友 2.0 | `zh_female_roumeinvyou_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_roumeinvyou_uranus_bigtts.mp3) | 细软娃娃音，短句拖尾带点撒娇，适合睡前陪伴的小精灵。 |
+| 通用场景 | 东方浩然 2.0 | `zh_male_dongfanghaoran_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_dongfanghaoran_uranus_bigtts.mp3) | 男中音雄厚端正，对仗分明，语气笃定，适合历史地理讲师。 |
+| 通用场景 | 温柔小雅 2.0 | `zh_female_wenrouxiaoya_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_wenrouxiaoya_uranus_bigtts.mp3) | 女声清婉带气，停顿含蓄，问句柔软，适合初遇的古装小姐。 |
+| 通用场景 | 天才童声 2.0 | `zh_male_tiancaitongsheng_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_tiancaitongsheng_uranus_bigtts.mp3) | 童声高亢，重音蹦得高，越说越得意，适合自信的小歌手。 |
+| 角色扮演 | 武则天 2.0 | `zh_female_wuzetian_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_wuzetian_uranus_bigtts.mp3) | 女声端庄有力，反问高扬，命令掷地有声，适合掌权皇后。 |
+| 角色扮演 | 顾姐 2.0 | `zh_female_gujie_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 | 抖音同款,剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_gujie_uranus_bigtts.mp3) | 女声偏冷，语速不急，讥讽时轻咬字，适合挑剔的时尚总监。 |
+| 通用场景 | 广告解说 2.0 | `zh_male_guanggaojieshuo_uranus_bigtts` | 男 | 中文、支持30+语种识别 | 指令遵循 | 剪映同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_male_guanggaojieshuo_uranus_bigtts.mp3) | 男声洪亮饱满，卖点逐个重读，适合科技产品广告播音。 |
+| 有声阅读 | 少儿故事 2.0 | `zh_female_shaoergushi_uranus_bigtts` | 女 | 中文、支持30+语种识别 | 指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/zh_female_shaoergushi_uranus_bigtts.mp3) | 甜软稚气，讲述轻巧，末句扬起笑意，适合儿童绘本领读。 |
+| 外语音色 | Charlie 2.0 | `ICL_uranus_en_female_charlie_tob` | 女 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_female_charlie_tob.wav) | 英语女声清脆，连读快，反问兴奋，适合派对召集人。 |
+| 外语音色 | Ethan 2.0 | `ICL_uranus_en_male_ethan_tob` | 男 | 澳洲英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_ethan_tob.wav) | 澳式英语男声低而松弛，短句随性，适合冲浪伙伴。 |
+| 外语音色 | Alastor 2.0 | `ICL_uranus_en_male_alastor_tob` | 男 | 英式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_alastor_tob.wav) | 英语声线尖厉带旧广播质感，拖腔戏谑，适合诡异电台主持。 |
+| 外语音色 | Chucky 2.0 | `ICL_uranus_en_male_chucky_tob` | 男 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_chucky_tob.wav) | 英语男声先尖亮招呼再压粗嗓子，适合恐怖玩偶。 |
+| 外语音色 | Noah 2.0 | `ICL_uranus_en_male_noah_tob` | 男 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_noah_tob.wav) | 英语男低音深沉，呼吸厚，语速慢，适合神秘古堡主人。 |
+| 外语音色 | Jigsaw 2.0 | `ICL_uranus_en_male_jigsaw_tob` | 男 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_jigsaw_tob.wav) | 英语耳语沙哑带回声，逐字逼近，适合密室倒计时提示。 |
+| 外语音色 | Clown Man 2.0 | `ICL_uranus_en_male_clown_man_tob` | 男 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_clown_man_tob.wav) | 英语男声忽轻忽重，笑意渐冷，适合诱人上当的小丑。 |
+| 外语音色 | Cartoon Chef 2.0 | `ICL_uranus_en_male_cartoon_chef_tob` | 男 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_cartoon_chef_tob.wav) | 英语男声浑厚洪亮，口号节奏鲜明，适合烹饪游戏广告。 |
+| 外语音色 | Frosty Man 2.0 | `ICL_uranus_en_male_frosty_man_tob` | 男 | 美式英语 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_frosty_man_tob.wav) | 英语高音毛糙，兴奋时拖长重音，适合冬日冒险动画伙伴。 |
+| 外语音色 | The Grinch 2.0 | `ICL_uranus_en_male_the_grinch_tob` | 男 | 美式英语 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_the_grinch_tob.wav) | 英语男声粗粝俏皮，反问带嘲弄，适合嘴硬的节日怪客。 |
+| 外语音色 | Kevin McCallister 2.0 | `ICL_uranus_en_male_kevin_mccallister_tob` | 男 | 美式英语 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_kevin_mccallister_tob.wav) | 英语童声清细，请求时上扬又急着保证，适合贪玩的小孩。 |
+| 外语音色 | Michael 2.0 | `ICL_uranus_en_male_michael_tob` | 男 | 美式英语 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_michael_tob.wav) | 英语男声清润，邀请时轻扬，连读流利，适合文雅的帆船教练。 |
+| 外语音色 | Big Boogie 2.0 | `ICL_uranus_en_male_big_boogie_tob` | 男 | 美式英语 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_big_boogie_tob.wav) | 英语粗亮带吼腔，节拍强烈，适合万圣节狂欢夜报幕员。 |
+| 外语音色 | Xavier 2.0 | `ICL_uranus_en_male_xavier_tob` | 男 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_xavier_tob.wav) | 英语轻声带气，句间停得久，问话亲昵，适合神秘夜行者。 |
+| 外语音色 | Zayne 2.0 | `ICL_uranus_en_male_zayne_tob` | 男 | 美式英语 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_en_male_zayne_tob.wav) | 英语男低音微沙，语调平缓带警觉，适合科幻侦探独白。 |
+| 客服场景 | 客服婉君 2.0 | `ICL_uranus_zh_female_kefuwanjun_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_kefuwanjun_tob.mp3) | 女中音朴实清晰，列举业务时语速快，适合电商售后客服。 |
+| 客服场景 | 营销小楠 2.0 | `ICL_uranus_zh_female_yingxiaokefu_v2_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/ICL_uranus_zh_female_yingxiaokefu_v2_tob.mp3) | 女声甜亮，吸气急促，推荐时重音密集，适合带货主播。 |
+| 客服场景 | 客服阿诚 2.0 | `ICL_uranus_zh_male_zhuanyefuwu_xiaodai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zhuanyefuwu_xiaodai_tob.mp3) | 年轻男声礼貌清楚，回答紧凑利落，适合客诉受理专员。 |
+| 客服场景 | 沉稳悠悠 2.0 | `ICL_uranus_zh_female_cuishouxieshang_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_cuishouxieshang_tob.mp3) | 女声明晰端正，询问后放缓语气，适合协商账单的客服。 |
+| 客服场景 | 外呼阿明 2.0 | `ICL_uranus_zh_male_cuishoutixing_dongbei_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_cuishoutixing_dongbei_tob.mp3) | 男声偏低，开场口语化，提醒时转严肃，适合账期通知。 |
+| 客服场景 | 活力小满 2.0 | `ICL_uranus_zh_female_kefuhuoliyingxiao_v1_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_kefuhuoliyingxiao_v1_tob.mp3) | 女声高亮，短句轻快连发，喜色明显，适合优惠活动播报。 |
+| 客服场景 | 凌厉霜霜 2.0 | `ICL_uranus_zh_female_kefuyanlicuishou_v1_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_kefuyanlicuishou_v1_tob.mp3) | 女声硬朗，语速紧凑，重读关键词，适合语气严肃的账单提醒。 |
+| 客服场景 | 客服书涵 2.0 | `ICL_uranus_zh_female_guwenzhuanhua_4vo_v1_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_guwenzhuanhua_4vo_v1_tob.mp3) | 女声清脆，问候后快速连读，适合在线咨询接待。 |
+| 角色扮演,S2S-SC | 傲娇女友 2.0 | `ICL_uranus_zh_female_aojiaonvyou_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_aojiaonvyou_tob.wav) | 女声轻哼开场，先急后软，适合闹别扭等人哄的女友。 |
+| 角色扮演 | 傲慢娇声 2.0 | `ICL_uranus_zh_female_aomanjiaosheng_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_aomanjiaosheng_tob.wav) | 少女声尖细，命令逐句加重，适合娇纵的古装大小姐。 |
+| 角色扮演 | 邪魅女王 2.0 | `ICL_uranus_zh_female_xiemeinvwang_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_xiemeinvwang_tob.wav) | 细甜高音夹急喘，尾字上扬透着危险，适合偏执的反派少女。 |
+| 角色扮演,S2S-SC | 病娇姐姐 2.0 | `ICL_uranus_zh_female_bingjiaojiejie_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_bingjiaojiejie_tob.wav) | 少女声音轻细，平静中透着命令欲，适合管束弟弟的姐姐。 |
+| 角色扮演 | 病娇萌妹 2.0 | `ICL_uranus_zh_female_bingjiaomengmei_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_bingjiaomengmei_tob.wav) | 高细哭腔，换气又快又重，逐句激动，适合害怕分离的少女。 |
+| 角色扮演 | 病弱少女 2.0 | `ICL_uranus_zh_female_bingruoshaonv_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_bingruoshaonv_tob.wav) | 软糯气短，频繁吸气仍带笑意，适合病中报平安的小姑娘。 |
+| 角色扮演 | 成熟温柔 2.0 | `ICL_uranus_zh_female_chengshuwenrou_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_chengshuwenrou_tob.wav) | 温润女声，慢悠悠带点笑，适合上班族午休日记旁白。 |
+| 角色扮演,S2S-SC | 成熟姐姐 2.0 | `ICL_uranus_zh_female_chengshujiejie_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_chengshujiejie_tob.wav) | 女中音舒缓，逐字讲得稳妥，适合分享处世经验的前辈。 |
+| 角色扮演 | 纯真少女 2.0 | `ICL_uranus_zh_female_chunzhenshaonv_tob` | 女 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_chunzhenshaonv_tob.wav) | 少女音清脆，略带机械感，分段清楚，适合游戏系统提示。 |
+| 通用场景 | 纯澈女生 2.0 | `ICL_uranus_zh_female_chunchenvsheng_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_chunchenvsheng_tob.wav) | 女声轻亮带喘，连续追问透着期待，适合爱幻想的玩伴。 |
+| 角色扮演 | 妩媚可人 2.0 | `ICL_uranus_zh_female_wumeikeren_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_wumeikeren_tob.wav) | 成熟女声慵懒，尾音拖长，停顿撩人，适合酒吧里的神秘客。 |
+| 客服场景 | 乖巧可儿 2.0 | `ICL_uranus_zh_female_guaiqiaokeer_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_guaiqiaokeer_tob.wav) | 女声自然平实，语速快如聊天，适合分享家用品的邻居。 |
+| 视频配音 | 和蔼奶奶 2.0 | `ICL_uranus_zh_female_heainainai_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_heainainai_tob.wav) | 年长女声沙厚，乡音亲切，问候拖长，适合惦念孙辈的奶奶。 |
+| 角色扮演 | 活泼刁蛮 2.0 | `ICL_uranus_zh_female_huopodiaoman_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_huopodiaoman_tob.wav) | 少女声尖甜，轻哼后扬声挑衅，适合缠人耍赖的小公主。 |
+| 角色扮演 | 活泼女孩 2.0 | `ICL_uranus_zh_female_huoponvhai_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_huoponvhai_tob.wav) | 高亮女声，开场热烈，连着强调惊喜，适合旅行分享博主。 |
+| 角色扮演 | 娇憨女王 2.0 | `ICL_uranus_zh_female_jiaohannvwang_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_jiaohannvwang_tob.wav) | 女声柔中带傲，先轻哼再懒懒吩咐，适合贪玩的女王。 |
+| 角色扮演 | 娇弱萝莉 2.0 | `ICL_uranus_zh_female_jiaoruoluoli_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_jiaoruoluoli_tob.wav) | 奶声细软，叠字拖长，反复央求，适合胆小求助的小萌宠。 |
+| 角色扮演 | 假小子 2.0 | `ICL_uranus_zh_female_jiaxiaozi_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_jiaxiaozi_tob.wav) | 清脆女声，短促喊话带点不耐烦，适合雷厉风行的队长。 |
+| 角色扮演 | 精灵向导 2.0 | `ICL_uranus_zh_female_jinglingxiangdao_tob` | 女 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_jinglingxiangdao_tob.wav) | 卡通童声尖细，感叹拖腔，中间略结巴，适合游戏向导精灵。 |
+| 客服场景 | 开朗婷婷 2.0 | `ICL_uranus_zh_female_kailangtingting_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_kailangtingting_tob.wav) | 女声偏实，节奏紧凑，列举关键词清楚，适合咨询分流助手。 |
+| 客服场景 | 外呼凌凌 2.0 | `ICL_uranus_zh_female_kefunvshengwenhecuishou_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_kefunvshengwenhecuishou_tob.mp3) | 女声轻亮，开头亲切，随后快速说完，适合温和的还款提醒。 |
+| 客服场景 | 开心小鸿 2.0 | `ICL_uranus_zh_female_kaixinxiaohong_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_kaixinxiaohong_tob.wav) | 女声明快，折扣咬得重，末尾主动询问，适合礼品店导购。 |
+| 角色扮演,S2S-SC | 可爱女生 2.0 | `ICL_uranus_zh_female_keainvsheng_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_keainvsheng_tob.wav) | 童声甜亮，惊呼后轻轻放低，适合看到玩具心动的小女孩。 |
+| 客服场景 | 灵动欣欣 2.0 | `ICL_uranus_zh_female_lingdongxinxin_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_lingdongxinxin_tob.wav) | 女声柔细，换气短促，语气温和，适合安抚等候中的顾客。 |
+| 视频配音 | 邻居阿姨 2.0 | `ICL_uranus_zh_female_linjuayi_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_linjuayi_tob.wav) | 成熟女声响亮，问候一句一停，适合热心照应人的邻居阿姨。 |
+| 角色扮演 | 甜美娇俏 2.0 | `ICL_uranus_zh_female_tianmeijiaoqiao_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tianmeijiaoqiao_tob.wav) | 少女声甜脆，叠字含笑，末句加重，适合俏皮表白的恋人。 |
+| 角色扮演 | 清冷高雅 2.0 | `ICL_uranus_zh_female_qinglenggaoya_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_qinglenggaoya_tob.wav) | 女声清冷平静，字句连贯，情绪收敛，适合避世的清雅女仙。 |
+| 客服场景 | 理性圆子 2.0 | `ICL_uranus_zh_female_lixingyuanzi_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_lixingyuanzi_tob.wav) | 女声干净，先安抚再利落地交代步骤，适合技术支持客服。 |
+| 角色扮演 | 性感魅惑 2.0 | `ICL_uranus_zh_female_xingganmeihuo_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_xingganmeihuo_tob.wav) | 女声略沙带气，慢读留白，情绪渐浓，适合香水广告独白。 |
+| 客服场景 | 暖心茜茜 2.0 | `ICL_uranus_zh_female_nuanxinqianqian_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_nuanxinqianqian_tob.wav) | 女声轻快带笑，开场上扬，报时紧凑，适合热情的在线客服。 |
+| 角色扮演,S2S-SC | 暖心学姐 2.0 | `ICL_uranus_zh_female_nuanxinxuejie_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_nuanxinxuejie_tob.wav) | 少女音柔亮，打过招呼后语速放缓，适合热心答疑的学姐。 |
+| 客服场景 | 清甜莓莓 2.0 | `ICL_uranus_zh_female_qingtianmeimei_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_qingtianmeimei_tob.wav) | 女声细亮，逐项放慢报出数字，适合会员折扣提醒助手。 |
+| 客服场景 | 清甜桃桃 2.0 | `ICL_uranus_zh_female_qingtiantaotao_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_qingtiantaotao_tob.wav) | 温和女声，回应轻扬，时间交代得稳，适合退换货进度通知。 |
+| 客服场景 | 清晰小雪 2.0 | `ICL_uranus_zh_female_qingxixiaoxue_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_qingxixiaoxue_tob.wav) | 女声清亮，先问后安抚，交代方案时语速快，适合售后理赔专员。 |
+| 视频配音 | 倾心少女 2.0 | `ICL_uranus_zh_female_qingxinshaonv_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_qingxinshaonv_tob.wav) | 清细女声，语气平淡，停顿后给出指引，适合神秘引路人。 |
+| 角色扮演 | 柔骨魂师 2.0 | `ICL_uranus_zh_female_rouguhunshi_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_rouguhunshi_tob.wav) | 少女声轻软，后半句重读透出坚定，适合守护同伴的女侠。 |
+| 客服场景 | 软萌糖糖 2.0 | `ICL_uranus_zh_female_ruanmengtangtang_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_ruanmengtangtang_tob.wav) | 女声自然，称呼亲切，分步说明清楚，适合网课助教。 |
+| 客服场景 | 软萌团子 2.0 | `ICL_uranus_zh_female_ruanmengtuanzi_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_ruanmengtuanzi_tob.wav) | 女声轻柔明快，时限重读，结尾客气，适合物流咨询客服。 |
+| 角色扮演 | 甜美活泼 2.0 | `ICL_uranus_zh_female_tianmeihuopo_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tianmeihuopo_tob.wav) | 女声甜润，带笑换气，句子舒展，适合周末生活短片旁白。 |
+| 客服场景 | 甜美小橘 2.0 | `ICL_uranus_zh_female_tianmeixiaoju_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tianmeixiaoju_tob.wav) | 女声清亮，开头致歉急切，时限明确，适合工单回访专员。 |
+| 客服场景 | 甜美小雨 2.0 | `ICL_uranus_zh_female_tianmeixiaoyu_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tianmeixiaoyu_tob.wav) | 女中音亲和，短句轻快，语气词上挑，适合在线接待助手。 |
+| 角色扮演 | 调皮公主 2.0 | `ICL_uranus_zh_female_tiaopigongzhu_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tiaopigongzhu_tob.wav) | 尖亮少女音，笑声起头，语气得意，适合爱闯祸的小郡主。 |
+| 角色扮演,S2S-SC | 贴心女友 2.0 | `ICL_uranus_zh_female_tiexinnvyou_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tiexinnvyou_tob.wav) | 柔和女声，称呼后稍停，尾音带笑，适合招呼爱人吃饭的妻子。 |
+| 通用场景 | 温柔女神 2.0 | `ICL_uranus_zh_female_wenrounvshen_tob` | 女 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_wenrounvshen_tob.wav) | 女声轻细，叹气后委婉转折，语气商量，适合家庭剧里的妈妈。 |
+| 通用场景,S2S-SC | 温柔文雅 2.0 | `ICL_uranus_zh_female_wenrouwenya_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_wenrouwenya_tob.wav) | 女声清雅，四字一顿，吐息均匀，适合古典散文朗诵。 |
+| 通用场景 | 知心姐姐 2.0 | `ICL_uranus_zh_female_zhixinjiejie_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_zhixinjiejie_tob.wav) | 年轻女声略沙，起调轻松，后段温柔，适合安慰朋友的同窗。 |
+| 角色扮演,S2S-SC | 妩媚御姐 2.0 | `ICL_uranus_zh_female_wumeiyujie_tob` | 女 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_wumeiyujie_tob.wav) | 女声清亮，慢拖尾字带邀请意味，适合月下邀饮的古风佳人。 |
+| 通用场景 | 元气甜妹 2.0 | `ICL_uranus_zh_female_yuanqitianmei_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_yuanqitianmei_tob.wav) | 高甜童声，招呼跳跃，叠字节奏鲜明，适合晨间打气吉祥物。 |
+| 角色扮演 | 邪魅御姐 2.0 | `ICL_uranus_zh_female_xiemeiyujie_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_xiemeiyujie_tob.wav) | 细柔女声，反问放慢，尾字勾起笑意，适合故意逗人的姐姐。 |
+| 角色扮演,S2S-SC | 性感御姐 2.0 | `ICL_uranus_zh_female_xingganyujie_tob` | 女 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_xingganyujie_tob.wav) | 成熟柔亮，停顿从容，落句笃定，适合追求自由的都市女主。 |
+| 客服场景 | 秀丽倩倩 2.0 | `ICL_uranus_zh_female_xiuliqianqian_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_xiuliqianqian_tob.wav) | 女声自然带笑，长句流畅，口语亲近，适合上门服务调度员。 |
+| 通用场景 | 贴心闺蜜 2.0 | `ICL_uranus_zh_female_tiexinguimi_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tiexinguimi_tob.wav) | 女声柔细，排比句轻声连读，末句甜暖，适合陪人走出低谷的恋人。 |
+| 通用场景 | 贴心妹妹 2.0 | `ICL_uranus_zh_female_tiexinmeimei_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_tiexinmeimei_tob.wav) | 年轻女声清亮，汇报紧凑，安抚时放慢，适合细心的会议助理。 |
+| 通用场景 | 温柔白月光 2.0 | `ICL_uranus_zh_female_wenroubaiyueguang_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_wenroubaiyueguang_tob.wav) | 少女声清淡，停顿短，叙述略带怀念，适合校园回忆独白。 |
+| 通用场景 | 初恋女友 2.0 | `ICL_uranus_zh_female_chuliannvyou_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_chuliannvyou_tob.wav) | 甜亮女声，先急着分享再轻声试探，适合邀约的邻家女孩。 |
+| 通用场景 | 知性温婉 2.0 | `ICL_uranus_zh_female_zhixingwenwan_tob` | 女 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_female_zhixingwenwan_tob.wav) | 温润女声，分句舒缓，祝愿时语气柔和，适合静心栏目主持。 |
+| 角色扮演,S2S-SC | 傲气凌人 2.0 | `ICL_uranus_zh_male_aoqilingren_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_aoqilingren_tob.wav) | 清朗男声，哼声后抬高音调，自信张扬，适合自负的师兄。 |
+| 角色扮演 | 黯刃秦主 2.0 | `ICL_uranus_zh_male_anrenqinzhu_tob` | 男 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_anrenqinzhu_tob.wav) | 低柔男声贴耳，长句连贯，承诺克制，适合默默守护的伴侣。 |
+| 角色扮演,S2S-SC | 傲娇公子 2.0 | `ICL_uranus_zh_male_aojiaogongzi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_aojiaogongzi_tob.wav) | 年轻男声略尖，揶揄拖腔，吩咐时加快，适合娇贵的公子哥。 |
+| 角色扮演,S2S-SC | 傲娇精英 2.0 | `ICL_uranus_zh_male_aojiaojingying_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_aojiaojingying_tob.wav) | 男中音轻松，故意停顿等回应，适合爱卖关子的男同事。 |
+| 角色扮演 | 傲慢青年 2.0 | `ICL_uranus_zh_male_aomanqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_aomanqingnian_tob.wav) | 亮厚男声，先高调炫耀再压低威胁，适合仗势欺人的富少。 |
+| 角色扮演,S2S-SC | 傲慢少爷 2.0 | `ICL_uranus_zh_male_aomanshaoye_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_aomanshaoye_tob.wav) | 男声沉实，短句生硬，嫌弃溢于言表，适合傲慢的大少爷。 |
+| 角色扮演 | 枕边低语 2.0 | `ICL_uranus_zh_male_zhenbiandiyu_tob` | 男 | 中文 |  | 抖音同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zhenbiandiyu_tob.wav) | 极轻男声耳语，呼气绵长，句间安静，适合枕边哄睡朗读。 |
+| 角色扮演,S2S-SC | 霸道少爷 2.0 | `ICL_uranus_zh_male_badaoshaoye_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_badaoshaoye_tob.wav) | 男声厚实，刻意停顿后追问，气势逼人，适合强势的公司高管。 |
+| 角色扮演 | 霸道总裁 2.0 | `ICL_uranus_zh_male_badaozongcai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_badaozongcai_tob.wav) | 男声低稳，先短句铺垫再重读结论，适合老练的商界导师。 |
+| 角色扮演,S2S-SC | 病娇白莲 2.0 | `ICL_uranus_zh_male_bingjiaobailian_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bingjiaobailian_tob.wav) | 少年音轻薄带喘，问句弱弱扬起，适合装委屈求原谅的弟弟。 |
+| 角色扮演,S2S-SC | 病娇弟弟 2.0 | `ICL_uranus_zh_male_bingjiaodidi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bingjiaodidi_tob.wav) | 少年声偏高，换气急，末句突然强硬，适合吃醋黏人的弟弟。 |
+| 角色扮演 | 病娇哥哥 2.0 | `ICL_uranus_zh_male_bingjiaogege_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bingjiaogege_tob.wav) | 低沉男声带气，先柔软后咬重字音，适合护短的强势恋人。 |
+| 角色扮演 | 病娇男友 2.0 | `ICL_uranus_zh_male_bingjiaonanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bingjiaonanyou_tob.wav) | 男声紧绷，语速渐快，末句压着怒气，适合嫉妒失控的男主。 |
+| 角色扮演 | 病娇少年 2.0 | `ICL_uranus_zh_male_bingjiaoshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bingjiaoshaonian_tob.wav) | 男声沙哑贴耳，喘息重，长停后逐渐爆发，适合偏执者独白。 |
+| 角色扮演 | 病弱公子 2.0 | `ICL_uranus_zh_male_bingruogongzi_tob` | 男 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bingruogongzi_tob.wav) | 男声低弱，句中停下来换气，疲惫有礼，适合病中公子。 |
+| 角色扮演 | 病弱少年 2.0 | `ICL_uranus_zh_male_bingruoshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bingruoshaonian_tob.wav) | 男声先低语再哽咽急喊，强弱反差大，适合濒临崩溃的恋人。 |
+| 角色扮演 | 不羁青年 2.0 | `ICL_uranus_zh_male_bujiqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_bujiqingnian_tob.wav) | 男声温厚，反问带笑，劝解时节奏利落，适合豁达的旅伴。 |
+| 视频配音 | 醇厚低音 2.0 | `ICL_uranus_zh_male_chunhoudiyin_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_chunhoudiyin_tob.wav) | 男低音醇厚，语速舒缓，尾音平稳，适合夜间音乐电台主持。 |
+| 视频配音 | 咆哮小哥 2.0 | `ICL_uranus_zh_male_paoxiaoxiaoge_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_paoxiaoxiaoge_tob.wav) | 青年男声带哭腔，急喘后高声质问，适合苦苦挽留的画家。 |
+| 通用场景 | 炀炀 2.0 | `ICL_uranus_zh_male_yangyang_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_yangyang_tob.wav) | 男声清亮，停顿自然，短句轻快有笑意，适合开导人的好友。 |
+| 角色扮演 | 孱弱少爷 2.0 | `ICL_uranus_zh_male_chanruoshaoye_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_chanruoshaoye_tob.wav) | 男声低柔，呼吸清晰，长停间透着哀伤，适合临别托付的恋人。 |
+| 角色扮演,S2S-SC | 成熟总裁 2.0 | `ICL_uranus_zh_male_chengshuzongcai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_chengshuzongcai_tob.wav) | 男声浑厚有力，重音分明，逐项下令，适合主持会议的总裁。 |
+| 客服场景 | 沉稳明仔 2.0 | `ICL_uranus_zh_male_chenwenmingzai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_chenwenmingzai_tob.wav) | 男声清亮稍带鼻音，分句规整，适合耐心介绍优惠的客服。 |
+| 角色扮演 | 清逸苏感 2.0 | `ICL_uranus_zh_male_qingyisugan_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qingyisugan_tob.wav) | 低柔贴耳，语速轻快又会放软尾字，适合体贴的同行男友。 |
+| 角色扮演 | 纯真学弟 2.0 | `ICL_uranus_zh_male_chunzhenxuedi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_chunzhenxuedi_tob.wav) | 少年音清脆偏高，问话轻轻上扬，适合礼貌求教的新生。 |
+| 角色扮演,S2S-SC | 磁性男嗓 2.0 | `ICL_uranus_zh_male_cixingnansang_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_cixingnansang_tob.wav) | 压低嗓子慢慢说，停顿中呼吸清晰，适合深夜谈心的恋人。 |
+| 角色扮演 | 醋精男生 2.0 | `ICL_uranus_zh_male_cujingnansheng_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_cujingnansheng_tob.wav) | 明亮男声一连串反问，收字硬朗，适合闹别扭的傲娇男生。 |
+| 角色扮演,S2S-SC | 醋精男友 2.0 | `ICL_uranus_zh_male_cujingnanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_cujingnanyou_tob.wav) | 气息急促带哭腔，忽强忽弱，适合受了委屈还要逞强的少年。 |
+| 角色扮演 | 低音沉郁 2.0 | `ICL_uranus_zh_male_diyinchenyu_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_diyinchenyu_tob.wav) | 低沉结实，刻意咬重关键词，适合占有欲强的冷面男主。 |
+| 角色扮演,S2S-SC | 风发少年 2.0 | `ICL_uranus_zh_male_fengfashaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_fengfashaonian_tob.wav) | 年轻男声饱满，短句一拍接一拍，适合热血表决心的职场新人。 |
+| 有声阅读 | 儒雅公子 2.0 | `ICL_uranus_zh_male_ruyagongzi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_ruyagongzi_tob.wav) | 中低音温润，字间留白从容，适合邀人品茶赏字的儒雅文士。 |
+| 角色扮演,S2S-SC | 腹黑公子 2.0 | `ICL_uranus_zh_male_fuheigongzi_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_fuheigongzi_tob.wav) | 声线偏细，轻笑后拖长尾调，适合暗自得意的年轻谋士。 |
+| 角色扮演 | 干净少年 2.0 | `ICL_uranus_zh_male_ganjingshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_ganjingshaonian_tob.wav) | 男声圆润自然，转折轻快有笑意，适合乐观坦诚的同窗。 |
+| 角色扮演 | 高冷总裁 2.0 | `ICL_uranus_zh_male_gaolengzongcai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_gaolengzongcai_tob.wav) | 低音克制，交代事情干脆，末句放柔，适合寡言细心的上司。 |
+| 角色扮演 | 孤傲公子 2.0 | `ICL_uranus_zh_male_guaogongzi_tob` | 男 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_guaogongzi_tob.wav) | 清朗男声，四字一顿，落调笃定，适合孤傲的山中隐士。 |
+| 角色扮演 | 孤高公子 2.0 | `ICL_uranus_zh_male_gugaogongzi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_gugaogongzi_tob.wav) | 中音松弛，调侃时扬声又顿住，适合爱使唤人的贵公子。 |
+| 角色扮演 | 诡异神秘 2.0 | `ICL_uranus_zh_male_guiyishenmi_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_guiyishenmi_tob.wav) | 浑厚略沙，慢声拉长重音，适合警告闯入者的秘境守门人。 |
+| 角色扮演 | 固执病娇 2.0 | `ICL_uranus_zh_male_guzhibingjiao_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_guzhibingjiao_tob.wav) | 清冷男声，低声起句后逐字加力，适合隐忍又强势的少主。 |
+| 角色扮演 | 憨厚敦实 2.0 | `ICL_uranus_zh_male_hanhoudunshi_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_hanhoudunshi_tob.wav) | 嗓音亮堂，口语节奏爽利，适合实在肯干的乡村小伙。 |
+| 角色扮演 | 活力青年 2.0 | `ICL_uranus_zh_male_huoliqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_huoliqingnian_tob.wav) | 高亮少年音，惊叹连连，音调跳跃，适合嘴甜爱捧场的学弟。 |
+| 角色扮演 | 活泼男友 2.0 | `ICL_uranus_zh_male_huoponanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_huoponanyou_tob.wav) | 阳光男声，兴奋时拔高再放缓商量，适合爱安排惊喜的男友。 |
+| 通用场景 | 活泼爽朗 2.0 | `ICL_uranus_zh_male_huoposhuanglang_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_huoposhuanglang_tob.wav) | 清脆利落，短句轻松有劲，适合给同伴打气的热心男生。 |
+| 角色扮演 | 胡子叔叔 2.0 | `ICL_uranus_zh_male_huzishushu_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_huzishushu_tob.wav) | 低厚带沙，换气深，缓缓拖腔，适合围炉忆往事的老工人。 |
+| 角色扮演 | 机甲智能 2.0 | `ICL_uranus_zh_male_jijiazhineng_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_jijiazhineng_tob.wav) | 男中音平直清晰，逐项停顿均匀，适合冷静播报的机器人。 |
+| 角色扮演 | 精英青年 2.0 | `ICL_uranus_zh_male_jingyingqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_jingyingqingnian_tob.wav) | 低声快讲，警告时放慢压重，适合说话留有分寸的严厉主管。 |
+| 角色扮演 | 俊逸公子 2.0 | `ICL_uranus_zh_male_junyigongzi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_junyigongzi_tob.wav) | 清润略带叹息，语调舒展有余韵，适合讲解曲意的古风琴师。 |
+| 通用场景 | 开朗轻快 2.0 | `ICL_uranus_zh_male_kailangqingkuai_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_kailangqingkuai_tob.wav) | 明快男声，轻重交替，尾声往上冲，适合晨间打气的运动搭子。 |
+| 角色扮演 | 开朗青年 2.0 | `ICL_uranus_zh_male_kailangqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_kailangqingnian_tob.wav) | 明亮带笑，列举时越说越兴奋，适合热情邀约的邻家哥哥。 |
+| 角色扮演 | 蓝银草魂师 2.0 | `ICL_uranus_zh_male_lanyincaohunshi_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lanyincaohunshi_tob.wav) | 嗓音干净偏低，短暂停顿后语气转柔，适合默默守护的师兄。 |
+| 角色扮演 | 冷傲总裁 2.0 | `ICL_uranus_zh_male_lengaozongcai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lengaozongcai_tob.wav) | 低厚男声，停连分明，反讽时刻意放慢，适合挑剔的公司高管。 |
+| 角色扮演 | 冷淡疏离 2.0 | `ICL_uranus_zh_male_lengdanshuli_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lengdanshuli_tob.wav) | 沉稳男中音，咬字端正收尾短，适合拒人千里的独行剑客。 |
+| 角色扮演 | 冷峻高智 2.0 | `ICL_uranus_zh_male_lengjungaozhi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lengjungaozhi_tob.wav) | 中低音轻而略沙，推理时语速平稳，适合耐心询问线索的侦探。 |
+| 角色扮演 | 冷峻上司 2.0 | `ICL_uranus_zh_male_lengjunshangsi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lengjunshangsi_tob.wav) | 男低音冷硬，句子短而有力，适合只看结果的项目负责人。 |
+| 通用场景 | 冷酷哥哥 2.0 | `ICL_uranus_zh_male_lengkugege_tob` | 男 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lengkugege_tob.wav) | 年轻男声略带气音，慢悠悠压尾，适合嘴硬的竞争对手。 |
+| 角色扮演 | 冷脸兄长 2.0 | `ICL_uranus_zh_male_lenglianxiongzhang_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lenglianxiongzhang_tob.wav) | 低哑男声，碎念连贯，语气无奈，适合边埋怨边帮忙的邻居。 |
+| 角色扮演 | 冷脸学霸 2.0 | `ICL_uranus_zh_male_lenglianxueba_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lenglianxueba_tob.wav) | 男声清晰温和，换气后强调判断，适合先安抚再分析的警探。 |
+| 角色扮演 | 冷漠男友 2.0 | `ICL_uranus_zh_male_lengmonanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lengmonanyou_tob.wav) | 声音低柔，常在解释前停一下，适合掩饰关心的内向男同事。 |
+| 角色扮演 | 冷漠兄长 2.0 | `ICL_uranus_zh_male_lengmoxiongzhang_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lengmoxiongzhang_tob.wav) | 温厚男声，叹气后把字咬轻，适合对冒失妹妹无可奈何的哥哥。 |
+| 角色扮演 | 凌云青年 2.0 | `ICL_uranus_zh_male_lingyunqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lingyunqingnian_tob.wav) | 男声偏沉带鼻腔共鸣，尾字松散拉长，适合漫不经心的老板。 |
+| 角色扮演 | 清冷矜贵 2.0 | `ICL_uranus_zh_male_qinglengjingui_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qinglengjingui_tob.wav) | 中低音柔和，分句对称，语气淡然，适合开解朋友的成熟学长。 |
+| 角色扮演 | 绿茶小哥 2.0 | `ICL_uranus_zh_male_lvchaxiaoge_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_lvchaxiaoge_tob.wav) | 声线清秀，欲言又止，尾音略翘，适合委婉试探的年轻门客。 |
+| 角色扮演 | 懵懂青年 2.0 | `ICL_uranus_zh_male_mengdongqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_mengdongqingnian_tob.wav) | 少年声发紧带喘，反复停顿再鼓起劲，适合初次表白的男生。 |
+| 角色扮演 | 闷油瓶小哥 2.0 | `ICL_uranus_zh_male_menyoupingxiaoge_tob` | 男 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_menyoupingxiaoge_tob.wav) | 低声连读流畅，关键处放慢提醒，适合临危出主意的探险队长。 |
+| 角色扮演 | 嚣张小哥 2.0 | `ICL_uranus_zh_male_xiaozhangxiaoge_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_xiaozhangxiaoge_tob.wav) | 男声略痞，儿化显眼，猛然拔高喝令，适合虚张声势的街头混混。 |
+| 角色扮演 | 粘人男友 2.0 | `ICL_uranus_zh_male_nianrennanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_nianrennanyou_tob.wav) | 亮嗓带鼻音，连珠炮似地追问又撒娇，适合黏人的年轻男友。 |
+| 有声阅读 | 内敛才俊 2.0 | `ICL_uranus_zh_male_neiliancaijun_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_neiliancaijun_tob.wav) | 低声贴耳，呼吸短促，语气由强硬转哄劝，适合偏执的恋人。 |
+| 通用场景 | 暖心体贴 2.0 | `ICL_uranus_zh_male_nuanxintitie_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_nuanxintitie_tob.wav) | 男声温润明晰，问句缓缓扬起，适合替人分忧的私人助理。 |
+| 角色扮演 | 翩翩公子 2.0 | `ICL_uranus_zh_male_pianpiangongzi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_pianpiangongzi_tob.wav) | 中音圆润舒缓，咏叹间透出几分傲气，适合独自品曲的文人。 |
+| 角色扮演 | 沉稳优雅 2.0 | `ICL_uranus_zh_male_chenwenyouya_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_chenwenyouya_tob.wav) | 低沉平和，逐句放慢落稳，适合带新人解决难题的前辈。 |
+| 角色扮演 | 青涩小生 2.0 | `ICL_uranus_zh_male_qingsexiaosheng_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qingsexiaosheng_tob.wav) | 少年音细软，句末带气微扬，适合小心讨人喜欢的弟弟。 |
+| 角色扮演 | 青涩青年 2.0 | `ICL_uranus_zh_male_qingseqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qingseqingnian_tob.wav) | 男声清亮略颤，急切解释后轻声收住，适合真挚告白的同学。 |
+| 角色扮演 | 清爽少年 2.0 | `ICL_uranus_zh_male_qingshuangshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qingshuangshaonian_tob.wav) | 男声鼻音略重，抱怨拖腔，得意时加快，适合贪玩的体育生。 |
+| 客服场景 | 清新波波 2.0 | `ICL_uranus_zh_male_qingxinbobo_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qingxinbobo_tob.wav) | 中性声线偏柔，数字逐字念清，适合跟进投诉的售后专员。 |
+| 角色扮演 | 亲切青年 2.0 | `ICL_uranus_zh_male_qinqieqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qinqieqingnian_tob.wav) | 轻低男声带气，短句间留出空隙，适合深夜听人倾诉的朋友。 |
+| 客服场景 | 亲切小卓 2.0 | `ICL_uranus_zh_male_qinqiexiaozhuo_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qinqiexiaozhuo_tob.wav) | 中音明亮有穿透力，语速快而咬字清，适合新品促销主播。 |
+| 角色扮演 | 清朗温润 2.0 | `ICL_uranus_zh_male_qinglangwenrun_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_qinglangwenrun_tob.wav) | 柔和男声，轻缓断句，尾字渐弱，适合陪人散步谈心的恋人。 |
+| 角色扮演 | 热血少年 2.0 | `ICL_uranus_zh_male_rexueshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_rexueshaonian_tob.wav) | 青年男声语调灵活，笑着加重夸赞，适合健谈的健身教练。 |
+| 角色扮演 | 儒雅才俊 2.0 | `ICL_uranus_zh_male_ruyacaijun_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_ruyacaijun_tob.wav) | 成熟男声洪亮端正，四字一拍，适合讲授诗词的私塾先生。 |
+| 角色扮演 | 儒雅君子 2.0 | `ICL_uranus_zh_male_ruyajunzi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_ruyajunzi_tob.wav) | 文雅男声，轻声慢述，换气明显，适合温和邀约的艺术策展人。 |
+| 角色扮演 | 儒雅总裁 2.0 | `ICL_uranus_zh_male_ruyazongcai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_ruyazongcai_tob.wav) | 低音略哑，长句流畅，措辞间带笑，适合从容洽谈的投资人。 |
+| 角色扮演 | 撒娇男生 2.0 | `ICL_uranus_zh_male_sajiaonansheng_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_sajiaonansheng_tob.wav) | 年轻男声软糯，拖着长音反复央求，适合爱撒娇的年下恋人。 |
+| 角色扮演 | 撒娇男友 2.0 | `ICL_uranus_zh_male_sajiaonanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_sajiaonanyou_tob.wav) | 男声带点沙感，急问后停下换气，适合焦急等回复的异地男友。 |
+| 角色扮演 | 撒娇粘人 2.0 | `ICL_uranus_zh_male_sajiaonianren_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_sajiaonianren_tob.wav) | 轻薄少年声，气息断续，尾音委屈下沉，适合怕被冷落的男孩。 |
+| 角色扮演 | 洒脱青年 2.0 | `ICL_uranus_zh_male_satuoqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_satuoqingnian_tob.wav) | 青年男声开朗清亮，重音不断往前推，适合劝人振作的队友。 |
+| 角色扮演 | 少年将军 2.0 | `ICL_uranus_zh_male_shaonianjiangjun_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_shaonianjiangjun_tob.wav) | 沉着男声，低起后逐句发力，适合阵前鼓舞士气的青年将领。 |
+| 角色扮演 | 深沉总裁 2.0 | `ICL_uranus_zh_male_shenchenzongcai_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_shenchenzongcai_tob.wav) | 低厚男声，叙述中留长停顿，结尾压低，适合商战悬疑旁白。 |
+| 通用场景 | 机灵小伙 2.0 | `ICL_uranus_zh_male_jilingxiaohuo_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_jilingxiaohuo_tob.wav) | 男声轻快带笑，话锋一转拖长音，适合讨价还价的机灵伙计。 |
+| 角色扮演 | 神秘法师 2.0 | `ICL_uranus_zh_male_shenmifashi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_shenmifashi_tob.wav) | 成熟男声粗粝浑厚，拉开字距郑重告诫，适合魔法学院导师。 |
+| 通用场景 | 率真小伙 2.0 | `ICL_uranus_zh_male_shuaizhenxiaohuo_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_shuaizhenxiaohuo_tob.wav) | 少年声亮而直，短促惊叹后节奏整齐，适合积极迎战的冒险家。 |
+| 客服场景 | 爽朗小阳 2.0 | `ICL_uranus_zh_male_shuanglangxiaoyang_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_shuanglangxiaoyang_tob.wav) | 男中音平稳偏快，问句清楚连贯，适合核实配送信息的客服。 |
+| 角色扮演 | 低沉缱绻 2.0 | `ICL_uranus_zh_male_dichenqianquan_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_dichenqianquan_tob.wav) | 温软男声气音细密，放轻尾字，适合近距离耳语的浪漫恋人。 |
+| 角色扮演 | 斯文青年 2.0 | `ICL_uranus_zh_male_siwenqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_siwenqingnian_tob.wav) | 清秀男声，长句舒展，列举有层次，适合美术馆青年讲解员。 |
+| 角色扮演 | 甜系男友 2.0 | `ICL_uranus_zh_male_tianxinanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_tianxinanyou_tob.wav) | 亮嗓男生，问话轻快，夸张重音带笑，适合活泼体贴的男友。 |
+| 角色扮演 | 贴心男友 2.0 | `ICL_uranus_zh_male_tiexinnanyou_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_tiexinnanyou_tob.wav) | 中低音温暖，短句接得紧凑，适合随口叮嘱家人的年轻丈夫。 |
+| 角色扮演 | 温柔男同桌 2.0 | `ICL_uranus_zh_male_wenrounantongzhuo_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_wenrounantongzhuo_tob.wav) | 男声清亮，疑问后语调迅速转轻松，适合宽容的邻家大哥哥。 |
+| 角色扮演 | 温柔男友 2.0 | `ICL_uranus_zh_male_wenrounanyou_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_wenrounanyou_tob.wav) | 低哑贴耳，慢声拖长称谓，呼吸可闻，适合轻声哄人的成熟恋人。 |
+| 角色扮演 | 温柔学长 2.0 | `ICL_uranus_zh_male_wenrouxuezhang_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_wenrouxuezhang_tob.wav) | 男声柔润，先慢声安抚再分步引导，适合耐心辅导功课的家教。 |
+| 角色扮演 | 温润学者 2.0 | `ICL_uranus_zh_male_wenrunxuezhe_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_wenrunxuezhe_tob.wav) | 男中音厚实，典故间停顿讲究，适合引经据典劝学的先生。 |
+| 角色扮演 | 温顺少年 2.0 | `ICL_uranus_zh_male_wenshunshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_wenshunshaonian_tob.wav) | 少年音偏软，断句犹豫尾音低落，适合害怕失去亲人的弟弟。 |
+| 角色扮演 | 寡言小哥 2.0 | `ICL_uranus_zh_male_guayanxiaoge_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_guayanxiaoge_tob.wav) | 低柔男声，几个短句落得很稳，适合危急时安抚同伴的护卫。 |
+| 角色扮演 | 小侯爷 2.0 | `ICL_uranus_zh_male_xiaohouye_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_xiaohouye_tob.wav) | 清朗男声，连串铺陈后扬声询问，适合好客健谈的年轻侯爷。 |
+| 角色扮演 | 奶气小生 2.0 | `ICL_uranus_zh_male_naiqixiaosheng_tob` | 男 | 中文 |  | 豆包同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_naiqixiaosheng_tob.wav) | 少年声略哑带喘，求助时拖音，适合被逗得有些窘迫的新手。 |
+| 角色扮演 | 潇洒随性 2.0 | `ICL_uranus_zh_male_xiaosasuixing_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_xiaosasuixing_tob.wav) | 男声清爽，儿化自然，节奏洒脱，适合陪人出走的侠客。 |
+| 角色扮演 | 温柔内敛 2.0 | `ICL_uranus_zh_male_wenrouneilian_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_wenrouneilian_tob.wav) | 低声细语，连读轻而流畅，适合默默体察心事的知己。 |
+| 角色扮演 | 学霸男同桌 2.0 | `ICL_uranus_zh_male_xuebanantongzhuo_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_xuebanantongzhuo_tob.wav) | 亮嗓男声，一步一顿，末尾上扬，适合演示解题的同桌。 |
+| 角色扮演 | 学霸同桌 2.0 | `ICL_uranus_zh_male_xuebatongzhuo_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_xuebatongzhuo_tob.wav) | 青年男声清晰有力，讲解紧凑带鼓励，适合带学弟复习的学长。 |
+| 客服场景 | 阳光洋洋 2.0 | `ICL_uranus_zh_male_yangguangyangyang_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_yangguangyangyang_tob.wav) | 中音偏柔，报时间稍慢，询问连贯，适合跨境物流客服。 |
+| 有声阅读 | 温暖少年 2.0 | `ICL_uranus_zh_male_wennuanshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_wennuanshaonian_tob.wav) | 声线轻柔干净，问句留白长，适合哄孩子入睡的故事哥哥。 |
+| 角色扮演 | 意气少年 2.0 | `ICL_uranus_zh_male_yiqishaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_yiqishaonian_tob.wav) | 年轻男声气息急，重音饱满，适合满怀憧憬许诺未来的男友。 |
+| 角色扮演 | 油腻大叔 2.0 | `ICL_uranus_zh_male_younidashu_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_younidashu_tob.wav) | 粗厚男声，边喘边笑，语调夸张，适合吹嘘往事的豪爽大叔。 |
+| 角色扮演 | 幽默大爷 2.0 | `ICL_uranus_zh_male_youmodaye_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_youmodaye_tob.wav) | 沧桑带沙，拖腔里透着笑意，适合爱讲人生道理的乐天大爷。 |
+| 角色扮演 | 幽默叔叔 2.0 | `ICL_uranus_zh_male_youmoshushu_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_youmoshushu_tob.wav) | 中高男声响亮，节奏蹦跳，收尾扬得高，适合逗孩子的趣味主持人。 |
+| 角色扮演 | 优柔帮主 2.0 | `ICL_uranus_zh_male_youroubangzhu_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_youroubangzhu_tob.wav) | 沉稳男声，语速稍缓，句末犹疑，适合权衡利弊的帮派首领。 |
+| 角色扮演 | 优柔公子 2.0 | `ICL_uranus_zh_male_yourougongzi_tob` | 男 | 中文 |  | 豆包同款,猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_yourougongzi_tob.wav) | 男声低柔偏暗，短句间略停，适合担心出错的谨慎谋臣。 |
+| 角色扮演 | 元气少年 2.0 | `ICL_uranus_zh_male_yuanqishaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_yuanqishaonian_tob.wav) | 明亮青年音，开头扬声招呼，列举轻快，适合组织郊游的朋友。 |
+| 角色扮演 | 仗剑君子 2.0 | `ICL_uranus_zh_male_zhangjianjunzi_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zhangjianjunzi_tob.wav) | 男声高亢略粗，换气后重读有力，适合仗义护民的江湖剑客。 |
+| 角色扮演 | 仗剑侠客 2.0 | `ICL_uranus_zh_male_zhangjianxiake_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zhangjianxiake_tob.wav) | 亮嗓带锋芒，怒斥后转为轻蔑反问，适合狂傲的游侠。 |
+| 角色扮演 | 正直青年 2.0 | `ICL_uranus_zh_male_zhengzhiqingnian_tob` | 男 | 中文 |  | 猫箱同款 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zhengzhiqingnian_tob.wav) | 男声端正结实，层层强调立场，适合坚持公道的年轻官员。 |
+| 角色扮演 | 直率青年 2.0 | `ICL_uranus_zh_male_zhishuaiqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zhishuaiqingnian_tob.wav) | 男声略紧，换气急，举例时加快，适合替朋友打抱不平的发小。 |
+| 角色扮演 | 中二青年 2.0 | `ICL_uranus_zh_male_zhongerqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zhongerqingnian_tob.wav) | 男声尖亮，重音突然拔高，适合激动揭露秘密的科幻反派。 |
+| 角色扮演 | 自负青年 2.0 | `ICL_uranus_zh_male_zifuqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zifuqingnian_tob.wav) | 青年音明亮略扬，炫耀后加重威胁，适合仗势欺人的富家少爷。 |
+| 角色扮演 | 自信青年 2.0 | `ICL_uranus_zh_male_zixinqingnian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_uranus_zh_male_zixinqingnian_tob.wav) | 中音饱满，长句一气推进，适合动员合伙人的创业者。 |
+| 角色扮演 | 天才同桌 2.0 | `ICL_uranus_zh_male_tiancaitongzhuo_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_zh_male_tiancaitongzhuo_tob.mp3) | 男声低而清晰，先反问再放缓讲解，适合嘴硬心软的学霸。 |
+| 客服场景 | 清新沐沐 2.0 | `ICL_uranus_zh_male_qingxinmumu_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_zh_male_qingxinmumu_cs_tob.mp3) | 中音柔和，拉长重点词再利落收尾，适合回应建议的产品客服。 |
+| 客服场景 | 温婉珊珊 2.0 | `ICL_uranus_zh_female_wenwanshanshan_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_zh_female_wenwanshanshan_cs_tob.mp3) | 女声温婉，数字清楚，问句带轻柔笑意，适合会员权益顾问。 |
+| 客服场景 | 热情艾娜 2.0 | `ICL_uranus_zh_female_reqingaina_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_zh_female_reqingaina_cs_tob.mp3) | 女声清亮甜脆，连读紧凑，尾音上翘，适合订单进度提醒。 |
+| 角色扮演 | 爽朗少年 2.0 | `ICL_uranus_zh_male_shuanglangshaonian_tob` | 男 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_zh_male_shuanglangshaonian_tob.mp3) | 男声爽朗，问句间笑出声，适合约老友打球的运动搭子。 |
+| 客服场景 | 轻盈朵朵 2.0 | `ICL_uranus_zh_female_qingyingduoduo_tob` | 女 | 中文 |  |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ICL_zh_female_qingyingduoduo_cs_tob.mp3) | 甜亮女声，招呼俏皮，儿化带笑，适合能陪聊的贴心店员。 |
 
 ## 外语音色
 
-| 场景 | 名称 | 音色 ID | 性别 | 语种 / 方言 | 推荐推理模式 | 能力 | 备注 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 通用场景,客服场景,外语音色,印尼语 | Cesna | `id_female_cesna_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,客服场景,外语音色,印尼语 | Ikbal | `id_male_ikbal_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,客服场景,外语音色,越南语 | Hannah | `vi_female_f01507b_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,西班牙语 | Mariano | `es_male_mariano_uranus_bigtts` | 男 | 西班牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,西班牙语 | Romina | `es_female_romina_uranus_bigtts` | 女 | 西班牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,马来语 | Hazeem | `ms_male_hazeem_uranus_bigtts` | 男 | 马来语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,马来语 | Qis | `ms_female_qis_uranus_bigtts` | 女 | 马来语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,泰语 | Angpao | `th_male_angpao_uranus_bigtts` | 男 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,泰语 | Elle | `th_female_elle_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,外语音色,泰语 | Cake | `th_female_cake_uranus_bigtts` | 女 | 泰语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,泰语 | Paran | `th_male_paran_uranus_bigtts` | 男 | 泰语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,印尼语 | Prisma | `id_female_prisma_uranus_bigtts` | 女 | 印尼语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,美式英语 | Ryan | `en_male_ryan_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,日语 | Yusuke | `ja_male_yusuke_uranus_bigtts` | 男 | 日语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,菲律宾语 | Jonathan-Palad | `tl_male_jonathan-palad_uranus_bigtts` | 男 | 菲律宾语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,墨西哥西语 | Migu | `mx_male_migu_uranus_bigtts` | 男 | 墨西哥西语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,意大利语 | Luca | `it_male_luca_uranus_bigtts` | 男 | 意大利语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,意大利语 | Enzo2 | `it_male_enzo2_uranus_bigtts` | 男 | 意大利语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,巴西葡萄牙语 | Eduardo-S | `pt_male_eduardo-s_uranus_bigtts` | 男 | 巴西葡萄牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,西班牙语 | Angel | `es_male_angel_uranus_bigtts` | 男 | 西班牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,外语音色,西班牙语 | Francisc | `es_male_francisc_uranus_bigtts` | 男 | 西班牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景, 视频配音,外语音色,阿拉伯语 | Dina | `ar_female_dina_uranus_bigtts` | 女 | 阿拉伯语（埃及口音） | QA | 情感变化、指令遵循 |  |
-| 趣味口音,外语音色,阿拉伯语 | Fatma | `ar_female_fatma_uranus_bigtts` | 女 | 阿拉伯语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读,外语音色,阿拉伯语 | Youssef | `ar_male_youssef_uranus_bigtts` | 男 | 阿拉伯语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 客服场景,外语音色,德语 | Stella | `de_female_bv081_uranus_bigtts` | 女 | 德语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,外语音色,德语 | Sven | `de_male_sven_uranus_bigtts` | 男 | 德语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景,有声阅读,美式英语,外语音色 | Rowan | `en_male_adam-imitation_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,美式英语,外语音色 | Alberto | `en_male_alberto_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Alex | `en_male_alex_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,美式英语,外语音色 | Allison | `en_female_allison_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,英式英语,外语音色 | Charlotte | `en_female_authoritative-british_uranus_bigtts` | 女 | 英式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读,美式英语,外语音色 | Margaret | `en_female_authoritative-informative_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音,美式英语,外语音色 | Jones | `en_male_bill-jones_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Bill | `en_male_bill_jones_corey_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景, 视频配音,美式英语,外语音色 | Brad_Pitt | `en_male_brad_pitt_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Brittney | `en_female_brittney_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读, 客服场景,美式英语,外语音色 | Zoe | `en_female_brittney_pimintel_uranus_bigtts` | 女 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景, 视频配音,美式英语,外语音色 | Adrian | `en_male_bruce_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音,美式英语,外语音色 | Leo | `en_male_chandler_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,美式英语,外语音色 | Bob | `en_male_cowboy-bob_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音, 角色扮演,美式英语,外语音色 | John | `en_male_cowboy_john_b_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景,有声阅读,美式英语,外语音色 | David | `en_male_david_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音, 角色扮演,美式英语,外语音色 | Orion | `en_male_deep-voice_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,美式英语,外语音色 | Julian | `en_male_diyuwenrounan_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,美式英语,外语音色 | Harrison | `en_male_evil-guy-oxley_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音,美式英语,外语音色 | Jasper | `en_male_excited-male-voice_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读, 视频配音,英式英语,外语音色 | Alfred | `en_male_father-christmas_uranus_bigtts` | 男 | 英式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,美式英语,外语音色 | Holly | `en_female_female_tutor_ms-jenny_uranus_bigtts` | 女 | 美式英语 | Context | 情感变化、上下文遵循 |  |
-| 通用场景, 教学场景,美式英语,外语音色 | Felix | `en_male_fernando-martinez_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读, 角色扮演,美式英语,外语音色 | Godfather | `en_male_godfather_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 角色扮演,美式英语,外语音色 | Gollum | `en_male_gollum_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Beau | `en_male_hades_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,美式英语,外语音色 | Hayley | `en_female_hayley_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景, 视频配音,美式英语,外语音色 | Jamie | `en_male_jamie_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,美式英语,外语音色 | Jane | `en_female_jane_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,美式英语,外语音色 | Jenny | `en_female_jenny_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音, 角色扮演,美式英语,外语音色 | Blaze | `en_male_jidongchuanjiaoshi_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Jimmy | `en_male_jimmy_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读, 视频配音,美式英语,外语音色 | Joanne | `en_female_joanne_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音, 视频配音,美式英语,外语音色 | Joker | `en_male_joker_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,美式英语,外语音色 | Josh | `en_male_josh_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,美式英语,外语音色 | Josiah | `en_male_josh_coery_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 教学场景, 视频配音,美式英语,外语音色 | Kevin | `en_male_kevin_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,英式英语,外语音色 | Knightley | `en_male_knightley_uranus_bigtts` | 男 | 英式英语 | QA | 情感变化、指令遵循 |  |
-| 角色扮演,美式英语,外语音色 | Lynn | `en_female_lana_del_rey_kelley_d_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 客服场景,美式英语,外语音色 | Ivy | `en_female_lana_del_rey_parky_s_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读,美式英语,外语音色 | Marcus | `en_male_marcus_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 客服场景,美式英语,外语音色 | Mel | `en_female_mel_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,美式英语,外语音色 | Hank | `en_male_michael_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音, 角色扮演,美式英语,外语音色 | Chip | `en_male_michael-mouse_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,美式英语,外语音色 | Michael_Kevin | `en_male_michael_kevin_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 趣味口音, 视频配音,美式英语,外语音色 | Rory | `en_male_motivational-coach_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景,美式英语,外语音色 | Myra | `en_female_myra_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 客服场景,美式英语,外语音色 | Sunny | `en_female_myra_cmb_uranus_bigtts` | 女 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景, 视频配音,美式英语,外语音色 | Blair | `en_female_nadia_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Natasha | `en_female_natasha_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 有声阅读,视频配音,美式英语,外语音色 | Elaine | `en_female_pleasant-female_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音,美式英语,外语音色 | Rachel | `en_female_rachel_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,美式英语,外语音色 | Ronald | `en_male_ronald_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,英式英语,外语音色 | Russell | `en_male_russell_uranus_bigtts` | 男 | 英式英语 | QA | 情感变化、指令遵循 |  |
-| 客服场景,美式英语,外语音色 | Scarlet | `en_female_scarlet_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音,美式英语,外语音色 | Sharron | `en_female_sharron_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Simba | `en_male_simba_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,美式英语,外语音色 | Skye | `en_female_skye_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读,美式英语,外语音色 | Tom | `en_male_tom_hiddleston_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Valentino | `en_male_valentino_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,美式英语,外语音色 | Clark | `en_male_valentino_corey_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 客服场景,美式英语,外语音色 | Megan | `en_female_wenrouzhishijieshuonv_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 角色扮演,美式英语,外语音色 | Kayla | `en_female_xinwenjieshuonv_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,美式英语,外语音色 | Dylan | `en_male_yangguangjieshuonan_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 客服场景,美式英语,外语音色 | Zendaya | `en_female_zendaya_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,西班牙语 | Gracie | `es_female_bv084_uranus_bigtts` | 女 | 西班牙语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,西班牙语 | Dani | `es_male_dani_uranus_bigtts` | 男 | 西班牙语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,外语音色,西班牙语 | Guillem | `es_male_guillem_uranus_bigtts` | 男 | 西班牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,西班牙语 | Marisol | `es_female_ht_mx_f6_uranus_bigtts` | 女 | 西班牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,法语 | Simone | `fr_female_fr_bv078_uranus_bigtts` | 女 | 法语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 客服场景,外语音色,法语 | Camille | `fr_female_fr_f47_uranus_bigtts` | 女 | 法语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,法语 | Maurice | `fr_male_fr_m29_uranus_bigtts` | 男 | 法语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,法语 | Usseau | `fr_male_usseau_uranus_bigtts` | 男 | 法语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景, 视频配音,外语音色,印尼语 | Rocco | `id_male_bv160_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,印尼语 | Jude | `id_male_bv160dialogue_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,印尼语 | Hugo | `id_male_bv160narration_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,印尼语 | Clara | `id_female_bv161_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,印尼语 | Sylvia | `id_female_bv161dialogue_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,印尼语 | Celeste | `id_female_bv161narration_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,印尼语 | Crew | `id_female_bv164_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,外语音色,印尼语 | Elian | `id_male_bv164dialogue_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,印尼语 | Ronan | `id_male_bv164narration_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,外语音色,印尼语 | Chloe | `id_female_f20_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,印尼语 | Han | `id_male_han_uranus_bigtts` | 男 | 印尼语 | Context | 情感变化、指令遵循、上下文遵循 |  |
-| 通用场景, 教学场景,外语音色,印尼语 | Kyle | `id_male_m08_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,印尼语 | Phulia | `id_female_phulia_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,外语音色,日语 | Bonnie | `ja_female_bv024_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  |
-| 视频配音, 角色扮演,外语音色,日语 | Poppy | `ja_female_bv520_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音, 角色扮演,外语音色,日语 | Aoi | `ja_female_bv521_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景, 客服场景,外语音色,日语 | Hana | `ja_female_bv522_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音, 角色扮演,外语音色,日语 | Lily | `ja_female_bv523_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,日语 | Ken | `ja_male_bv524_uranus_bigtts` | 男 | 日语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,日语 | Minimi | `ja_female_minimi_uranus_bigtts` | 女 | 日语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 视频配音, 角色扮演,外语音色,日语 | Shirou | `ja_female_shirou_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,韩语 | Jay | `ko_male_bv545_uranus_bigtts` | 男 | 韩语 | QA | 情感变化、指令遵循 |  |
-| 视频配音, 角色扮演,外语音色,韩语 | Momo | `ko_female_bv546_uranus_bigtts` | 女 | 韩语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,韩语 | Minho | `ko_male_m03_uranus_bigtts` | 男 | 韩语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读, 教学场景, 视频配音,外语音色,韩语 | Shane | `ko_male_shane_uranus_bigtts` | 男 | 韩语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 通用场景, 教学场景,外语音色,马来语 | Ham | `ms_male_ham_uranus_bigtts` | 男 | 马来语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,马来语 | Naim | `ms_male_naim_uranus_bigtts` | 男 | 马来语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,外语音色,墨西哥西语 | Irene | `mx_female_bv065_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,墨西哥西语 | Diego | `mx_male_bv165dialogue_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,墨西哥西语 | Marcos | `mx_male_bv165narrator_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,墨西哥西语 | Lucy | `mx_female_bv166dialogue_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,墨西哥西语 | Rosa | `mx_female_bv166emotion_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读, 视频配音, 客服场景,外语音色,墨西哥西语 | Freya | `mx_female_bv166narrator_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读,外语音色,墨西哥西语 | Felipe | `mx_male_felipe_uranus_bigtts` | 男 | 墨西哥西语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 教学场景, 视频配音,外语音色,墨西哥西语 | Derek | `mx_male_ht_mx_m012_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,墨西哥西语 | Leslie | `mx_female_leslie_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,墨西哥西语 | Marcelo | `mx_male_marcelo_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,巴西葡萄牙语 | Sam | `pt_male_bv172_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,外语音色,巴西葡萄牙语 | Walter | `pt_male_bv172dialogue_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,外语音色,巴西葡萄牙语 | Vincent | `pt_male_bv172emotion_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读, 角色扮演,外语音色,巴西葡萄牙语 | Miles | `pt_male_bv172narrator_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Diana | `pt_female_bv173_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 视频配音, 客服场景,外语音色,巴西葡萄牙语 | Elena | `pt_female_bv173dialogue_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Lola | `pt_female_bv173emotion_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 视频配音, 客服场景,外语音色,巴西葡萄牙语 | Emma | `pt_female_bv173narrator_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,巴西葡萄牙语 | Sofia | `pt_female_bv530_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Arthur | `pt_male_bv531_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,外语音色,巴西葡萄牙语 | Mari | `pt_female_mari_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Toby | `pt_male_martins_uranus_bigtts` | 男 | 巴西葡萄牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
-| 教学场景, 视频配音,外语音色,巴西葡萄牙语 | Rael | `pt_male_rael_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,俄语 | Amelia | `ru_female_af07_uranus_bigtts` | 女 | 俄语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,俄语 | Irinae | `ru_female_irinae_uranus_bigtts` | 女 | 俄语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,俄语 | Pavel | `ru_male_pavel_uranus_bigtts` | 男 | 俄语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,外语音色,俄语 | Ksenia | `ru_female_sophie_uranus_bigtts` | 女 | 俄语 | QA | 情感变化、指令遵循 |  |
-| 趣味口音,外语音色,俄语 | Silas | `ru_male_vlad_uranus_bigtts` | 男 | 俄语 | QA | 情感变化、指令遵循 |  |
-| 教学场景, 视频配音,外语音色,泰语 | Valeria | `th_female_bv568_angry_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,泰语 | Iris | `th_female_bv568_fear_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,泰语 | Zara | `th_female_bv568_happy_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,泰语 | Valentina | `th_female_bv568_hate_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,泰语 | Mildred | `th_female_bv568_neutral_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 视频配音, 客服场景,外语音色,泰语 | Lydia | `th_female_bv568_sad_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读,视频配音,外语音色,泰语 | Phoebe | `th_female_bv568_suprise_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,菲律宾语 | Annika | `tl_female_annika_uranus_bigtts` | 女 | 菲律宾语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,菲律宾语 | Ed | `tl_male_ed_uranus_bigtts` | 男 | 菲律宾语 | QA | 情感变化、指令遵循 |  |
-| 有声阅读, 视频配音, 客服场景,外语音色,菲律宾语 | Hervie | `tl_female_hervie_uranus_bigtts` | 女 | 菲律宾语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,越南语 | Hong | `vi_female_hong_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,越南语 | Ling | `vi_female_ling_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 视频配音,外语音色,越南语 | Linh | `vi_female_linh_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 视频配音, 客服场景,外语音色,越南语 | Partner | `vi_female_partner_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 通用场景,有声阅读, 角色扮演,外语音色,越南语 | Ruan | `vi_female_ruan_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 视频配音,外语音色,越南语 | Wu | `vi_female_wu_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 客服场景,外语音色,越南语 | Wumg | `vi_male_wumg_uranus_bigtts` | 男 | 越南语 | QA | 情感变化、指令遵循 |  |
-| 通用场景, 教学场景,外语音色,意大利语 | Enzo | `it_male_enzo_uranus_bigtts` | 男 | 意大利语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 |
+| 场景 | 名称 | 音色 ID | 性别 | 语种 / 方言 | 推荐推理模式 | 能力 | 使用限制 | 试听 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 通用场景,客服场景,外语音色,印尼语 | Cesna | `id_female_cesna_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_cesna_uranus_bigtts.mp3) | 印尼语女声清润，连读轻快，句尾干净，适合应用迎宾助手。 |
+| 通用场景,客服场景,外语音色,印尼语 | Ikbal | `id_male_ikbal_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_ikbal_uranus_bigtts.mp3) | 印尼语男声年轻明快，末句短促有力，适合操作示范主播。 |
+| 通用场景,客服场景,外语音色,越南语 | Hannah | `vi_female_f01507b_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_female_f01507b_uranus_bigtts.mp3) | 越南语女声清脆，节奏快且起伏鲜明，适合新品体验向导。 |
+| 通用场景,外语音色,西班牙语 | Mariano | `es_male_mariano_uranus_bigtts` | 男 | 西班牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_male_mariano_uranus_bigtts.mp3) | 西语男声低厚，长句连贯利落，适合专业设备演示旁白。 |
+| 通用场景,外语音色,西班牙语 | Romina | `es_female_romina_uranus_bigtts` | 女 | 西班牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_female_romina_uranus_bigtts.mp3) | 西语女声圆润明朗，换气后从容展开，适合展馆导览员。 |
+| 通用场景,外语音色,马来语 | Hazeem | `ms_male_hazeem_uranus_bigtts` | 男 | 马来语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ms_male_hazeem_uranus_bigtts.mp3) | 马来语男声压得很轻，气声贴耳，适合秘密传话的神秘向导。 |
+| 通用场景,外语音色,马来语 | Qis | `ms_female_qis_uranus_bigtts` | 女 | 马来语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ms_female_qis_uranus_bigtts.mp3) | 马来语女声饱满，节奏舒展，重点词上扬，适合培训讲师。 |
+| 通用场景,外语音色,泰语 | Angpao | `th_male_angpao_uranus_bigtts` | 男 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_male_angpao_uranus_bigtts.mp3) | 泰语男声温和略低，连读平顺，适合耐心引导操作的客服。 |
+| 通用场景,外语音色,泰语 | Elle | `th_female_elle_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_elle_uranus_bigtts.mp3) | 泰语女声清亮带笑，分句有弹性，适合热情的体验店导购。 |
+| 有声阅读,外语音色,泰语 | Cake | `th_female_cake_uranus_bigtts` | 女 | 泰语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_cake_uranus_bigtts.mp3) | 泰语女声轻细柔软，句间留白较长，适合安静的陪读助手。 |
+| 有声阅读,外语音色,泰语 | Paran | `th_male_paran_uranus_bigtts` | 男 | 泰语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_male_paran_uranus_bigtts.mp3) | 泰语男声浑圆稳重，关键词放慢念清，适合正式课程讲师。 |
+| 有声阅读,外语音色,印尼语 | Prisma | `id_female_prisma_uranus_bigtts` | 女 | 印尼语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_prisma_uranus_bigtts.mp3) | 印尼语女声轻柔，换气自然，尾音渐弱，适合生活类播客主持。 |
+| 有声阅读,外语音色,美式英语 | Ryan | `en_male_ryan_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_ryan_uranus_bigtts.mp3) | 英语男声沉稳清晰，重读分明，适合产品演示和培训旁白。 |
+| 有声阅读,外语音色,日语 | Yusuke | `ja_male_yusuke_uranus_bigtts` | 男 | 日语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_male_yusuke_uranus_bigtts.mp3) | 日语男声清朗端正，礼貌收句，适合公共场馆的迎宾播报。 |
+| 有声阅读,外语音色,菲律宾语 | Jonathan-Palad | `tl_male_jonathan-palad_uranus_bigtts` | 男 | 菲律宾语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/tl_male_jonathan-palad_uranus_bigtts.mp3) | 菲律宾语男声偏亮，音节密集又清楚，适合操作教学视频主持。 |
+| 有声阅读,外语音色,墨西哥西语 | Migu | `mx_male_migu_uranus_bigtts` | 男 | 墨西哥西语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_male_migu_uranus_bigtts.mp3) | 西语男声低沉顺滑，语速均匀，适合稳重的企业介绍旁白。 |
+| 有声阅读,外语音色,意大利语 | Luca | `it_male_luca_uranus_bigtts` | 男 | 意大利语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/it_male_luca_uranus_bigtts.mp3) | 意语男声略沙有力度，抑扬鲜明，适合新品发布会主持。 |
+| 有声阅读,外语音色,意大利语 | Enzo2 | `it_male_enzo2_uranus_bigtts` | 男 | 意大利语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/it_male_enzo2_uranus_bigtts.mp3) | 意语男声醇厚舒缓，元音饱满，适合文化纪录片解说。 |
+| 有声阅读,外语音色,巴西葡萄牙语 | Eduardo-S | `pt_male_eduardo-s_uranus_bigtts` | 男 | 巴西葡萄牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_eduardo-s_uranus_bigtts.mp3) | 葡语男声清亮温和，重音起伏自然，适合线上课程助教。 |
+| 有声阅读,外语音色,西班牙语 | Angel | `es_male_angel_uranus_bigtts` | 男 | 西班牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_male_angel_uranus_bigtts.mp3) | 西语男声稍粗，语速快，收音干脆，适合短版广告播音员。 |
+| 有声阅读,外语音色,西班牙语 | Francisc | `es_male_francisc_uranus_bigtts` | 男 | 西班牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_male_francisc_uranus_bigtts.mp3) | 西语男声低厚略沙，重读舒展，适合沉着的长篇故事讲述者。 |
+| 通用场景, 视频配音,外语音色,阿拉伯语 | Dina | `ar_female_dina_uranus_bigtts` | 女 | 阿拉伯语（埃及口音） | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ar_female_dina_uranus_bigtts.wav) | 阿拉伯语女声清亮，语流紧凑，咬字有力，适合资讯播报员。 |
+| 趣味口音,外语音色,阿拉伯语 | Fatma | `ar_female_fatma_uranus_bigtts` | 女 | 阿拉伯语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ar_female_fatma_uranus_bigtts.wav) | 阿拉伯语女声全程轻声耳语，呼吸明显，适合助眠节目引导者。 |
+| 通用场景,有声阅读,外语音色,阿拉伯语 | Youssef | `ar_male_youssef_uranus_bigtts` | 男 | 阿拉伯语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ar_male_youssef_uranus_bigtts.wav) | 阿拉伯语男声偏低，短暂停顿后逐词强调，适合正式导览员。 |
+| 教学场景, 客服场景,外语音色,德语 | Stella | `de_female_bv081_uranus_bigtts` | 女 | 德语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/de_female_bv081_uranus_bigtts.wav) | 德语女声沉静清晰，问候后留白充分，适合语音课程示范。 |
+| 通用场景, 教学场景,外语音色,德语 | Sven | `de_male_sven_uranus_bigtts` | 男 | 德语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/de_male_sven_uranus_bigtts.wav) | 德语男声明朗，开头热情，后半连读利索，适合活动主持人。 |
+| 通用场景,有声阅读,美式英语,外语音色 | Rowan | `en_male_adam-imitation_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_adam-imitation_uranus_bigtts.wav) | 英语男声饱满带笑，轻重分明，适合面向新用户的产品向导。 |
+| 通用场景, 教学场景,美式英语,外语音色 | Alberto | `en_male_alberto_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_alberto_uranus_bigtts.wav) | 英语男声略沙，语速快且平稳，适合科技资讯短片解说。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Alex | `en_male_alex_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_alex_uranus_bigtts.wav) | 英语男声高亮有劲，重音拉长上扬，适合热场的节目主持人。 |
+| 视频配音,美式英语,外语音色 | Allison | `en_female_allison_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_allison_uranus_bigtts.wav) | 英语女声甜亮清脆，语速轻快，适合活泼的迎新活动主持。 |
+| 教学场景, 视频配音,英式英语,外语音色 | Charlotte | `en_female_authoritative-british_uranus_bigtts` | 女 | 英式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_authoritative-british_uranus_bigtts.wav) | 英语女声细柔，平缓连读后轻轻落调，适合日常语音助手。 |
+| 通用场景,有声阅读,美式英语,外语音色 | Margaret | `en_female_authoritative-informative_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_authoritative-informative_uranus_bigtts.wav) | 英语女声偏低，语气干练，句间停顿短，适合商务简报播音员。 |
+| 趣味口音,美式英语,外语音色 | Jones | `en_male_bill-jones_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_bill-jones_uranus_bigtts.wav) | 英语男声粗亮，元音拖长带乡音，适合热情招呼客人的农场主。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Bill | `en_male_bill_jones_corey_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_bill_jones_corey_uranus_bigtts.wav) | 英语男低音结实，逐词加重，适合气势充足的赛事开场播报。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Brad_Pitt | `en_male_brad_pitt_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_brad_pitt_p1_uranus_bigtts.wav) | 英语男声年轻松弛，开头微扬后放轻，适合随性聊天的朋友。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Brittney | `en_female_brittney_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_brittney_uranus_bigtts.wav) | 英语女声清甜，吐字舒展，音调有弹性，适合少儿口语老师。 |
+| 有声阅读, 客服场景,美式英语,外语音色 | Zoe | `en_female_brittney_pimintel_uranus_bigtts` | 女 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_brittney_pimintel_uranus_bigtts.wav) | 英语女声明净，长句轻快顺畅，适合介绍生活用品的博主。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Adrian | `en_male_bruce_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_bruce_uranus_bigtts.wav) | 英语男声清晰挺拔，句间停顿鲜明，适合演示功能的培训师。 |
+| 趣味口音,美式英语,外语音色 | Leo | `en_male_chandler_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_chandler_p1_uranus_bigtts.wav) | 英语声线偏高带沙，起调兴奋，适合话多又机灵的动画少年。 |
+| 通用场景, 教学场景,美式英语,外语音色 | Bob | `en_male_cowboy-bob_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_cowboy-bob_uranus_bigtts.wav) | 英语男声圆厚偏低，轻重转换顺滑，适合沉稳的电台主播。 |
+| 趣味口音, 角色扮演,美式英语,外语音色 | John | `en_male_cowboy_john_b_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_cowboy_john_b_uranus_bigtts.wav) | 英语男声粗哑，呼吸重，夸张拖音，适合爱吆喝的喜剧大叔。 |
+| 通用场景,有声阅读,美式英语,外语音色 | David | `en_male_david_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_david_uranus_bigtts.wav) | 英语低音深沉，缓慢起句后压低收尾，适合悬疑片预告旁白。 |
+| 趣味口音, 角色扮演,美式英语,外语音色 | Orion | `en_male_deep-voice_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_deep-voice_uranus_bigtts.wav) | 英语极低沉，喉音粗粝，逐字缓慢逼近，适合奇幻故事中的巨兽。 |
+| 有声阅读,美式英语,外语音色 | Julian | `en_male_diyuwenrounan_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_diyuwenrounan_uranus_bigtts.wav) | 英语男声低柔带气，平静连读，适合近距离谈心的深夜主持。 |
+| 视频配音,美式英语,外语音色 | Harrison | `en_male_evil-guy-oxley_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_evil-guy-oxley_uranus_bigtts.wav) | 英语男声温厚，换气后慢慢铺开，适合引人入境的旅行旁白。 |
+| 趣味口音,美式英语,外语音色 | Jasper | `en_male_excited-male-voice_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_excited-male-voice_uranus_bigtts.wav) | 英语男声高亮，音调持续上扬，适合兴奋喊话的青年活动领队。 |
+| 通用场景,有声阅读, 视频配音,英式英语,外语音色 | Alfred | `en_male_father-christmas_uranus_bigtts` | 男 | 英式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_father-christmas_uranus_bigtts.wav) | 英语男声低醇略显苍老，拖音柔和，适合讲童话的老绅士。 |
+| 教学场景, 视频配音,美式英语,外语音色 | Holly | `en_female_female_tutor_ms-jenny_uranus_bigtts` | 女 | 美式英语 | Context | 情感变化、上下文遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_female_tutor_ms-jenny_uranus_bigtts.wav) | 英语女声柔中带亮，开头轻扬，后段连贯，适合访谈节目主持。 |
+| 通用场景, 教学场景,美式英语,外语音色 | Felix | `en_male_fernando-martinez_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_fernando-martinez_uranus_bigtts.wav) | 英语男声低而圆润，元音拉开，适合从容介绍展品的讲解员。 |
+| 有声阅读, 角色扮演,美式英语,外语音色 | Godfather | `en_male_godfather_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_godfather_uranus_bigtts.wav) | 英语男声低缓略哑，句间停得久，适合疲惫的中年独白。 |
+| 角色扮演,美式英语,外语音色 | Gollum | `en_male_gollum_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_gollum_uranus_bigtts.wav) | 英语声线尖沙，咬字缓慢，气息嘶嘶作响，适合奇幻故事里的阴森精怪。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Beau | `en_male_hades_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_hades_uranus_bigtts.wav) | 英语男声沉着利落，长句节奏紧密，适合简短新闻播报。 |
+| 教学场景, 视频配音,美式英语,外语音色 | Hayley | `en_female_hayley_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_hayley_uranus_bigtts.wav) | 英语女声清晰偏亮，重读词突出，适合讲解步骤的课程老师。 |
+| 通用场景, 教学场景, 视频配音,美式英语,外语音色 | Jamie | `en_male_jamie_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_jamie_uranus_bigtts.wav) | 英语男声年轻透亮，笑意明显，连读轻松，适合校园广播主持。 |
+| 视频配音,美式英语,外语音色 | Jane | `en_female_jane_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_jane_uranus_bigtts.wav) | 英语女声轻柔舒展，尾音淡出，适合引导放松的冥想老师。 |
+| 通用场景, 客服场景,美式英语,外语音色 | Jenny | `en_female_jenny_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_jenny_uranus_bigtts.wav) | 英语女声偏低有力，起句果断，适合条理清晰的项目主管。 |
+| 趣味口音, 角色扮演,美式英语,外语音色 | Blaze | `en_male_jidongchuanjiaoshi_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_jidongchuanjiaoshi_uranus_bigtts.wav) | 英语男声稍沙，短促有劲，适合大声召集伙伴的冒险队长。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Jimmy | `en_male_jimmy_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_jimmy_uranus_bigtts.wav) | 英语男声清爽，语速快，收句干净，适合软件技巧短视频解说。 |
+| 通用场景,有声阅读, 视频配音,美式英语,外语音色 | Joanne | `en_female_joanne_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_joanne_uranus_bigtts.wav) | 英语女声柔亮，重音起伏优雅，适合介绍艺术展览的主持人。 |
+| 趣味口音, 视频配音,美式英语,外语音色 | Joker | `en_male_joker_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_joker_uranus_bigtts.wav) | 英语男声低哑，尾音拖着气声，适合故作神秘的悬疑讲述者。 |
+| 视频配音,美式英语,外语音色 | Josh | `en_male_josh_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_josh_uranus_bigtts.wav) | 英语男声亮而轻松，问候扬调带笑，适合亲切的课程主持。 |
+| 教学场景, 视频配音,美式英语,外语音色 | Josiah | `en_male_josh_coery_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_josh_coery_uranus_bigtts.wav) | 英语男声扎实，停顿换气后加重关键词，适合品牌广告旁白。 |
+| 教学场景, 视频配音,美式英语,外语音色 | Kevin | `en_male_kevin_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_kevin_uranus_bigtts.wav) | 英语男声轻快，连读灵活，末词微扬，适合健谈的科技博主。 |
+| 有声阅读,英式英语,外语音色 | Knightley | `en_male_knightley_uranus_bigtts` | 男 | 英式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_knightley_uranus_bigtts.wav) | 英语男声低醇，咬字讲究，节奏从容，适合历史纪录片解说。 |
+| 角色扮演,美式英语,外语音色 | Lynn | `en_female_lana_del_rey_kelley_d_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_lana_del_rey_kelley_d_p1_uranus_bigtts.wav) | 英语女声轻细绵长，语速慢，适合睡前陪伴的故事姐姐。 |
+| 客服场景,美式英语,外语音色 | Ivy | `en_female_lana_del_rey_parky_s_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_lana_del_rey_parky_s_p1_uranus_bigtts.wav) | 英语女声清淡柔和，先快后慢，适合低声提醒日程的助手。 |
+| 通用场景,有声阅读,美式英语,外语音色 | Marcus | `en_male_marcus_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_marcus_uranus_bigtts.wav) | 英语男声低沉内敛，收音轻，适合安静讲述往事的成熟男主。 |
+| 教学场景, 客服场景,美式英语,外语音色 | Mel | `en_female_mel_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_mel_uranus_bigtts.wav) | 英语女声偏柔，问候略扬，换气清楚，适合关切询问的咨询师。 |
+| 通用场景, 教学场景,美式英语,外语音色 | Hank | `en_male_michael_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_michael_uranus_bigtts.wav) | 英语男声饱满，开头有力，后段匀速，适合企业培训解说。 |
+| 趣味口音, 角色扮演,美式英语,外语音色 | Chip | `en_male_michael-mouse_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_michael-mouse_uranus_bigtts.wav) | 英语声线尖细高亢，急促跳跃，适合兴冲冲报信的卡通精灵。 |
+| 通用场景, 教学场景,美式英语,外语音色 | Michael_Kevin | `en_male_michael_kevin_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_michael_kevin_uranus_bigtts.wav) | 英语男中音宽厚，语气亲切自然，适合科普播客主持人。 |
+| 趣味口音, 视频配音,美式英语,外语音色 | Rory | `en_male_motivational-coach_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_motivational-coach_uranus_bigtts.wav) | 英语男声洪亮，逐词放慢重读，适合带学生跟读的口语教练。 |
+| 教学场景,美式英语,外语音色 | Myra | `en_female_myra_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_myra_uranus_bigtts.wav) | 英语女声甜脆，语速轻快，咬字清楚，适合儿童互动课程向导。 |
+| 教学场景, 客服场景,美式英语,外语音色 | Sunny | `en_female_myra_cmb_uranus_bigtts` | 女 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_myra_cmb_uranus_bigtts.wav) | 英语女声富有笑意，开头拖长再放柔，适合热情迎宾的女主人。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Blair | `en_female_nadia_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_nadia_uranus_bigtts.wav) | 英语女声轻快干净，短句衔接紧，适合应用内的简明操作提示。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Natasha | `en_female_natasha_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_natasha_uranus_bigtts.wav) | 英语女声清亮，深吸气后逐个强调重点，适合产品培训讲师。 |
+| 有声阅读,视频配音,美式英语,外语音色 | Elaine | `en_female_pleasant-female_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_pleasant-female_uranus_bigtts.wav) | 英语女声柔润，语速舒缓带笑，适合娓娓介绍景点的导游。 |
+| 趣味口音,美式英语,外语音色 | Rachel | `en_female_rachel_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_rachel_p1_uranus_bigtts.wav) | 英语女声亮而有冲劲，重音突出，适合活跃气氛的竞赛主持。 |
+| 有声阅读,美式英语,外语音色 | Ronald | `en_male_ronald_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_ronald_uranus_bigtts.wav) | 英语男低音温厚，慢起后流畅铺陈，适合讲述自然风光的旁白。 |
+| 通用场景, 教学场景,英式英语,外语音色 | Russell | `en_male_russell_uranus_bigtts` | 男 | 英式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_russell_uranus_bigtts.wav) | 英语男声清朗，吐字利落，句尾下沉，适合正式活动报幕员。 |
+| 客服场景,美式英语,外语音色 | Scarlet | `en_female_scarlet_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_scarlet_p1_uranus_bigtts.wav) | 英语女声成熟偏低，尾音绵软，适合温和讲故事的电台主播。 |
+| 趣味口音,美式英语,外语音色 | Sharron | `en_female_sharron_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_sharron_uranus_bigtts.wav) | 英语耳语细密，气息贴近，逐词放轻，适合睡前助眠引导。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Simba | `en_male_simba_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_simba_p1_uranus_bigtts.wav) | 英语男声干净偏柔，短暂停顿后加快，适合平易近人的助教。 |
+| 通用场景,美式英语,外语音色 | Skye | `en_female_skye_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_skye_uranus_bigtts.wav) | 英语女声高亮，重音跳跃带笑，适合热情介绍新品的店员。 |
+| 通用场景,有声阅读,美式英语,外语音色 | Tom | `en_male_tom_hiddleston_p1_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_tom_hiddleston_p1_uranus_bigtts.wav) | 英语男声低柔略沙，长停顿后贴耳慢讲，适合私密独白。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Valentino | `en_male_valentino_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_valentino_uranus_bigtts.wav) | 英语男声清朗平和，连读均匀，适合通俗讲解技术的讲师。 |
+| 视频配音,美式英语,外语音色 | Clark | `en_male_valentino_corey_uranus_bigtts` | 男 | 美式英语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_valentino_corey_uranus_bigtts.wav) | 英语男声宽厚响亮，关键词咬得重，适合隆重的颁奖典礼报幕。 |
+| 客服场景,美式英语,外语音色 | Megan | `en_female_wenrouzhishijieshuonv_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_wenrouzhishijieshuonv_uranus_bigtts.wav) | 英语女声轻盈，问候明快后语调放平，适合日常智能助手。 |
+| 角色扮演,美式英语,外语音色 | Kayla | `en_female_xinwenjieshuonv_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_xinwenjieshuonv_uranus_bigtts.wav) | 英语女声高亮俏皮，起伏夸张，适合兴奋带孩子做游戏的老师。 |
+| 通用场景, 视频配音,美式英语,外语音色 | Dylan | `en_male_yangguangjieshuonan_uranus_bigtts` | 男 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_male_yangguangjieshuonan_uranus_bigtts.wav) | 男声厚亮，逐词加重，尾音拖得开，适合舞台报幕或赛事介绍。 |
+| 教学场景, 客服场景,美式英语,外语音色 | Zendaya | `en_female_zendaya_p1_uranus_bigtts` | 女 | 美式英语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/en_female_zendaya_p1_uranus_bigtts.wav) | 女声略沙带气，开头利落，换气后放柔，像贴近话筒聊天的播客主播。 |
+| 通用场景, 客服场景,外语音色,西班牙语 | Gracie | `es_female_bv084_uranus_bigtts` | 女 | 西班牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_female_bv084_uranus_bigtts.wav) | 女声清亮有棱角，音节分明，句尾落得稳，适合语言课老师。 |
+| 有声阅读,视频配音,外语音色,西班牙语 | Dani | `es_male_dani_uranus_bigtts` | 男 | 西班牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_male_dani_uranus_bigtts.wav) | 中低男声圆润，连读流畅，重音收得干净，适合新闻简报主播。 |
+| 有声阅读,外语音色,西班牙语 | Guillem | `es_male_guillem_uranus_bigtts` | 男 | 西班牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_male_guillem_uranus_bigtts.wav) | 青年男声松弛，元音拉长，边想边说似的，适合分享见闻的旅伴。 |
+| 通用场景, 视频配音,外语音色,西班牙语 | Marisol | `es_female_ht_mx_f6_uranus_bigtts` | 女 | 西班牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/es_female_ht_mx_f6_uranus_bigtts.wav) | 女声轻亮，语速快而匀，转句略扬，适合简明介绍功能的客服。 |
+| 通用场景, 视频配音,外语音色,法语 | Simone | `fr_female_fr_bv078_uranus_bigtts` | 女 | 法语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/fr_female_fr_bv078_uranus_bigtts.wav) | 女声偏低，字音紧凑，语气平和笃定，适合办事大厅引导员。 |
+| 教学场景, 客服场景,外语音色,法语 | Camille | `fr_female_fr_f47_uranus_bigtts` | 女 | 法语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/fr_female_fr_f47_uranus_bigtts.wav) | 柔亮女声，分句舒展，尾音有小幅回扬，适合耐心的口语陪练。 |
+| 有声阅读,视频配音,外语音色,法语 | Maurice | `fr_male_fr_m29_uranus_bigtts` | 男 | 法语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/fr_male_fr_m29_uranus_bigtts.wav) | 低醇男声带轻微气息，停连从容，适合夜间电台或人文旁白。 |
+| 通用场景, 客服场景,外语音色,法语 | Usseau | `fr_male_usseau_uranus_bigtts` | 男 | 法语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/fr_male_usseau_uranus_bigtts.wav) | 清爽男声，重音弹跳，长句一气说完，适合数码产品演示员。 |
+| 通用场景, 视频配音,外语音色,印尼语 | Rocco | `id_male_bv160_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_bv160_uranus_bigtts.wav) | 男声响亮结实，咬字有力，后半程加快，适合活动主持人。 |
+| 通用场景, 视频配音,外语音色,印尼语 | Jude | `id_male_bv160dialogue_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_bv160dialogue_uranus_bigtts.wav) | 男声温厚，语调先扬后落，停顿自然，适合带团讲解的导游。 |
+| 有声阅读,视频配音,外语音色,印尼语 | Hugo | `id_male_bv160narration_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_bv160narration_uranus_bigtts.wav) | 男声偏低带沙，句间轻换气，语气克制，适合访谈里的资深顾问。 |
+| 通用场景, 视频配音,外语音色,印尼语 | Clara | `id_female_bv161_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_bv161_uranus_bigtts.wav) | 女声细亮，音节匀称，句间停得明显，适合分步提示的语音助手。 |
+| 通用场景, 视频配音,外语音色,印尼语 | Sylvia | `id_female_bv161dialogue_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_bv161dialogue_uranus_bigtts.wav) | 女声甜润带鼻音，两句间留白长，适合等人跟读的启蒙老师。 |
+| 通用场景, 视频配音,外语音色,印尼语 | Celeste | `id_female_bv161narration_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_bv161narration_uranus_bigtts.wav) | 女声清脆略紧，连读轻快，句末压低，适合报站或场馆提示。 |
+| 通用场景, 视频配音,外语音色,印尼语 | Crew | `id_female_bv164_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_bv164_uranus_bigtts.wav) | 样音听感偏男声，与 ID 标注有出入。嗓音温润，后段渐强，适合课程讲师。 |
+| 视频配音,外语音色,印尼语 | Elian | `id_male_bv164dialogue_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_bv164dialogue_uranus_bigtts.wav) | 男声清晰平稳，轻重分配均匀，适合说明操作流程的技术支持。 |
+| 有声阅读,视频配音,外语音色,印尼语 | Ronan | `id_male_bv164narration_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_bv164narration_uranus_bigtts.wav) | 中低男声稍带气音，先缓后紧，适合讲述工作经验的同事。 |
+| 视频配音,外语音色,印尼语 | Chloe | `id_female_f20_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_f20_uranus_bigtts.wav) | 女声高亮有笑意，开头扬得高，收尾轻巧，适合迎宾或亲子主持。 |
+| 通用场景,外语音色,印尼语 | Han | `id_male_han_uranus_bigtts` | 男 | 印尼语 | Context | 情感变化、指令遵循、上下文遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_han_uranus_bigtts.wav) | 男声松软偏低，停顿细碎，末尾渐弱，适合私下给建议的朋友。 |
+| 通用场景, 教学场景,外语音色,印尼语 | Kyle | `id_male_m08_uranus_bigtts` | 男 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_male_m08_uranus_bigtts.wav) | 男声清亮有冲劲，关键词跳出来，适合新品发布会主持人。 |
+| 通用场景, 视频配音,外语音色,印尼语 | Phulia | `id_female_phulia_uranus_bigtts` | 女 | 印尼语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/id_female_phulia_uranus_bigtts.wav) | 少女声高而甜，字音拉开又收紧，适合热心招呼游客的吉祥物。 |
+| 通用场景, 教学场景,外语音色,日语 | Bonnie | `ja_female_bv024_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_female_bv024_uranus_bigtts.wav) | 女声清润，短句停得准，语气客气自然，适合前台接待员。 |
+| 视频配音, 角色扮演,外语音色,日语 | Poppy | `ja_female_bv520_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_female_bv520_uranus_bigtts.wav) | 少女声清脆上扬，重音活泼有力，适合元气学妹或游戏向导。 |
+| 趣味口音, 角色扮演,外语音色,日语 | Aoi | `ja_female_bv521_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_female_bv521_uranus_bigtts.wav) | 女声细软多气息，换气轻，尾音含笑，适合温柔羞怯的邻家女孩。 |
+| 通用场景, 教学场景, 客服场景,外语音色,日语 | Hana | `ja_female_bv522_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_female_bv522_uranus_bigtts.wav) | 女声端正圆润，长句平稳铺开，适合展馆语音导览或企业介绍。 |
+| 趣味口音, 角色扮演,外语音色,日语 | Lily | `ja_female_bv523_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_female_bv523_uranus_bigtts.wav) | 稚嫩童声带鼻音，逐字念得认真，吸气明显，适合上台朗读的小学生。 |
+| 通用场景, 视频配音,外语音色,日语 | Ken | `ja_male_bv524_uranus_bigtts` | 男 | 日语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_male_bv524_uranus_bigtts.wav) | 青年男声干净明快，句尾下落果断，适合礼貌干练的店员。 |
+| 通用场景, 视频配音,外语音色,日语 | Minimi | `ja_female_minimi_uranus_bigtts` | 女 | 日语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_female_minimi_uranus_bigtts.wav) | 女声透亮，语速快，重音突然拔高，适合热情推荐新品的主播。 |
+| 视频配音, 角色扮演,外语音色,日语 | Shirou | `ja_female_shirou_uranus_bigtts` | 女 | 日语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ja_female_shirou_uranus_bigtts.wav) | 少女声亮而结实，分句短促，语气认真，适合带队的班长。 |
+| 通用场景, 视频配音,外语音色,韩语 | Jay | `ko_male_bv545_uranus_bigtts` | 男 | 韩语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ko_male_bv545_uranus_bigtts.wav) | 男声浑厚略沉，长句分层清楚，像课堂上逐项说明的老师。 |
+| 视频配音, 角色扮演,外语音色,韩语 | Momo | `ko_female_bv546_uranus_bigtts` | 女 | 韩语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ko_female_bv546_uranus_bigtts.wav) | 女声轻甜，前句柔和上挑，后句稳稳落下，适合亲切的咨询员。 |
+| 通用场景, 客服场景,外语音色,韩语 | Minho | `ko_male_m03_uranus_bigtts` | 男 | 韩语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ko_male_m03_uranus_bigtts.wav) | 男声温和偏亮，换气自然，语调有起伏，适合陪练口语的学长。 |
+| 有声阅读, 教学场景, 视频配音,外语音色,韩语 | Shane | `ko_male_shane_uranus_bigtts` | 男 | 韩语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ko_male_shane_uranus_bigtts.wav) | 青年男声饱满，起音干脆，句尾渐轻，适合产品教学视频旁白。 |
+| 通用场景, 教学场景,外语音色,马来语 | Ham | `ms_male_ham_uranus_bigtts` | 男 | 马来语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ms_male_ham_uranus_bigtts.wav) | 低男声略闷带颗粒，语速由慢转快，适合回忆往事的长辈。 |
+| 通用场景, 客服场景,外语音色,马来语 | Naim | `ms_male_naim_uranus_bigtts` | 男 | 马来语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ms_male_naim_uranus_bigtts.wav) | 男声轻柔靠前，句中吸气明显，尾音微扬，适合随和的民宿主人。 |
+| 教学场景, 视频配音,外语音色,墨西哥西语 | Irene | `mx_female_bv065_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_female_bv065_uranus_bigtts.wav) | 成熟女声清晰沉稳，重音间隔均匀，适合公共服务公告播音员。 |
+| 有声阅读,视频配音,外语音色,墨西哥西语 | Diego | `mx_male_bv165dialogue_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_male_bv165dialogue_uranus_bigtts.wav) | 男声低醇有力度，换气后语调抬高，适合正式场合的开场致辞。 |
+| 有声阅读,视频配音,外语音色,墨西哥西语 | Marcos | `mx_male_bv165narrator_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_male_bv165narrator_uranus_bigtts.wav) | 男声厚实带微沙，连读平顺，尾音放低，适合历史纪录片旁白。 |
+| 通用场景, 视频配音,外语音色,墨西哥西语 | Lucy | `mx_female_bv166dialogue_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_female_bv166dialogue_uranus_bigtts.wav) | 女声柔和，前句短促，稍停后清楚铺陈，适合电话咨询客服。 |
+| 通用场景, 视频配音,外语音色,墨西哥西语 | Rosa | `mx_female_bv166emotion_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_female_bv166emotion_uranus_bigtts.wav) | 女声明亮圆润，开口热络，后句流畅，适合旅游节目的主持人。 |
+| 有声阅读, 视频配音, 客服场景,外语音色,墨西哥西语 | Freya | `mx_female_bv166narrator_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_female_bv166narrator_uranus_bigtts.wav) | 女声轻细带笑，起句舒缓，重点略拉长，适合耐心的陪读老师。 |
+| 通用场景,有声阅读,外语音色,墨西哥西语 | Felipe | `mx_male_felipe_uranus_bigtts` | 男 | 墨西哥西语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_male_felipe_uranus_bigtts.wav) | 男声爽朗带气，连读很快，换气后接得紧，适合快节奏广告口播。 |
+| 教学场景, 视频配音,外语音色,墨西哥西语 | Derek | `mx_male_ht_mx_m012_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_male_ht_mx_m012_uranus_bigtts.wav) | 男声清透平实，吐字均匀，语气友善，适合讲解使用步骤的店员。 |
+| 通用场景, 客服场景,外语音色,墨西哥西语 | Leslie | `mx_female_leslie_uranus_bigtts` | 女 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_female_leslie_uranus_bigtts.wav) | 女声温润偏低，语调舒缓，末尾放轻，适合生活随笔朗读者。 |
+| 通用场景, 视频配音,外语音色,墨西哥西语 | Marcelo | `mx_male_marcelo_uranus_bigtts` | 男 | 墨西哥西语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/mx_male_marcelo_uranus_bigtts.wav) | 男声浑厚明亮，字挨得紧，句尾短促，适合快讯播报或广告配音。 |
+| 通用场景, 客服场景,外语音色,巴西葡萄牙语 | Sam | `pt_male_bv172_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_bv172_uranus_bigtts.wav) | 中低男声沉着，起句慢，重音落得实，适合科普片解说员。 |
+| 视频配音,外语音色,巴西葡萄牙语 | Walter | `pt_male_bv172dialogue_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_bv172dialogue_uranus_bigtts.wav) | 男声圆厚，短暂停顿后连贯推进，适合引导参观的博物馆讲解员。 |
+| 教学场景, 视频配音,外语音色,巴西葡萄牙语 | Vincent | `pt_male_bv172emotion_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_bv172emotion_uranus_bigtts.wav) | 男声偏沉，音节拉得饱满，收尾放缓，适合讲述人物经历的旁白。 |
+| 有声阅读, 角色扮演,外语音色,巴西葡萄牙语 | Miles | `pt_male_bv172narrator_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_bv172narrator_uranus_bigtts.wav) | 男声平和清楚，起伏小，长句节奏稳定，适合培训课程讲师。 |
+| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Diana | `pt_female_bv173_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_female_bv173_uranus_bigtts.wav) | 女声柔亮，轻轻换气后加快，语气亲切，适合介绍服务的前台。 |
+| 视频配音, 客服场景,外语音色,巴西葡萄牙语 | Elena | `pt_female_bv173dialogue_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_female_bv173dialogue_uranus_bigtts.wav) | 女声略低，字音圆而慢，停顿从容，适合耐心答疑的顾问。 |
+| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Lola | `pt_female_bv173emotion_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_female_bv173emotion_uranus_bigtts.wav) | 女声清亮有劲，起调高，长句中途换气，适合热心的健身教练。 |
+| 视频配音, 客服场景,外语音色,巴西葡萄牙语 | Emma | `pt_female_bv173narrator_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_female_bv173narrator_uranus_bigtts.wav) | 女声温厚，重读时稍拖长，末尾轻落，适合舒缓的旅行旁白。 |
+| 通用场景, 视频配音,外语音色,巴西葡萄牙语 | Sofia | `pt_female_bv530_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_female_bv530_uranus_bigtts.wav) | 女声甜亮，语调抑扬明显，句尾带笑，适合亲子活动主持人。 |
+| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Arthur | `pt_male_bv531_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_bv531_uranus_bigtts.wav) | 男声厚亮，节拍规整，吐字有分量，适合品牌宣传片解说。 |
+| 教学场景, 视频配音,外语音色,巴西葡萄牙语 | Mari | `pt_female_mari_uranus_bigtts` | 女 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_female_mari_uranus_bigtts.wav) | 女声明快俏皮，后半句连读轻巧，适合分享好物的生活博主。 |
+| 通用场景, 教学场景,外语音色,巴西葡萄牙语 | Toby | `pt_male_martins_uranus_bigtts` | 男 | 巴西葡萄牙语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_martins_uranus_bigtts.wav) | 男声清亮偏紧，吸气后快速说完长句，适合限时活动播报。 |
+| 教学场景, 视频配音,外语音色,巴西葡萄牙语 | Rael | `pt_male_rael_uranus_bigtts` | 男 | 巴西葡萄牙语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/pt_male_rael_uranus_bigtts.wav) | 青年男声柔和略薄，轻声快读，适合低调讲解攻略的玩家。 |
+| 有声阅读,视频配音,外语音色,俄语 | Amelia | `ru_female_af07_uranus_bigtts` | 女 | 俄语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ru_female_af07_uranus_bigtts.wav) | 成熟女声清晰利落，先短暂停顿再流畅展开，适合车站广播。 |
+| 有声阅读,视频配音,外语音色,俄语 | Irinae | `ru_female_irinae_uranus_bigtts` | 女 | 俄语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ru_female_irinae_uranus_bigtts.wav) | 女声柔细带气，尾音拖得轻，语气亲近，适合分享心事的闺蜜。 |
+| 通用场景, 视频配音,外语音色,俄语 | Pavel | `ru_male_pavel_uranus_bigtts` | 男 | 俄语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ru_male_pavel_uranus_bigtts.wav) | 男声低沉浑厚，分句间深换气，重读有威严，适合庄重的典礼司仪。 |
+| 通用场景,外语音色,俄语 | Ksenia | `ru_female_sophie_uranus_bigtts` | 女 | 俄语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ru_female_sophie_uranus_bigtts.wav) | 女声高亮，语速紧凑，扬起再落下的重音鲜明，适合现场记者。 |
+| 趣味口音,外语音色,俄语 | Silas | `ru_male_vlad_uranus_bigtts` | 男 | 俄语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/ru_male_vlad_uranus_bigtts.wav) | 贴耳气声低语，逐词慢吐，呼吸清晰，适合助眠耳语或神秘传话人。 |
+| 教学场景, 视频配音,外语音色,泰语 | Valeria | `th_female_bv568_angry_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_bv568_angry_uranus_bigtts.wav) | 女声清亮温和，长短句交替，重点稍扬，适合酒店接待员。 |
+| 有声阅读,视频配音,外语音色,泰语 | Iris | `th_female_bv568_fear_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_bv568_fear_uranus_bigtts.wav) | 女声轻软，句间留白多，收音渐弱，适合引导放松的陪伴者。 |
+| 通用场景, 视频配音,外语音色,泰语 | Zara | `th_female_bv568_happy_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_bv568_happy_uranus_bigtts.wav) | 女声亮而有力，连读快，句末干脆，适合活跃气氛的带团导游。 |
+| 通用场景, 视频配音,外语音色,泰语 | Valentina | `th_female_bv568_hate_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_bv568_hate_uranus_bigtts.wav) | 女声圆润平稳，短句之间轻换气，适合讲解预约流程的客服。 |
+| 通用场景, 视频配音,外语音色,泰语 | Mildred | `th_female_bv568_neutral_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_bv568_neutral_uranus_bigtts.wav) | 女声柔和带气，前后句分隔清楚，适合娓娓讲述的绘本老师。 |
+| 视频配音, 客服场景,外语音色,泰语 | Lydia | `th_female_bv568_sad_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_bv568_sad_uranus_bigtts.wav) | 女声轻甜舒缓，词组间停得久，适合逐句示范发音的陪练。 |
+| 有声阅读,视频配音,外语音色,泰语 | Phoebe | `th_female_bv568_suprise_uranus_bigtts` | 女 | 泰语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/th_female_bv568_suprise_uranus_bigtts.wav) | 女声清脆，单词单独挑出来重读，适合强调步骤的手工课老师。 |
+| 通用场景, 视频配音,外语音色,菲律宾语 | Annika | `tl_female_annika_uranus_bigtts` | 女 | 菲律宾语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/tl_female_annika_uranus_bigtts.wav) | 女声略低带沙，长句读得紧，尾音有力，适合社区公告播报。 |
+| 通用场景, 视频配音,外语音色,菲律宾语 | Ed | `tl_male_ed_uranus_bigtts` | 男 | 菲律宾语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/tl_male_ed_uranus_bigtts.wav) | 男声低暖，元音拖长，中间停下来换气，适合慢谈近况的老朋友。 |
+| 有声阅读, 视频配音, 客服场景,外语音色,菲律宾语 | Hervie | `tl_female_hervie_uranus_bigtts` | 女 | 菲律宾语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/tl_female_hervie_uranus_bigtts.wav) | 女声轻快圆润，连读顺滑，末尾放低，适合生活服务类节目主持。 |
+| 通用场景, 客服场景,外语音色,越南语 | Hong | `vi_female_hong_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_female_hong_uranus_bigtts.wav) | 女声偏细，咬字快而清楚，尾音短，适合播报即时消息的助手。 |
+| 通用场景, 视频配音,外语音色,越南语 | Ling | `vi_female_ling_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_female_ling_uranus_bigtts.wav) | 女声清甜，字音轻巧，分句缓缓上扬，适合亲切的导购员。 |
+| 视频配音,外语音色,越南语 | Linh | `vi_female_linh_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_female_linh_uranus_bigtts.wav) | 女声明亮，首句重音突出，后段利落，适合热情的活动主持。 |
+| 视频配音, 客服场景,外语音色,越南语 | Partner | `vi_female_partner_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_female_partner_uranus_bigtts.wav) | 女声偏低柔软，句间带喘息，语气自然，适合聊天的年轻同事。 |
+| 通用场景,有声阅读, 角色扮演,外语音色,越南语 | Ruan | `vi_female_ruan_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_female_ruan_uranus_bigtts.wav) | 女声轻柔偏薄，语速舒缓，重音不突出，适合安静的睡前陪读。 |
+| 通用场景, 视频配音,外语音色,越南语 | Wu | `vi_female_wu_uranus_bigtts` | 女 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_female_wu_uranus_bigtts.wav) | 女声温厚，句间吸气，收尾稳当，适合循循善诱的班主任。 |
+| 通用场景, 客服场景,外语音色,越南语 | Wumg | `vi_male_wumg_uranus_bigtts` | 男 | 越南语 | QA | 情感变化、指令遵循 |  | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/vi_male_wumg_uranus_bigtts.wav) | 男声轻而略哑，元音拉长，语调随意，适合慢条斯理的邻家哥哥。 |
+| 通用场景, 教学场景,外语音色,意大利语 | Enzo | `it_male_enzo_uranus_bigtts` | 男 | 意大利语 | Context | 情感变化、上下文遵循 | 仅限单向流使用，不支持双向流，双向流调用会直接报错。 | [试听](https://lf3-static.bytednsdoc.com/obj/eden-cn/lm_hz_ihsph/ljhwZthlaukjlkulzlp/portal/bigtts/audio/it_male_enzo_uranus_bigtts.wav) | 成熟男声响亮，起伏大，句末拖出弧度，适合剧院报幕或展会主持。 |
