@@ -1,0 +1,4 @@
+interface:
+  display_name: "豆包 TTS 3.0"
+  short_description: "用豆包语音生成配音和旁白，支持本地选音色、情感标签和旧版模型"
+  default_prompt: "请用 $doubao-tts 选择合适的音色，为这段文字添加自然的情感标签并生成 MP3。"
