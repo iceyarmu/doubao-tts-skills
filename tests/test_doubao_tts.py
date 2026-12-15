@@ -78,20 +78,54 @@ class TtsTests(unittest.TestCase):
         Path("script.txt").write_text(TEXT, encoding="utf-8")
         tts.ENV_FILE.write_text('VOLCENGINE_SPEECH_API_KEY="local-key"\n', encoding="utf-8")
         self.connection.getresponse.side_effect = lambda: response(MODERN)
-        for argv, filename in (([TEXT], "speech.mp3"), (["--input", "script.txt"], "speech-1.mp3")):
+        temp_dir = Path.cwd() / "系统临时目录"
+        temp_dir.mkdir()
+        outputs = set()
+        for argv in ([TEXT], ["--input", "script.txt"]):
             with (
+                patch("tempfile.gettempdir", return_value=str(temp_dir)),
                 patch.dict(os.environ, {}, clear=True),
                 redirect_stdout(io.StringIO()) as stdout,
                 redirect_stderr(io.StringIO()) as stderr,
             ):
                 self.assertEqual(tts.main(argv), 0)
-            self.assertEqual(stdout.getvalue().strip(), str(Path.cwd() / filename))
+            output = Path(stdout.getvalue().strip())
+            self.assertEqual(output.parent, temp_dir)
+            self.assertEqual(output.suffix, ".mp3")
+            if os.name == "posix":
+                self.assertEqual(output.stat().st_mode & 0o777, 0o600)
+            outputs.add(output)
             self.assertIn("合成成功，TTS 3.0，MP3，24000 Hz", stderr.getvalue())
-            self.assertEqual(Path(filename).read_bytes(), b"abcd")
+            self.assertEqual(output.read_bytes(), b"abcd")
             request = self.connection.request.call_args
             self.assertIn("multi_female_tuanzi_v3_uranus_bigtts", request.args[1])
             self.assertEqual(request.kwargs["headers"]["X-Api-Key"], "local-key")
             self.assertEqual(json.loads(request.kwargs["body"])["text"], TEXT)
+        self.assertEqual(len(outputs), 2)
+        self.assertEqual(set(temp_dir.iterdir()), outputs)
+        self.assertFalse(list(Path.cwd().glob("*.mp3")))
+
+    @unittest.skipUnless(os.name == "posix", "POSIX 文件权限")
+    def test_copy_fallback_preserves_private_permissions(self):
+        pending = self.out.parent / "pending"
+        pending.write_bytes(b"audio")
+        pending.chmod(0o600)
+        with patch("os.link", side_effect=OSError(errno.ENOTSUP, "no hard links")):
+            tts.publish_audio(pending, self.out)
+        self.assertEqual(self.out.stat().st_mode & 0o777, 0o600)
+        self.assertEqual(self.out.read_bytes(), b"audio")
+
+    def test_default_output_failure_leaves_temp_directory_clean(self):
+        self.connection.getresponse.return_value = response([READY, AUDIO])
+        with (
+            patch("tempfile.gettempdir", return_value=str(self.out.parent)),
+            patch.dict(os.environ, KEY, clear=True),
+            redirect_stdout(io.StringIO()) as stdout,
+            redirect_stderr(io.StringIO()),
+        ):
+            self.assertEqual(tts.main([TEXT]), 1)
+        self.assertEqual(stdout.getvalue(), "")
+        self.assertEqual(list(self.out.parent.iterdir()), [])
 
     def test_default_legacy_voices(self):
         for version, voice in (

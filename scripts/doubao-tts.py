@@ -44,7 +44,7 @@ def parse_args(argv):
     source.add_argument("content", nargs="?", help="待朗读的原文，可含情感标签")
     source.add_argument("--input", type=Path, metavar="PATH", help="从 UTF-8 文本文件读取台词")
     parser.add_argument("--voice", help="音色 ID，默认按版本使用团子 3.0、Vivi 2.0 或灿灿 1.0")
-    parser.add_argument("--output", type=Path, help="输出路径，默认 speech.mp3，重名时自动编号")
+    parser.add_argument("--output", type=Path, help="输出路径，默认在系统临时目录生成独立的 MP3 文件")
     parser.add_argument("--model", choices=DEFAULT_VOICES, default="3.0", help="模型版本，默认 3.0")
     parser.add_argument("--speed", type=float, default=1.0, help="语速倍率 0.5–2.0，默认 1")
     parser.add_argument("--volume", type=float, default=1.0, help="音量倍率 0.5–2.0，默认 1")
@@ -225,19 +225,25 @@ def publish_audio(pending, out):
         if exc.errno not in (errno.ENOTSUP, errno.ENOSYS, errno.EPERM, errno.EXDEV):
             raise
 
-    target = out.open("xb")
+    # 复制时从创建之初就沿用源文件权限，避免在共享临时目录暴露音频。
+    mode = pending.stat().st_mode & 0o777
+    target = None
     try:
-        with target, pending.open("rb") as source:
+        with (
+            pending.open("rb") as source,
+            open(out, "xb", opener=lambda path, flags: os.open(path, flags, mode)) as target,
+        ):
             shutil.copyfileobj(source, target)
     except BaseException:
-        out.unlink(missing_ok=True)
+        if target is not None:
+            out.unlink(missing_ok=True)
         raise
 
 
 def synthesize(args, values):
     host, path, headers, body = build_request(args, values)
-    out = args.output or Path("speech.mp3")
-    if args.output is not None and os.path.lexists(out):
+    out = args.output or Path(tempfile.gettempdir()) / f"doubao-tts-{uuid.uuid4().hex}.mp3"
+    if os.path.lexists(out):
         raise SynthesisError(f"目标已存在，请另选文件名 {out}")
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out.parent, suffix=".part") as directory:
@@ -258,16 +264,10 @@ def synthesize(args, values):
                     temp.write(chunk)
             if temp.tell() == 0:
                 raise SynthesisError("未收到音频数据")
-        index = 0
-        while True:
-            try:
-                publish_audio(pending, out)
-                return out
-            except FileExistsError:
-                if args.output is not None:
-                    raise
-                index += 1
-                out = Path(f"speech-{index}.mp3")
+        if args.output is None:
+            pending.chmod(0o600)
+        publish_audio(pending, out)
+        return out
 
 
 def main(argv=None):
