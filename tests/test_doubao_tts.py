@@ -95,7 +95,7 @@ class TtsTests(unittest.TestCase):
             if os.name == "posix":
                 self.assertEqual(output.stat().st_mode & 0o777, 0o600)
             outputs.add(output)
-            self.assertIn("合成成功，TTS 3.0，MP3，24000 Hz", stderr.getvalue())
+            self.assertIn("Synthesis succeeded: TTS 3.0, MP3, 24000 Hz", stderr.getvalue())
             self.assertEqual(output.read_bytes(), b"abcd")
             request = self.connection.request.call_args
             self.assertIn("multi_female_tuanzi_v3_uranus_bigtts", request.args[1])
@@ -105,7 +105,7 @@ class TtsTests(unittest.TestCase):
         self.assertEqual(set(temp_dir.iterdir()), outputs)
         self.assertFalse(list(Path.cwd().glob("*.mp3")))
 
-    @unittest.skipUnless(os.name == "posix", "POSIX 文件权限")
+    @unittest.skipUnless(os.name == "posix", "POSIX file permissions")
     def test_copy_fallback_preserves_private_permissions(self):
         pending = self.out.parent / "pending"
         pending.write_bytes(b"audio")
@@ -350,7 +350,7 @@ class TtsTests(unittest.TestCase):
         }
         self.assertEqual(self.invoke(env={**KEY, **PAIR}, events=[error], status=403), 1)
         message = self.stderr.getvalue()
-        self.assertIn("合成失败", message)
+        self.assertIn("Synthesis failed", message)
         self.assertEqual(self.stdout.getvalue(), "")
         self.assertIn("403", message)
         self.assertIn("trace-id", message)

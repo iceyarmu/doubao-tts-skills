@@ -1,153 +1,155 @@
-# 豆包 TTS Skill
+# Doubao TTS Skill
 
-用一行命令把中文或多语种文本合成为语音，也可以让 Agent 选音色、标注情绪并生成配音。默认使用豆包 Seed TTS 3.0，兼容 2.0 和 1.0。脚本通过 HTTP 单向流式接口接收音频，支持 MP3、Ogg Opus 和裸 PCM。
+**English** · [简体中文](README.zh-CN.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
 
-**音色列表与试听**　[3.0（默认）](references/voices-3.0.md) · [2.0](references/voices-2.0.md) · [1.0](references/voices-1.0.md)
+Synthesize Chinese or multilingual text into speech with a single command, or let an Agent pick a voice, annotate emotions, and generate voiceovers. Uses Doubao Seed TTS 3.0 by default, with compatibility for 2.0 and 1.0. The script streams audio over HTTP unidirectional streaming and supports MP3, Ogg Opus, and raw PCM.
 
-## 快速开始
+**Voices & Previews** — [3.0 (Default)](references/voices-3.0.md) · [2.0](references/voices-2.0.md) · [1.0](references/voices-1.0.md)
 
-准备 Python 3.9 或更高版本，以及已开通语音合成服务的豆包语音账号。脚本只用 Python 标准库，无需安装依赖。以下命令均从仓库根目录运行。
+## Quick Start
 
-### 1. 配置凭据
+You need Python 3.9 or later and a Doubao Speech account with text-to-speech enabled. The script uses only the Python standard library—no dependencies to install. Run all commands below from the repository root.
 
-在与 [SKILL.md](SKILL.md) 同级的 `.env` 文件中填入以下任一组凭据。也可以直接设置同名环境变量。
+### 1. Configure Credentials
 
-**方式一 · Speech API Key**
+Add either set of credentials to a `.env` file alongside [SKILL.md](SKILL.md), or set environment variables with the same names.
 
-从[豆包语音控制台](https://console.volcengine.com/speech/new/setting/apikeys?projectName=default)获取语音服务的 API Key。方舟的 `ARK_API_KEY` 不适用于此脚本。
+**Option 1 · Speech API Key**
+
+Get a Speech API Key from the [Doubao Speech Console](https://console.volcengine.com/speech/new/setting/apikeys?projectName=default). Volcengine Ark's `ARK_API_KEY` does not work with this script.
 
 ```dotenv
 VOLCENGINE_SPEECH_API_KEY=your-speech-api-key
 ```
 
-**方式二 · App ID 和 Access Token**
+**Option 2 · App ID and Access Token**
 
-`VOLCENGINE_ACCESS_KEY` 填写旧版语音控制台的 **Access Token**。
+Set `VOLCENGINE_ACCESS_KEY` to the **Access Token** from the legacy speech console.
 
 ```dotenv
 VOLCENGINE_APP_ID=your-app-id
 VOLCENGINE_ACCESS_KEY=your-access-token
 ```
 
-脚本优先读取进程环境。只有三个变量均为空时才读取仓库根目录的 `.env`，不会跨来源补齐凭据。同一来源中两组凭据都可用时，优先使用 Speech API Key。`.env` 已列入 [.gitignore](.gitignore)，请勿分享或提交真实凭据。
+The script reads process environment variables first. It only falls back to `.env` in the repository root when all three variables are empty, and never mixes credentials across sources. When both credential sets are present in the same source, Speech API Key takes precedence. `.env` is listed in [.gitignore](.gitignore); never share or commit real credentials.
 
-### 2. 合成第一段语音
+### 2. Synthesize Your First Clip
 
 ```bash
-python3 scripts/doubao-tts.py '你好，今天阳光真好。'
+python3 scripts/doubao-tts.py 'Hello, what a sunny day today.'
 ```
 
-默认使用团子 3.0 和正常语速，在系统临时目录生成唯一命名的 MP3 文件。合成成功后，终端会显示简短状态和临时文件的绝对路径。
+By default, this uses Tuanzi (团子) 3.0 at normal speed and writes a uniquely named MP3 file in the system temporary directory. On success, the terminal prints a brief status message and the absolute path to the temporary file.
 
 ```text
-合成成功，TTS 3.0，MP3，24000 Hz
+Synthesis succeeded: TTS 3.0, MP3, 24000 Hz
 /tmp/doubao-tts-93c92cb5a4fa469086da05e149f61c9b.mp3
 ```
 
-临时目录位置因系统而异。脚本退出后文件仍可读取，但系统可能定期清理。需要长期保留时，请指定 `--output`。显式指定的文件已存在时，脚本会报错并保留原文件。实际合成会将文本发送至豆包语音服务，并可能产生费用。
+The temporary directory location varies by OS. The file remains readable after the script exits, though the OS may clean it up periodically. Specify `--output` when you want to keep the file. If an explicitly specified output file already exists, the script exits with an error and preserves the original file. Actual synthesis sends your text to Doubao Speech services and may incur charges.
 
-## 作为 Agent Skill 使用
+## Using as an Agent Skill
 
-仓库根目录就是 Skill 目录。将仓库放入 Agent 的 Skills 目录，目录名建议使用 `doubao-tts`，确保入口路径为 `doubao-tts/SKILL.md`。保留同级的 `scripts/`、`references/` 和 `agents/`。若使用独立副本，请在该副本中配置凭据，或通过 Agent 的进程环境提供凭据。
+The repository root is the Skill directory. Place the repository inside your Agent's Skills directory—naming the folder `doubao-tts` is recommended so the entry point is `doubao-tts/SKILL.md`. Keep the sibling `scripts/`, `references/`, and `agents/` directories intact. If you use a standalone copy, configure credentials in that copy or provide them via the Agent's process environment.
 
-可以这样向 Agent 提出需求。
+Here are a couple of ways to prompt your Agent:
 
-> 请用 $doubao-tts 把旁白.txt 配成温柔、略慢的女声，保留原文，输出到 audio/intro.mp3。
+> Please use $doubao-tts to voice narration.txt in a gentle, slightly slower female voice, preserving the original text, and save it to audio/intro.mp3.
 
-> 请用 $doubao-tts 给这段对话添加英文情感标签，只返回标注后的文本，不生成音频。
+> Please use $doubao-tts to add English emotion tags to this dialogue—return only the annotated text without generating audio.
 
-没有指定音色时，Agent 会在所选版本的音色表中按语种、性别和使用限制筛选，再参考「备注」中的试听特点和角色建议选音。例如，用 3.0 配一段安慰朋友的台词，轻快带笑的闺蜜可以选团子，低声宽慰的男友可以选小天。缺少选音线索时使用该版本的默认音色。
+When no voice is specified, the Agent filters the selected model's voice table by language, gender, and usage restrictions, then consults the listening impressions and casting suggestions in the Notes (`备注`) column. For example, for a 3.0 line comforting a friend, a cheerful, smiling best friend could use Tuanzi (团子), while a soft-spoken, reassuring boyfriend could use Xiaotian (小天). When no casting cues are present, the model's default voice is used.
 
-### 3.0 自动增强台词
+### Automatic Script Enhancement for 3.0
 
-Skill 已整合 [seedtts30-pe 文本增强规则](references/seedtts30-pe.md)，无需安装官方 CLI。3.0 配音时，Agent 会结合上下文、潜台词和语气转折，选择合适的英文标签。原文、标点和换行保持不变。平静的段落可以不加标签。
+This Skill integrates the [seedtts30-pe text enhancement guidelines](references/seedtts30-pe.md), so there is no need to install the official CLI. When generating 3.0 voiceovers, the Agent evaluates context, subtext, and tonal shifts to insert fitting English audio tags while keeping the original wording, punctuation, and line breaks intact. Calm, neutral passages may be left untagged.
 
-> 请用 $doubao-tts 只增强下面的台词，不生成音频。两人刚刚得知比赛结果，先轻笑，再兴奋地报喜。
+> Please use $doubao-tts to enhance the line below without generating audio. Two people just learned the competition results—a light chuckle first, then excited celebration.
 >
-> 我们入围了！真的入围了！
+> We made the shortlist! We really made it!
 
-一种可能的输出是 `[chuckles][excited]我们入围了！真的入围了！`。其中 `[chuckles]` 插入一声轻笑，`[excited]` 让后续两句保持兴奋的语气。
+One possible output is `[chuckles][excited]We made the shortlist! We really made it!`, where `[chuckles]` inserts a brief laugh and `[excited]` carries an excited delivery through both sentences.
 
-要求「原文直读」即可跳过增强并关闭标签解析。如果希望保留已有的表演效果，可以说「只使用已有标签」，Agent 会开启解析并原样提交台词。1.0 和 2.0 不启用这套规则。只要求优化台词时，Agent 仅返回文本，不发起合成请求。
+Ask for "literal reading" (verbatim) to skip enhancement and disable tag parsing. To keep existing performance tags unchanged, ask to "use existing tags only"—the Agent will leave tag parsing enabled and submit the script as-is. These rules are not used for 1.0 or 2.0. When you only ask to polish a script, the Agent returns text only and makes no synthesis request.
 
-直接运行 [Python 脚本](scripts/doubao-tts.py) 时，省略 `--voice` 会使用该版本的默认音色。脚本原样提交文本，由服务端解析已有标签。
+When running the [Python script](scripts/doubao-tts.py) directly, omitting `--voice` uses the model's default voice. The script sends your text verbatim, and the server parses any existing tags.
 
-## 常用命令
+## Common Commands
 
-### 从文件生成旁白
+### Generate Narration from a File
 
 ```bash
-python3 scripts/doubao-tts.py --input '旁白 稿件.txt' \
+python3 scripts/doubao-tts.py --input 'narration script.txt' \
   --speed 0.95 --output audio/intro.mp3
 ```
 
-正文和 `--input` 二选一。输入文件使用 UTF-8 编码，可带 BOM，换行和已有标签都会保留。相对路径以当前工作目录为准，输出目录会自动创建。3.0 单次最多提交 10000 个字符，包含标签，超长稿件请分段合成。
+Provide either inline text or `--input` (mutually exclusive). Input files must be UTF-8 encoded (BOM allowed); line breaks and existing tags are preserved. Relative paths resolve from the current working directory, and missing output directories are created automatically. Model 3.0 accepts up to 10,000 characters per request, including tags—split longer scripts into segments.
 
-### 指定音色和情绪
+### Specify Voice and Emotion
 
 ```bash
-python3 scripts/doubao-tts.py '[surprised]你回来啦？[happy]快进来！' \
+python3 scripts/doubao-tts.py '[surprised]You are back?[happy]Come on in!' \
   --voice multi_female_tuanzi_v3_uranus_bigtts \
-  --instruction '像在家门口迎接老朋友一样自然' \
+  --instruction 'Natural and warm, like welcoming an old friend at the front door' \
   --output welcome.mp3
 ```
 
-`--instruction` 控制整体表达，方括号标签控制局部情绪或插入笑声、叹气等人声。3.0 默认高保真模式支持 36 个标签。使用 `[reassuring]` 等扩展标签时，加上 `--no-fidelity-boost` 即可使用全部 82 个标签。详见[中英文标签对照及示例](references/audio-tags.md)。
+`--instruction` guides overall delivery, while bracketed tags control local emotion or insert non-verbal vocalizations such as laughter and sighs. Model 3.0's default high-fidelity mode supports 36 tags. To use extended tags such as `[reassuring]`, add `--no-fidelity-boost` to unlock all 82 tags. See the [Chinese/English tag reference and examples](references/audio-tags.md).
 
 ```bash
-python3 scripts/doubao-tts.py '[reassuring]别着急，我们一起想办法。' \
+python3 scripts/doubao-tts.py '[reassuring]No need to rush, we will figure this out together.' \
   --no-fidelity-boost --output comfort.ogg
 ```
 
-### 切换模型和音色
+### Switch Models and Voices
 
-| 模型与本地音色表 | 默认音色 | 默认音色 ID |
+| Model & Local Voice Catalog | Default Voice | Default Voice ID |
 | --- | --- | --- |
-| [3.0](references/voices-3.0.md) | 团子 | `multi_female_tuanzi_v3_uranus_bigtts` |
+| [3.0](references/voices-3.0.md) | Tuanzi (团子) | `multi_female_tuanzi_v3_uranus_bigtts` |
 | [2.0](references/voices-2.0.md) | Vivi | `zh_female_vv_uranus_bigtts` |
-| [1.0](references/voices-1.0.md) | 灿灿 | `zh_female_cancan_mars_bigtts` |
+| [1.0](references/voices-1.0.md) | Cancan (灿灿) | `zh_female_cancan_mars_bigtts` |
 
-按名称、场景、性别或语言搜索对应的本地表格，点击「试听」可播放官方样音。选好后将音色 ID 传给 `--voice`。脚本不查询或校验音色，也不会从 ID 推断模型。使用旧版音色时请明确传入版本。
+Search the corresponding local table by name, scenario, gender, or language, and click Preview (`试听`) to listen to the official sample. Pass the chosen voice ID to `--voice`. The script does not query or validate voices, nor does it infer the model version from a voice ID. Explicitly pass `--model` when using legacy voices.
 
 ```bash
-python3 scripts/doubao-tts.py '下面播报今天的天气。' \
+python3 scripts/doubao-tts.py 'Here is the weather forecast for today.' \
   --model 2.0 --voice zh_female_vv_uranus_bigtts --output weather.mp3
 ```
 
-## 参数速查
+## CLI Reference
 
-| 参数 | 默认值 | 用法 |
+| Option | Default | Usage |
 | --- | --- | --- |
-| `content` 或 `--input PATH` | 必选其一 | 直接传入台词或读取 UTF-8 文本文件 |
-| `--output PATH` | 系统临时目录中的独立 MP3 文件 | 文件后缀决定格式，支持 `.mp3`、`.ogg`、`.pcm` |
-| `--model` | `3.0` | 可选 `3.0`、`2.0`、`1.0` |
-| `--voice` | 随模型选择 | 传入完整音色 ID |
-| `--speed`、`--volume` | 均为 `1.0` | 语速和音量倍率，范围 0.5–2.0 |
-| `--pitch` | `0` | 3.0 音高偏移，整数 -12 至 12 |
-| `--language` | `auto` | 3.0 语种或方言代码 |
-| `--instruction` | 无 | 3.0、2.0 的表达指令，可重复传入 |
-| `--no-inline-tag` | 不启用 | 关闭 3.0 标签解析，适合照读带方括号的原文 |
-| `--no-fidelity-boost` | 不启用 | 关闭 3.0 高保真模式，启用扩展标签 |
-| `--sample-rate` | 24000 Hz | 可选 8000、16000、22050、24000、32000、44100、48000。Ogg Opus 固定 48000 Hz |
-| `--bit-rate` | 64000 bps | MP3 和 Opus 可选 64000 或 160000。8000 Hz MP3 仅支持 64000，裸 PCM 请省略 |
-| `--resource-id` | 随旧版模型选择 | 仅 1.0、2.0 可指定。默认分别为 `seed-tts-1.0`、`seed-tts-2.0` |
+| `content` or `--input PATH` | One required | Pass text inline or read from a UTF-8 text file |
+| `--output PATH` | Unique MP3 file in system temp dir | Extension sets format: `.mp3`, `.ogg`, or `.pcm` |
+| `--model` | `3.0` | `3.0`, `2.0`, or `1.0` |
+| `--voice` | Based on model | Full voice ID |
+| `--speed`, `--volume` | `1.0` each | Speed and volume multiplier, range `0.5`–`2.0` |
+| `--pitch` | `0` | 3.0 pitch shift, integer `-12` to `12` |
+| `--language` | `auto` | 3.0 language or dialect code |
+| `--instruction` | None | Delivery instruction for 3.0 / 2.0; repeatable |
+| `--no-inline-tag` | Disabled | Disable 3.0 tag parsing (useful for reading bracketed text literally) |
+| `--no-fidelity-boost` | Disabled | Disable 3.0 high-fidelity mode to enable extended tags |
+| `--sample-rate` | `24000` Hz | `8000`, `16000`, `22050`, `24000`, `32000`, `44100`, or `48000`. Ogg Opus is fixed at `48000` Hz |
+| `--bit-rate` | `64000` bps | `64000` or `160000` for MP3 and Opus. `8000` Hz MP3 only supports `64000`; omit for raw PCM |
+| `--resource-id` | Based on legacy model | Legacy 1.0 / 2.0 only. Defaults to `seed-tts-1.0` and `seed-tts-2.0` |
 
-## 输出与排错
+## Output & Troubleshooting
 
-脚本成功时退出码为 `0`，标准输出只有文件绝对路径，方便其他程序读取。状态提示和错误信息写到标准错误。合成失败时退出码为 `1`，参数或输入文件错误时为 `2`。
+On success, the script exits with code `0` and writes only the absolute output path to stdout so other programs can consume it easily. Status messages and errors go to stderr. Exit code `1` indicates a synthesis failure; exit code `2` indicates invalid arguments or an input file error.
 
-- 提示**缺少凭据**时，检查当前终端是否只设置了一个旧版凭据。只要有任一凭据非空，脚本就不会读取 `.env`。
-- 遇到**鉴权或音色错误**时，检查账号权限、模型版本和音色 ID。脚本不会自动切换凭据或降级模型。排查时可提供错误码和请求 ID，请勿附上密钥。
-- 如果**标签未生效**，请确认使用 3.0、未传 `--no-inline-tag`，再核对标签拼写和适用模式。
-- **裸 PCM 文件**不含文件头，部分播放器无法识别。需要直接播放时，优先输出 MP3 或 Ogg Opus。
+- **Missing credentials:** Check whether only one legacy credential variable is set in your shell. As long as any of the three variables is non-empty, `.env` is ignored.
+- **Authentication or voice errors:** Verify account permissions, model version, and voice ID. The script does not automatically switch credentials or fall back to another model. Include the error code and request ID when troubleshooting, and never share secret keys.
+- **Tags not taking effect:** Make sure you are using 3.0 without `--no-inline-tag`, then check tag spelling and mode support.
+- **Raw PCM files:** Raw PCM has no container header, so some media players cannot open it. Prefer MP3 or Ogg Opus for direct playback.
 
-查看完整帮助和运行离线测试均无需凭据。
+Viewing full CLI help and running the offline tests require no credentials.
 
 ```bash
 python3 scripts/doubao-tts.py --help
 python3 -m unittest discover -s tests
 ```
 
-## 官方参考
+## Official References
 
-[3.0 HTTP 接口](https://docs.volcengine.com/docs/zh/doubao-voice/seed-tts-3-0-http-streaming.md) · [旧版 HTTP 接口](https://docs.volcengine.com/docs/zh/doubao-voice/unidirectional-streaming-text-to-speech-http.md) · [旧版控制台鉴权](https://docs.volcengine.com/docs/zh/doubao-voice/old-version-console-authentication-reference-example.md) · [情感标签最佳实践](https://docs.volcengine.com/docs/zh/doubao-voice/audio-emotion-tag-inline-best-practices.md)
+[3.0 HTTP API](https://docs.volcengine.com/docs/zh/doubao-voice/seed-tts-3-0-http-streaming.md) · [Legacy HTTP API](https://docs.volcengine.com/docs/zh/doubao-voice/unidirectional-streaming-text-to-speech-http.md) · [Legacy Console Authentication](https://docs.volcengine.com/docs/zh/doubao-voice/old-version-console-authentication-reference-example.md) · [Emotion Tag Best Practices](https://docs.volcengine.com/docs/zh/doubao-voice/audio-emotion-tag-inline-best-practices.md)

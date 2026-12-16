@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""通过豆包语音 HTTP 单向流式接口将文本合成为音频。"""
+"""Synthesize text to audio via the Doubao Speech HTTP unidirectional streaming API."""
 
 import argparse
 import base64
@@ -35,27 +35,35 @@ class SynthesisError(Exception):
 
 class TTSParser(argparse.ArgumentParser):
     def error(self, message):
-        self.exit(2, f"参数错误，{message}\n")
+        self.exit(2, f"Invalid arguments: {message}\n")
 
 
 def parse_args(argv):
     parser = TTSParser(description=__doc__, allow_abbrev=False)
     source = parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("content", nargs="?", help="待朗读的原文，可含情感标签")
-    source.add_argument("--input", type=Path, metavar="PATH", help="从 UTF-8 文本文件读取台词")
-    parser.add_argument("--voice", help="音色 ID，默认按版本使用团子 3.0、Vivi 2.0 或灿灿 1.0")
-    parser.add_argument("--output", type=Path, help="输出路径，默认在系统临时目录生成独立的 MP3 文件")
-    parser.add_argument("--model", choices=DEFAULT_VOICES, default="3.0", help="模型版本，默认 3.0")
-    parser.add_argument("--speed", type=float, default=1.0, help="语速倍率 0.5–2.0，默认 1")
-    parser.add_argument("--volume", type=float, default=1.0, help="音量倍率 0.5–2.0，默认 1")
-    parser.add_argument("--pitch", type=int, help="音高偏移 -12–12，限 3.0")
-    parser.add_argument("--instruction", action="append", help="表达指令，可重复，限 3.0 / 2.0")
-    parser.add_argument("--language", help="语种或方言代码，限 3.0，默认 auto")
+    source.add_argument("content", nargs="?", help="Text to synthesize, optionally with emotion tags")
+    source.add_argument("--input", type=Path, metavar="PATH", help="Read text from a UTF-8 file")
+    parser.add_argument(
+        "--voice", help="Voice ID (defaults to Tuanzi 3.0, Vivi 2.0, or Cancan 1.0 by model)"
+    )
+    parser.add_argument(
+        "--output", type=Path, help="Output path (defaults to a unique MP3 file in the system temp dir)"
+    )
+    parser.add_argument("--model", choices=DEFAULT_VOICES, default="3.0", help="Model version (default: 3.0)")
+    parser.add_argument("--speed", type=float, default=1.0, help="Speed multiplier, 0.5-2.0 (default: 1.0)")
+    parser.add_argument("--volume", type=float, default=1.0, help="Volume multiplier, 0.5-2.0 (default: 1.0)")
+    parser.add_argument("--pitch", type=int, help="Pitch offset, -12 to 12 (3.0 only)")
+    parser.add_argument(
+        "--instruction", action="append", help="Delivery instruction, repeatable (3.0 / 2.0 only)"
+    )
+    parser.add_argument("--language", help="Language or dialect code (3.0 only, default: auto)")
     parser.add_argument("--sample-rate", type=int, choices=(8000, 16000, 22050, 24000, 32000, 44100, 48000))
-    parser.add_argument("--bit-rate", type=int, choices=(64000, 160000), help="MP3 / Opus 码率")
-    parser.add_argument("--no-fidelity-boost", action="store_true", help="使用完整的 82 个标签，限 3.0")
-    parser.add_argument("--no-inline-tag", action="store_true", help="关闭情感标签解析，限 3.0")
-    parser.add_argument("--resource-id", help="旧版模型资源 ID，例如 seed-icl-2.0")
+    parser.add_argument("--bit-rate", type=int, choices=(64000, 160000), help="Bit rate for MP3 / Opus")
+    parser.add_argument("--no-fidelity-boost", action="store_true", help="Enable all 82 audio tags (3.0 only)")
+    parser.add_argument(
+        "--no-inline-tag", action="store_true", help="Disable inline emotion tag parsing (3.0 only)"
+    )
+    parser.add_argument("--resource-id", help="Legacy model resource ID, e.g. seed-icl-2.0")
     args = parser.parse_args(argv)
     if args.voice is None:
         args.voice = DEFAULT_VOICES[args.model]
@@ -65,37 +73,37 @@ def parse_args(argv):
             with args.input.open(encoding="utf-8-sig", newline="") as source_file:
                 args.content = source_file.read(MAX_TEXT_3 + 1 if args.model == "3.0" else -1)
         except UnicodeDecodeError:
-            parser.error(f"输入文件需要使用 UTF-8 编码，{args.input}")
+            parser.error(f"Input file must be UTF-8 encoded: {args.input}")
         except OSError as exc:
-            parser.error(f"无法读取输入文件，{exc}")
+            parser.error(f"Unable to read input file: {exc}")
     if args.model == "3.0" and len(args.content) > MAX_TEXT_3:
-        parser.error(f"3.0 单次请求最多 {MAX_TEXT_3} 字符")
+        parser.error(f"Model 3.0 supports at most {MAX_TEXT_3} characters per request")
     if not args.content.strip():
-        parser.error("合成文本不能为空")
+        parser.error("Synthesis text cannot be empty")
     if args.model == "3.0":
         if args.resource_id is not None:
-            parser.error("--resource-id 仅适用于旧版接口")
+            parser.error("--resource-id is only supported for legacy models")
     elif (
         args.pitch is not None or args.language is not None or args.no_inline_tag or args.no_fidelity_boost
     ):
-        parser.error("--pitch、--language、--no-inline-tag 和 --no-fidelity-boost 仅适用于 3.0")
+        parser.error("--pitch, --language, --no-inline-tag, and --no-fidelity-boost are only supported for 3.0")
     if args.model == "1.0" and args.instruction:
-        parser.error("1.0 不支持 --instruction")
+        parser.error("Model 1.0 does not support --instruction")
     if not (0.5 <= args.speed <= 2 and 0.5 <= args.volume <= 2):
-        parser.error("--speed 和 --volume 必须在 0.5–2.0 之间")
+        parser.error("--speed and --volume must be between 0.5 and 2.0")
     if args.pitch is not None and not -12 <= args.pitch <= 12:
-        parser.error("--pitch 必须在 -12–12 之间")
+        parser.error("--pitch must be between -12 and 12")
 
     args.format = FORMATS.get(args.output.suffix.lower()) if args.output is not None else "mp3"
     if not args.format:
-        parser.error("--output 仅支持 .mp3、.pcm 或 .ogg")
+        parser.error("--output only supports .mp3, .pcm, or .ogg")
     if args.format == "ogg_opus" and args.sample_rate not in (None, 48000):
-        parser.error("Ogg Opus 仅支持 48000 Hz")
+        parser.error("Ogg Opus only supports 48000 Hz")
     args.sample_rate = args.sample_rate or (48000 if args.format == "ogg_opus" else 24000)
     if args.format == "pcm" and args.bit_rate is not None:
-        parser.error("PCM 不支持 --bit-rate")
+        parser.error("PCM does not support --bit-rate")
     if args.format == "mp3" and args.sample_rate == 8000 and args.bit_rate == 160000:
-        parser.error("8000 Hz MP3 仅支持 64000 bps")
+        parser.error("8000 Hz MP3 only supports 64000 bps")
     return args
 
 
@@ -118,7 +126,7 @@ def auth_headers(values):
     access = values[ACCESS_KEY]
     if not app or not access:
         missing = [name for name, value in ((APP_ID, app), (ACCESS_KEY, access)) if not value]
-        raise SynthesisError(f"请设置 {SPEECH_KEY} 或补齐旧版凭据，缺少 {'、'.join(missing)}")
+        raise SynthesisError(f"Set {SPEECH_KEY} or complete legacy credentials; missing {', '.join(missing)}")
     return {"X-Api-App-Id": app, "X-Api-Access-Key": access}
 
 
@@ -163,25 +171,25 @@ def build_request(args, values):
 
 def error_detail(data):
     if not isinstance(data, dict):
-        return "响应格式异常"
+        return "Unexpected response format"
     error = data.get("error", data)
     if isinstance(error, str) and error:
         return error
     if not isinstance(error, dict):
-        return "服务端返回错误"
+        return "Server returned an error"
     fields = ("code", "request_id", "param", "message")
-    return " ".join(str(error[k]) for k in fields if k in error) or "服务端返回错误"
+    return " ".join(str(error[k]) for k in fields if k in error) or "Server returned an error"
 
 
 def stream_audio(response, modern):
-    # HTTPResponse 按行迭代，JSONL 事件可跨越多个 HTTP 数据块。
+    # HTTPResponse iterates line-by-line so JSONL events can span multiple HTTP chunks.
     ready = False
     for line in response:
         if not line.strip():
             continue
         event = json.loads(line)
         if not isinstance(event, dict):
-            raise SynthesisError("无效的 JSONL 事件")
+            raise SynthesisError("Invalid JSONL event")
         if modern:
             kind = event.get("event")
             if kind == "error":
@@ -194,12 +202,12 @@ def stream_audio(response, modern):
             if kind == "final":
                 reason = event.get("reason")
                 if reason != "TTS_STREAM_FINAL_REASON_CLOSED":
-                    raise SynthesisError(f"3.0 音频流异常结束，{reason or '缺少结束原因'}")
+                    raise SynthesisError(f"3.0 audio stream ended abnormally: {reason or 'missing reason'}")
                 if event.get("is_final", True) is not True:
-                    raise SynthesisError("3.0 结束事件的 is_final 标记无效")
+                    raise SynthesisError("Invalid is_final flag in 3.0 final event")
                 return
             if not ready or kind != "audio":
-                raise SynthesisError("3.0 返回异常事件或缺少 ready")
+                raise SynthesisError("Unexpected 3.0 event or missing ready event")
             chunk = event.get("audio")
         else:
             code = event.get("code")
@@ -208,16 +216,16 @@ def stream_audio(response, modern):
             if code != 0:
                 raise SynthesisError(error_detail(event))
             chunk = event.get("data")
-            if chunk is None or chunk == "":  # 仅携带时间戳或用量
+            if chunk is None or chunk == "":  # Carries only timestamps or usage metadata
                 continue
         if not isinstance(chunk, str):
-            raise SynthesisError("音频数据格式错误")
+            raise SynthesisError("Invalid audio payload format")
         yield base64.b64decode(chunk, validate=True)
-    raise SynthesisError("音频流中断，未收到结束事件")
+    raise SynthesisError("Audio stream interrupted before final event")
 
 
 def publish_audio(pending, out):
-    """优先原子发布。在不支持硬链接的卷上用独占创建，保留已有文件。"""
+    """Publish atomically when possible; fall back to exclusive create on volumes without hard links."""
     try:
         os.link(pending, out)
         return
@@ -225,7 +233,7 @@ def publish_audio(pending, out):
         if exc.errno not in (errno.ENOTSUP, errno.ENOSYS, errno.EPERM, errno.EXDEV):
             raise
 
-    # 复制时从创建之初就沿用源文件权限，避免在共享临时目录暴露音频。
+    # Preserve source permissions on creation so audio is not exposed in shared temp directories.
     mode = pending.stat().st_mode & 0o777
     target = None
     try:
@@ -244,7 +252,7 @@ def synthesize(args, values):
     host, path, headers, body = build_request(args, values)
     out = args.output or Path(tempfile.gettempdir()) / f"doubao-tts-{uuid.uuid4().hex}.mp3"
     if os.path.lexists(out):
-        raise SynthesisError(f"目标已存在，请另选文件名 {out}")
+        raise SynthesisError(f"Output file already exists, choose another path: {out}")
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out.parent, suffix=".part") as directory:
         pending = Path(directory) / "audio"
@@ -258,12 +266,12 @@ def synthesize(args, values):
                     try:
                         detail = error_detail(json.loads(response.read(65536)))
                     except ValueError:
-                        detail = "服务端未返回 JSON 错误详情"
+                        detail = "Server did not return JSON error details"
                     raise SynthesisError(f"HTTP {response.status} {detail}")
                 for chunk in stream_audio(response, args.model == "3.0"):
                     temp.write(chunk)
             if temp.tell() == 0:
-                raise SynthesisError("未收到音频数据")
+                raise SynthesisError("No audio data received")
         if args.output is None:
             pending.chmod(0o600)
         publish_audio(pending, out)
@@ -278,13 +286,16 @@ def main(argv=None):
         out = synthesize(args, values)
     except (SynthesisError, OSError, http.client.HTTPException, ValueError) as exc:
         message = str(exc)
-        # 先完整脱敏，再截断，避免输出被截断的密钥前缀。
+        # Redact full secrets before truncating so partial secret prefixes are never leaked.
         for secret in sorted(values.values(), key=len, reverse=True):
             if secret:
                 message = message.replace(secret, "***")
-        print(f"合成失败，{message[:500]}", file=sys.stderr)
+        print(f"Synthesis failed: {message[:500]}", file=sys.stderr)
         return 1
-    print(f"合成成功，TTS {args.model}，{args.format.upper()}，{args.sample_rate} Hz", file=sys.stderr)
+    print(
+        f"Synthesis succeeded: TTS {args.model}, {args.format.upper()}, {args.sample_rate} Hz",
+        file=sys.stderr,
+    )
     print(out.absolute())
     return 0
 
